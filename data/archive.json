@@ -2,6 +2,56 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "slug": "luke-cage-hero-for-hire",
+      "name": "Luke Cage, Hero for Hire",
+      "firstSurfacedAt": "2026-11-30",
+      "lastSurfacedAt": "2026-11-30",
+      "findingIds": [
+        "luke-cage-hero-for-hire-edhrec-momentum-2026-11-30"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/luke-cage-hero-for-hire",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5469,
+        "deckCount": 11,
+        "asOf": "2026-11-30"
+      }
+    },
+    {
+      "slug": "uss-prometheus-prototype",
+      "name": "U.S.S. Prometheus, Prototype",
+      "firstSurfacedAt": "2026-11-30",
+      "lastSurfacedAt": "2026-11-30",
+      "findingIds": [
+        "uss-prometheus-prototype-edhrec-momentum-2026-11-30"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/uss-prometheus-prototype",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5397,
+        "deckCount": 12,
+        "asOf": "2026-11-30"
+      }
+    },
+    {
       "slug": "lwaxana-troi-charming-guest",
       "name": "Lwaxana Troi, Charming Guest",
       "firstSurfacedAt": "2026-11-29",
@@ -30,11 +80,12 @@
       "slug": "toshiro-umezawa",
       "name": "Toshiro Umezawa",
       "firstSurfacedAt": "2026-11-29",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
-        "toshiro-umezawa-discussion-momentum-2026-11-29"
+        "toshiro-umezawa-discussion-momentum-2026-11-29",
+        "toshiro-umezawa-discussion-momentum-2026-11-30"
       ],
-      "timesSurfaced": 1,
+      "timesSurfaced": 2,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -231,12 +282,13 @@
       "slug": "captain-jonathan-archer",
       "name": "Captain Jonathan Archer",
       "firstSurfacedAt": "2026-11-27",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "captain-jonathan-archer-edhrec-momentum-2026-11-27",
-        "captain-jonathan-archer-edhrec-momentum-2026-11-29"
+        "captain-jonathan-archer-edhrec-momentum-2026-11-29",
+        "captain-jonathan-archer-edhrec-momentum-2026-11-30"
       ],
-      "timesSurfaced": 2,
+      "timesSurfaced": 3,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -333,13 +385,14 @@
       "slug": "ruxa-patient-professor",
       "name": "Ruxa, Patient Professor",
       "firstSurfacedAt": "2026-11-27",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "ruxa-patient-professor-discussion-momentum-2026-11-27",
         "ruxa-patient-professor-discussion-momentum-2026-11-28",
-        "ruxa-patient-professor-discussion-momentum-2026-11-29"
+        "ruxa-patient-professor-discussion-momentum-2026-11-29",
+        "ruxa-patient-professor-discussion-momentum-2026-11-30"
       ],
-      "timesSurfaced": 3,
+      "timesSurfaced": 4,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -437,14 +490,15 @@
       "slug": "sephara-skys-blade",
       "name": "Sephara, Sky's Blade",
       "firstSurfacedAt": "2026-11-26",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "sephara-skys-blade-discussion-momentum-2026-11-26",
         "sephara-skys-blade-discussion-momentum-2026-11-27",
         "sephara-skys-blade-discussion-momentum-2026-11-28",
-        "sephara-skys-blade-discussion-momentum-2026-11-29"
+        "sephara-skys-blade-discussion-momentum-2026-11-29",
+        "sephara-skys-blade-discussion-momentum-2026-11-30"
       ],
-      "timesSurfaced": 4,
+      "timesSurfaced": 5,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -515,14 +569,15 @@
       "slug": "zurgo-helmsmasher",
       "name": "Zurgo Helmsmasher",
       "firstSurfacedAt": "2026-11-26",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "zurgo-helmsmasher-discussion-momentum-2026-11-26",
         "zurgo-helmsmasher-discussion-momentum-2026-11-27",
         "zurgo-helmsmasher-discussion-momentum-2026-11-28",
-        "zurgo-helmsmasher-discussion-momentum-2026-11-29"
+        "zurgo-helmsmasher-discussion-momentum-2026-11-29",
+        "zurgo-helmsmasher-discussion-momentum-2026-11-30"
       ],
-      "timesSurfaced": 4,
+      "timesSurfaced": 5,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -700,13 +755,14 @@
       "slug": "padishah-emperor-shaddam-iv",
       "name": "Padishah Emperor Shaddam IV",
       "firstSurfacedAt": "2026-11-23",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "padishah-emperor-shaddam-iv-edhrec-momentum-2026-11-23",
         "padishah-emperor-shaddam-iv-edhrec-momentum-2026-11-28",
-        "padishah-emperor-shaddam-iv-edhrec-momentum-2026-11-29"
+        "padishah-emperor-shaddam-iv-edhrec-momentum-2026-11-29",
+        "padishah-emperor-shaddam-iv-edhrec-momentum-2026-11-30"
       ],
-      "timesSurfaced": 3,
+      "timesSurfaced": 4,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -777,7 +833,7 @@
       "slug": "the-capitoline-triad",
       "name": "The Capitoline Triad",
       "firstSurfacedAt": "2026-11-22",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "the-capitoline-triad-discussion-momentum-2026-11-22",
         "the-capitoline-triad-discussion-momentum-2026-11-23",
@@ -786,9 +842,10 @@
         "the-capitoline-triad-discussion-momentum-2026-11-26",
         "the-capitoline-triad-discussion-momentum-2026-11-27",
         "the-capitoline-triad-discussion-momentum-2026-11-28",
-        "the-capitoline-triad-discussion-momentum-2026-11-29"
+        "the-capitoline-triad-discussion-momentum-2026-11-29",
+        "the-capitoline-triad-discussion-momentum-2026-11-30"
       ],
-      "timesSurfaced": 8,
+      "timesSurfaced": 9,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -809,7 +866,7 @@
       "slug": "baron-vladimir-harkonnen",
       "name": "Baron Vladimir Harkonnen",
       "firstSurfacedAt": "2026-11-21",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "baron-vladimir-harkonnen-edhrec-momentum-2026-11-21",
         "baron-vladimir-harkonnen-edhrec-momentum-2026-11-22",
@@ -817,9 +874,10 @@
         "baron-vladimir-harkonnen-edhrec-momentum-2026-11-24",
         "baron-vladimir-harkonnen-edhrec-momentum-2026-11-25",
         "baron-vladimir-harkonnen-edhrec-momentum-2026-11-27",
-        "baron-vladimir-harkonnen-edhrec-momentum-2026-11-29"
+        "baron-vladimir-harkonnen-edhrec-momentum-2026-11-29",
+        "baron-vladimir-harkonnen-edhrec-momentum-2026-11-30"
       ],
-      "timesSurfaced": 7,
+      "timesSurfaced": 8,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -920,16 +978,17 @@
       "slug": "reverend-mother-jessica",
       "name": "Reverend Mother Jessica",
       "firstSurfacedAt": "2026-11-21",
-      "lastSurfacedAt": "2026-11-26",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "reverend-mother-jessica-edhrec-momentum-2026-11-21",
         "reverend-mother-jessica-edhrec-momentum-2026-11-22",
         "reverend-mother-jessica-edhrec-momentum-2026-11-23",
         "reverend-mother-jessica-edhrec-momentum-2026-11-24",
         "reverend-mother-jessica-edhrec-momentum-2026-11-25",
-        "reverend-mother-jessica-edhrec-momentum-2026-11-26"
+        "reverend-mother-jessica-edhrec-momentum-2026-11-26",
+        "reverend-mother-jessica-edhrec-momentum-2026-11-30"
       ],
-      "timesSurfaced": 6,
+      "timesSurfaced": 7,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -978,16 +1037,17 @@
       "slug": "mohiam-imperial-truthsayer",
       "name": "Mohiam, Imperial Truthsayer",
       "firstSurfacedAt": "2026-11-20",
-      "lastSurfacedAt": "2026-11-26",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "mohiam-imperial-truthsayer-edhrec-momentum-2026-11-20",
         "mohiam-imperial-truthsayer-edhrec-momentum-2026-11-21",
         "mohiam-imperial-truthsayer-edhrec-momentum-2026-11-22",
         "mohiam-imperial-truthsayer-edhrec-momentum-2026-11-23",
         "mohiam-imperial-truthsayer-edhrec-momentum-2026-11-24",
-        "mohiam-imperial-truthsayer-edhrec-momentum-2026-11-26"
+        "mohiam-imperial-truthsayer-edhrec-momentum-2026-11-26",
+        "mohiam-imperial-truthsayer-edhrec-momentum-2026-11-30"
       ],
-      "timesSurfaced": 6,
+      "timesSurfaced": 7,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -1039,7 +1099,7 @@
       "slug": "princess-irulan-corrino",
       "name": "Princess Irulan Corrino",
       "firstSurfacedAt": "2026-11-20",
-      "lastSurfacedAt": "2026-11-27",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "princess-irulan-corrino-edhrec-momentum-2026-11-20",
         "princess-irulan-corrino-edhrec-momentum-2026-11-21",
@@ -1048,9 +1108,10 @@
         "princess-irulan-corrino-edhrec-momentum-2026-11-24",
         "princess-irulan-corrino-edhrec-momentum-2026-11-25",
         "princess-irulan-corrino-edhrec-momentum-2026-11-26",
-        "princess-irulan-corrino-edhrec-momentum-2026-11-27"
+        "princess-irulan-corrino-edhrec-momentum-2026-11-27",
+        "princess-irulan-corrino-edhrec-momentum-2026-11-30"
       ],
-      "timesSurfaced": 8,
+      "timesSurfaced": 9,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -1208,11 +1269,12 @@
       "slug": "phlox-unorthodox-doctor",
       "name": "Phlox, Unorthodox Doctor",
       "firstSurfacedAt": "2026-11-19",
-      "lastSurfacedAt": "2026-11-19",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
-        "phlox-unorthodox-doctor-edhrec-momentum-2026-11-19"
+        "phlox-unorthodox-doctor-edhrec-momentum-2026-11-19",
+        "phlox-unorthodox-doctor-edhrec-momentum-2026-11-30"
       ],
-      "timesSurfaced": 1,
+      "timesSurfaced": 2,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -1857,11 +1919,12 @@
       "slug": "nyota-uhura-communications",
       "name": "Nyota Uhura, Communications",
       "firstSurfacedAt": "2026-11-14",
-      "lastSurfacedAt": "2026-11-14",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
-        "nyota-uhura-communications-edhrec-momentum-2026-11-14"
+        "nyota-uhura-communications-edhrec-momentum-2026-11-14",
+        "nyota-uhura-communications-edhrec-momentum-2026-11-30"
       ],
-      "timesSurfaced": 1,
+      "timesSurfaced": 2,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -4271,7 +4334,7 @@
       "slug": "grismold-the-dreadsower",
       "name": "Grismold, the Dreadsower",
       "firstSurfacedAt": "2026-10-22",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "grismold-the-dreadsower-lure-deathtouch-2026-10-22"
       ],
@@ -5337,7 +5400,7 @@
       "slug": "loot-the-anomaly",
       "name": "Loot, the Anomaly",
       "firstSurfacedAt": "2026-10-14",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "loot-the-anomaly-inverted-voltron-2026-10-14"
       ],
@@ -7297,7 +7360,7 @@
       "slug": "oswald-fiddlebender",
       "name": "Oswald Fiddlebender",
       "firstSurfacedAt": "2026-09-30",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "oswald-fiddlebender-secret-commander-2026-09-30"
       ],
@@ -7846,7 +7909,7 @@
       "slug": "the-queen-of-dale",
       "name": "The Queen of Dale",
       "firstSurfacedAt": "2026-09-24",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "the-queen-of-dale-soldiers-as-resources-2026-09-24"
       ],
@@ -7899,7 +7962,7 @@
       "slug": "baron-helmut-zemo",
       "name": "Baron Helmut Zemo",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "baron-helmut-zemo-landless-boast-2026-09-23"
       ],
@@ -7924,7 +7987,7 @@
       "slug": "calamity-galloping-inferno",
       "name": "Calamity, Galloping Inferno",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "calamity-galloping-inferno-double-saddle-2026-09-23"
       ],
@@ -8066,7 +8129,7 @@
       "slug": "lagrella-the-magpie",
       "name": "Lagrella, the Magpie",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "lagrella-the-magpie-bounce-not-blink-2026-09-23"
       ],
@@ -8091,7 +8154,7 @@
       "slug": "liliana-the-faultless",
       "name": "Liliana the Faultless",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "liliana-the-faultless-spellshaper-outlet-2026-09-23"
       ],
@@ -8116,7 +8179,7 @@
       "slug": "mairsil-the-pretender",
       "name": "Mairsil, the Pretender",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "mairsil-the-pretender-caged-loyalty-2026-09-23"
       ],
@@ -8168,7 +8231,7 @@
       "slug": "niv-mizzet-ghost-counsel",
       "name": "Niv-Mizzet, Ghost Counsel",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "niv-mizzet-ghost-counsel-edhrec-momentum-2026-09-23",
         "niv-mizzet-ghost-counsel-edhrec-momentum-2026-09-24",
@@ -8201,7 +8264,7 @@
       "slug": "niv-mizzet-supreme",
       "name": "Niv-Mizzet, Supreme",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "niv-mizzet-supreme-eidolon-package-2026-09-23"
       ],
@@ -8251,7 +8314,7 @@
       "slug": "selenia-dark-angel",
       "name": "Selenia, Dark Angel",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "selenia-dark-angel-lifecost-loop-2026-09-23"
       ],
@@ -8306,7 +8369,7 @@
       "slug": "the-muckslinger-gang",
       "name": "The Muckslinger Gang",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "the-muckslinger-gang-noncombat-anthem-2026-09-23"
       ],
@@ -8331,7 +8394,7 @@
       "slug": "the-scarlet-witch",
       "name": "The Scarlet Witch",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "the-scarlet-witch-ritual-threshold-2026-09-23"
       ],
@@ -8382,7 +8445,7 @@
       "slug": "uldaros-theorix",
       "name": "Uldaros Theorix",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "uldaros-theorix-no-ramp-dredge-2026-09-23"
       ],
@@ -8407,7 +8470,7 @@
       "slug": "vraska-soul-of-stone",
       "name": "Vraska, Soul of Stone",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "vraska-soul-of-stone-sculpture-tempo-2026-09-23",
         "vraska-soul-of-stone-edhrec-momentum-2026-09-24",
@@ -8442,7 +8505,7 @@
       "slug": "massimo-the-magician",
       "name": "Massimo, the Magician",
       "firstSurfacedAt": "2026-09-22",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-11-30",
       "findingIds": [
         "massimo-vraska-spree-2026-09-20"
       ],
