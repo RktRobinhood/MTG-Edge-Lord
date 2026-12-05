@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "findings": [
     {
-      "id": "pavel-chekov-first-posting-edhrec-momentum-2026-12-04",
+      "id": "voq-torchbearer-edhrec-momentum-2026-12-05",
       "findingType": "discovery_signal",
-      "title": "Pavel Chekov, First Posting is moving above its recent baseline",
-      "summary": "Pavel Chekov, First Posting moved 319 rank places while adding 36 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "Voq, Torchbearer is moving above its recent baseline",
+      "summary": "Voq, Torchbearer moved 112 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/pavel-chekov-first-posting",
+        "url": "https://edhrec.com/commanders/voq-torchbearer",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
       "commanders": [
         {
-          "name": "Pavel Chekov, First Posting",
-          "slug": "pavel-chekov-first-posting",
-          "scryfallId": "4015cb79-b698-4f3b-85b7-083cc4ab1e3c"
+          "name": "Voq, Torchbearer",
+          "slug": "voq-torchbearer",
+          "scryfallId": "0b4d2344-d615-4982-b656-44419565121a"
         }
       ],
       "cards": [],
@@ -38,20 +38,20 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 3505,
-        "deckCount": 100,
-        "asOf": "2026-12-04"
+        "edhrecRank": 5669,
+        "deckCount": 9,
+        "asOf": "2026-12-05"
       },
       "movement": {
         "7d": 100,
         "30d": 100,
         "90d": 0
       },
-      "fingerprint": "5a135025b8917d0977fb537151f770741cc9b418962f39d4afc48d7446bb7183",
+      "fingerprint": "73f90faf4f2d113e977a37616e51643c21750ccca90037cef97a06ed238d7269",
       "score": {
-        "total": 44.5,
+        "total": 47.3,
         "components": {
-          "obscurity": 82,
+          "obscurity": 91.4,
           "community": 39.3,
           "expert": 10,
           "mechanical": 0,
@@ -66,24 +66,24 @@
       }
     },
     {
-      "id": "cleveland-booker-empath-edhrec-momentum-2026-12-04",
+      "id": "bebop-warthog-warrior-edhrec-momentum-2026-12-05",
       "findingType": "discovery_signal",
-      "title": "Cleveland Booker, Empath is moving above its recent baseline",
-      "summary": "Cleveland Booker, Empath moved 84 rank places while adding 10 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "Bebop, Warthog Warrior is moving above its recent baseline",
+      "summary": "Bebop, Warthog Warrior moved 96 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/cleveland-booker-empath",
+        "url": "https://edhrec.com/commanders/bebop-warthog-warrior",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
       "commanders": [
         {
-          "name": "Cleveland Booker, Empath",
-          "slug": "cleveland-booker-empath",
-          "scryfallId": "6b2e52e2-5cb9-4360-92d6-5c0d9e435d09"
+          "name": "Bebop, Warthog Warrior",
+          "slug": "bebop-warthog-warrior",
+          "scryfallId": "371ba16d-73f7-450c-8b1f-c05012a4ca93"
         }
       ],
       "cards": [],
@@ -102,20 +102,212 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 3408,
-        "deckCount": 111,
-        "asOf": "2026-12-04"
+        "edhrecRank": 5564,
+        "deckCount": 10,
+        "asOf": "2026-12-05"
+      },
+      "movement": {
+        "7d": 100,
+        "30d": 100,
+        "90d": 100
+      },
+      "fingerprint": "92501f362afce255521d9d9dc9d2638cefe4420ed093ea1b2c48658dd23984fa",
+      "score": {
+        "total": 47.2,
+        "components": {
+          "obscurity": 91,
+          "community": 39.3,
+          "expert": 10,
+          "mechanical": 0,
+          "momentum": 100,
+          "validation": 0
+        },
+        "reasons": [
+          "Low current popularity leaves room for genuine discovery.",
+          "Recent movement suggests the idea is gaining attention."
+        ],
+        "modelVersion": "diamond-v1"
+      }
+    },
+    {
+      "id": "fleet-captain-christopher-pike-edhrec-momentum-2026-12-05",
+      "findingType": "discovery_signal",
+      "title": "Fleet Captain Christopher Pike is moving above its recent baseline",
+      "summary": "Fleet Captain Christopher Pike moved 82 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "source": {
+        "name": "EDHREC commander index",
+        "type": "other",
+        "url": "https://edhrec.com/commanders/fleet-captain-christopher-pike",
+        "creator": "EDHREC",
+        "resourceDepth": "mention"
+      },
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
+      "commanders": [
+        {
+          "name": "Fleet Captain Christopher Pike",
+          "slug": "fleet-captain-christopher-pike",
+          "scryfallId": "5991e424-e91f-4b6d-b6bb-17dbc1cec67e"
+        }
+      ],
+      "cards": [],
+      "evidence": {
+        "strength": 0.65,
+        "independentSourceCount": 1,
+        "conversationDepth": "mention",
+        "communityReasoned": false,
+        "tested": false,
+        "notes": [
+          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
+        ]
+      },
+      "tags": [
+        "momentum",
+        "needs-research"
+      ],
+      "popularity": {
+        "edhrecRank": 5407,
+        "deckCount": 12,
+        "asOf": "2026-12-05"
+      },
+      "movement": {
+        "7d": 71.9,
+        "30d": 100,
+        "90d": 0
+      },
+      "fingerprint": "0cd83ef983f41cdb0ecd9683129498e321cdc6f970d1f1969b840af3dc3ee1cb",
+      "score": {
+        "total": 47,
+        "components": {
+          "obscurity": 90.3,
+          "community": 39.3,
+          "expert": 10,
+          "mechanical": 0,
+          "momentum": 100,
+          "validation": 0
+        },
+        "reasons": [
+          "Low current popularity leaves room for genuine discovery.",
+          "Recent movement suggests the idea is gaining attention."
+        ],
+        "modelVersion": "diamond-v1"
+      }
+    },
+    {
+      "id": "the-tenth-doctor-leela-sevateem-warrior-edhrec-momentum-2026-12-05",
+      "findingType": "discovery_signal",
+      "title": "The Tenth Doctor // Leela, Sevateem Warrior is moving above its recent baseline",
+      "summary": "The Tenth Doctor // Leela, Sevateem Warrior moved 80 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "source": {
+        "name": "EDHREC commander index",
+        "type": "other",
+        "url": "https://edhrec.com/commanders/the-tenth-doctor-leela-sevateem-warrior",
+        "creator": "EDHREC",
+        "resourceDepth": "mention"
+      },
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
+      "commanders": [
+        {
+          "name": "The Tenth Doctor // Leela, Sevateem Warrior",
+          "slug": "the-tenth-doctor-leela-sevateem-warrior",
+          "scryfallId": "f1499f49-793b-4265-9ad0-883a431941ab"
+        }
+      ],
+      "cards": [],
+      "evidence": {
+        "strength": 0.65,
+        "independentSourceCount": 1,
+        "conversationDepth": "mention",
+        "communityReasoned": false,
+        "tested": false,
+        "notes": [
+          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
+        ]
+      },
+      "tags": [
+        "momentum",
+        "needs-research"
+      ],
+      "popularity": {
+        "edhrecRank": 5466,
+        "deckCount": 11,
+        "asOf": "2026-12-05"
+      },
+      "movement": {
+        "7d": 71.5,
+        "30d": 100,
+        "90d": 100
+      },
+      "fingerprint": "00f599df4b50a40a81797a56406319f3c5b8be8213016f971405f209d3bfd011",
+      "score": {
+        "total": 47,
+        "components": {
+          "obscurity": 90.6,
+          "community": 39.3,
+          "expert": 10,
+          "mechanical": 0,
+          "momentum": 100,
+          "validation": 0
+        },
+        "reasons": [
+          "Low current popularity leaves room for genuine discovery.",
+          "Recent movement suggests the idea is gaining attention."
+        ],
+        "modelVersion": "diamond-v1"
+      }
+    },
+    {
+      "id": "vic-fontaine-one-night-only-edhrec-momentum-2026-12-05",
+      "findingType": "discovery_signal",
+      "title": "Vic Fontaine, One Night Only is moving above its recent baseline",
+      "summary": "Vic Fontaine, One Night Only moved 78 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "source": {
+        "name": "EDHREC commander index",
+        "type": "other",
+        "url": "https://edhrec.com/commanders/vic-fontaine-one-night-only",
+        "creator": "EDHREC",
+        "resourceDepth": "mention"
+      },
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
+      "commanders": [
+        {
+          "name": "Vic Fontaine, One Night Only",
+          "slug": "vic-fontaine-one-night-only",
+          "scryfallId": "41887da1-5ff0-4785-a3ab-95fff12ca79e"
+        }
+      ],
+      "cards": [],
+      "evidence": {
+        "strength": 0.65,
+        "independentSourceCount": 1,
+        "conversationDepth": "mention",
+        "communityReasoned": false,
+        "tested": false,
+        "notes": [
+          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
+        ]
+      },
+      "tags": [
+        "momentum",
+        "needs-research"
+      ],
+      "popularity": {
+        "edhrecRank": 5490,
+        "deckCount": 11,
+        "asOf": "2026-12-05"
       },
       "movement": {
         "7d": 100,
         "30d": 100,
         "90d": 0
       },
-      "fingerprint": "85f60d84c4d52f595907b2a160952a7a918630bb742ff961348b08ee9b80e9e7",
+      "fingerprint": "4653143e25503893873fee3c9020f223256d56df6d1ec698109201b516aba073",
       "score": {
-        "total": 44.3,
+        "total": 47,
         "components": {
-          "obscurity": 81.6,
+          "obscurity": 90.6,
           "community": 39.3,
           "expert": 10,
           "mechanical": 0,
@@ -130,24 +322,24 @@
       }
     },
     {
-      "id": "baron-vladimir-harkonnen-edhrec-momentum-2026-12-04",
+      "id": "julian-bashir-frontier-doctor-edhrec-momentum-2026-12-05",
       "findingType": "discovery_signal",
-      "title": "Baron Vladimir Harkonnen is moving above its recent baseline",
-      "summary": "Baron Vladimir Harkonnen moved 190 rank places while adding 44 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "Julian Bashir, Frontier Doctor is moving above its recent baseline",
+      "summary": "Julian Bashir, Frontier Doctor moved 78 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/baron-vladimir-harkonnen",
+        "url": "https://edhrec.com/commanders/julian-bashir-frontier-doctor",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
       "commanders": [
         {
-          "name": "Baron Vladimir Harkonnen",
-          "slug": "baron-vladimir-harkonnen",
-          "scryfallId": "90923093-b29e-44d6-8e86-7e7c12dd3c92"
+          "name": "Julian Bashir, Frontier Doctor",
+          "slug": "julian-bashir-frontier-doctor",
+          "scryfallId": "0301c7fe-2acf-4f7b-9941-fd7e44a81e15"
         }
       ],
       "cards": [],
@@ -166,212 +358,20 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 2952,
-        "deckCount": 198,
-        "asOf": "2026-12-04"
-      },
-      "movement": {
-        "7d": 100,
-        "30d": 0,
-        "90d": 0
-      },
-      "fingerprint": "7f619c7f0513a87bc09a02bffd7b35946353c703b241caf7a721b4c6a81d4e41",
-      "score": {
-        "total": 43.7,
-        "components": {
-          "obscurity": 79.3,
-          "community": 39.3,
-          "expert": 10,
-          "mechanical": 0,
-          "momentum": 100,
-          "validation": 0
-        },
-        "reasons": [
-          "Low current popularity leaves room for genuine discovery.",
-          "Recent movement suggests the idea is gaining attention."
-        ],
-        "modelVersion": "diamond-v1"
-      }
-    },
-    {
-      "id": "reverend-mother-jessica-edhrec-momentum-2026-12-04",
-      "findingType": "discovery_signal",
-      "title": "Reverend Mother Jessica is moving above its recent baseline",
-      "summary": "Reverend Mother Jessica moved 193 rank places while adding 49 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
-      "source": {
-        "name": "EDHREC commander index",
-        "type": "other",
-        "url": "https://edhrec.com/commanders/reverend-mother-jessica",
-        "creator": "EDHREC",
-        "resourceDepth": "mention"
-      },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
-      "commanders": [
-        {
-          "name": "Reverend Mother Jessica",
-          "slug": "reverend-mother-jessica",
-          "scryfallId": "9dd5c140-dbde-4d2a-b957-e832f759f073"
-        }
-      ],
-      "cards": [],
-      "evidence": {
-        "strength": 0.65,
-        "independentSourceCount": 1,
-        "conversationDepth": "mention",
-        "communityReasoned": false,
-        "tested": false,
-        "notes": [
-          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
-        ]
-      },
-      "tags": [
-        "momentum",
-        "needs-research"
-      ],
-      "popularity": {
-        "edhrecRank": 2839,
-        "deckCount": 226,
-        "asOf": "2026-12-04"
-      },
-      "movement": {
-        "7d": 100,
-        "30d": 0,
-        "90d": 0
-      },
-      "fingerprint": "e0269c730a8b22801c4a1e660f772fb84f32e0ac2eed3ce666b3effa36c2627b",
-      "score": {
-        "total": 43.5,
-        "components": {
-          "obscurity": 78.8,
-          "community": 39.3,
-          "expert": 10,
-          "mechanical": 0,
-          "momentum": 100,
-          "validation": 0
-        },
-        "reasons": [
-          "Low current popularity leaves room for genuine discovery.",
-          "Recent movement suggests the idea is gaining attention."
-        ],
-        "modelVersion": "diamond-v1"
-      }
-    },
-    {
-      "id": "chani-blade-of-sietch-tabr-edhrec-momentum-2026-12-04",
-      "findingType": "discovery_signal",
-      "title": "Chani, Blade of Sietch Tabr is moving above its recent baseline",
-      "summary": "Chani, Blade of Sietch Tabr moved 129 rank places while adding 49 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
-      "source": {
-        "name": "EDHREC commander index",
-        "type": "other",
-        "url": "https://edhrec.com/commanders/chani-blade-of-sietch-tabr",
-        "creator": "EDHREC",
-        "resourceDepth": "mention"
-      },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
-      "commanders": [
-        {
-          "name": "Chani, Blade of Sietch Tabr",
-          "slug": "chani-blade-of-sietch-tabr",
-          "scryfallId": "6eb17c62-1ba0-4d5f-8947-ff04e09f0b84"
-        }
-      ],
-      "cards": [],
-      "evidence": {
-        "strength": 0.65,
-        "independentSourceCount": 1,
-        "conversationDepth": "mention",
-        "communityReasoned": false,
-        "tested": false,
-        "notes": [
-          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
-        ]
-      },
-      "tags": [
-        "momentum",
-        "needs-research"
-      ],
-      "popularity": {
-        "edhrecRank": 2702,
-        "deckCount": 276,
-        "asOf": "2026-12-04"
-      },
-      "movement": {
-        "7d": 100,
-        "30d": 0,
-        "90d": 0
-      },
-      "fingerprint": "9781484c3b95f920b8a8c9ea68bce2ae7418282c4f4463b73eb312af31d21036",
-      "score": {
-        "total": 43.3,
-        "components": {
-          "obscurity": 78,
-          "community": 39.3,
-          "expert": 10,
-          "mechanical": 0,
-          "momentum": 100,
-          "validation": 0
-        },
-        "reasons": [
-          "Low current popularity leaves room for genuine discovery.",
-          "Recent movement suggests the idea is gaining attention."
-        ],
-        "modelVersion": "diamond-v1"
-      }
-    },
-    {
-      "id": "alexander-ships-fool-edhrec-momentum-2026-12-04",
-      "findingType": "discovery_signal",
-      "title": "Alexander, Ship's Fool is moving above its recent baseline",
-      "summary": "Alexander, Ship's Fool moved 75 rank places while adding 39 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
-      "source": {
-        "name": "EDHREC commander index",
-        "type": "other",
-        "url": "https://edhrec.com/commanders/alexander-ships-fool",
-        "creator": "EDHREC",
-        "resourceDepth": "mention"
-      },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
-      "commanders": [
-        {
-          "name": "Alexander, Ship's Fool",
-          "slug": "alexander-ships-fool",
-          "scryfallId": "7c7d8bbd-7ee3-4e02-9978-403a84c29fe5"
-        }
-      ],
-      "cards": [],
-      "evidence": {
-        "strength": 0.65,
-        "independentSourceCount": 1,
-        "conversationDepth": "mention",
-        "communityReasoned": false,
-        "tested": false,
-        "notes": [
-          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
-        ]
-      },
-      "tags": [
-        "momentum",
-        "needs-research"
-      ],
-      "popularity": {
-        "edhrecRank": 2507,
-        "deckCount": 361,
-        "asOf": "2026-12-04"
+        "edhrecRank": 5490,
+        "deckCount": 11,
+        "asOf": "2026-12-05"
       },
       "movement": {
         "7d": 100,
         "30d": 100,
         "90d": 0
       },
-      "fingerprint": "678844c277d13471c93262cb54d0050ed2a425f5607973cc5a048acc90bf53e7",
+      "fingerprint": "216e42fd3bf328ca207815340783d89d7e548b03fbade8775157900cce64aab6",
       "score": {
-        "total": 43,
+        "total": 47,
         "components": {
-          "obscurity": 77,
+          "obscurity": 90.6,
           "community": 39.3,
           "expert": 10,
           "mechanical": 0,
@@ -386,24 +386,24 @@
       }
     },
     {
-      "id": "mohiam-imperial-truthsayer-edhrec-momentum-2026-12-04",
+      "id": "guinan-ancient-advisor-edhrec-momentum-2026-12-05",
       "findingType": "discovery_signal",
-      "title": "Mohiam, Imperial Truthsayer is moving above its recent baseline",
-      "summary": "Mohiam, Imperial Truthsayer moved 122 rank places while adding 60 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "Guinan, Ancient Advisor is moving above its recent baseline",
+      "summary": "Guinan, Ancient Advisor moved 109 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/mohiam-imperial-truthsayer",
+        "url": "https://edhrec.com/commanders/guinan-ancient-advisor",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
       "commanders": [
         {
-          "name": "Mohiam, Imperial Truthsayer",
-          "slug": "mohiam-imperial-truthsayer",
-          "scryfallId": "589100fa-b201-417f-ade3-5ad531b2d1c5"
+          "name": "Guinan, Ancient Advisor",
+          "slug": "guinan-ancient-advisor",
+          "scryfallId": "06fa6050-0f9d-46a2-9635-8d05899dbc49"
         }
       ],
       "cards": [],
@@ -422,20 +422,20 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 2479,
-        "deckCount": 375,
-        "asOf": "2026-12-04"
+        "edhrecRank": 5031,
+        "deckCount": 18,
+        "asOf": "2026-12-05"
       },
       "movement": {
         "7d": 100,
-        "30d": 0,
+        "30d": 100,
         "90d": 0
       },
-      "fingerprint": "59fc3f87f1611e7b849aea36d9b75d5f7a013c1002154790a8be6042de8920a7",
+      "fingerprint": "195f1167da9e32be6d3819f1a22b7a6fc137545b31ea2659f10f554b385406ff",
       "score": {
-        "total": 42.9,
+        "total": 46.5,
         "components": {
-          "obscurity": 76.8,
+          "obscurity": 88.7,
           "community": 39.3,
           "expert": 10,
           "mechanical": 0,
@@ -450,10 +450,138 @@
       }
     },
     {
-      "id": "princess-irulan-corrino-edhrec-momentum-2026-12-04",
+      "id": "paul-atreides-ducal-heir-edhrec-momentum-2026-12-05",
+      "findingType": "discovery_signal",
+      "title": "Paul Atreides, Ducal Heir is moving above its recent baseline",
+      "summary": "Paul Atreides, Ducal Heir moved 101 rank places while adding 9 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "source": {
+        "name": "EDHREC commander index",
+        "type": "other",
+        "url": "https://edhrec.com/commanders/paul-atreides-ducal-heir",
+        "creator": "EDHREC",
+        "resourceDepth": "mention"
+      },
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
+      "commanders": [
+        {
+          "name": "Paul Atreides, Ducal Heir",
+          "slug": "paul-atreides-ducal-heir",
+          "scryfallId": "30473f74-454b-4622-9c38-f71dea3b7139"
+        }
+      ],
+      "cards": [],
+      "evidence": {
+        "strength": 0.65,
+        "independentSourceCount": 1,
+        "conversationDepth": "mention",
+        "communityReasoned": false,
+        "tested": false,
+        "notes": [
+          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
+        ]
+      },
+      "tags": [
+        "momentum",
+        "needs-research"
+      ],
+      "popularity": {
+        "edhrecRank": 3718,
+        "deckCount": 74,
+        "asOf": "2026-12-05"
+      },
+      "movement": {
+        "7d": 100,
+        "30d": 0,
+        "90d": 0
+      },
+      "fingerprint": "b9a0039fd00d104d92277549ab9e339318ecffb84338640c407855ccee7c810d",
+      "score": {
+        "total": 44.8,
+        "components": {
+          "obscurity": 83.2,
+          "community": 39.3,
+          "expert": 10,
+          "mechanical": 0,
+          "momentum": 100,
+          "validation": 0
+        },
+        "reasons": [
+          "Low current popularity leaves room for genuine discovery.",
+          "Recent movement suggests the idea is gaining attention."
+        ],
+        "modelVersion": "diamond-v1"
+      }
+    },
+    {
+      "id": "amber-gristle-omaul-dragon-cultist-edhrec-momentum-2026-12-05",
+      "findingType": "discovery_signal",
+      "title": "Amber Gristle O'Maul // Dragon Cultist is moving above its recent baseline",
+      "summary": "Amber Gristle O'Maul // Dragon Cultist moved 75 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "source": {
+        "name": "EDHREC commander index",
+        "type": "other",
+        "url": "https://edhrec.com/commanders/amber-gristle-omaul-dragon-cultist",
+        "creator": "EDHREC",
+        "resourceDepth": "mention"
+      },
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
+      "commanders": [
+        {
+          "name": "Amber Gristle O'Maul // Dragon Cultist",
+          "slug": "amber-gristle-omaul-dragon-cultist",
+          "scryfallId": "34806912-daf8-4e5c-804f-af0858500438"
+        }
+      ],
+      "cards": [],
+      "evidence": {
+        "strength": 0.65,
+        "independentSourceCount": 1,
+        "conversationDepth": "mention",
+        "communityReasoned": false,
+        "tested": false,
+        "notes": [
+          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
+        ]
+      },
+      "tags": [
+        "momentum",
+        "needs-research"
+      ],
+      "popularity": {
+        "edhrecRank": 5441,
+        "deckCount": 11,
+        "asOf": "2026-12-05"
+      },
+      "movement": {
+        "7d": 71.5,
+        "30d": 0,
+        "90d": 0
+      },
+      "fingerprint": "57d089f354adb43581ae1cd504898a759b3f31143774b073c606490c0bb84df2",
+      "score": {
+        "total": 44.2,
+        "components": {
+          "obscurity": 90.6,
+          "community": 39.3,
+          "expert": 10,
+          "mechanical": 0,
+          "momentum": 71.5,
+          "validation": 0
+        },
+        "reasons": [
+          "Low current popularity leaves room for genuine discovery.",
+          "Recent movement suggests the idea is gaining attention."
+        ],
+        "modelVersion": "diamond-v1"
+      }
+    },
+    {
+      "id": "princess-irulan-corrino-edhrec-momentum-2026-12-05",
       "findingType": "discovery_signal",
       "title": "Princess Irulan Corrino is moving above its recent baseline",
-      "summary": "Princess Irulan Corrino moved 224 rank places while adding 378 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "summary": "Princess Irulan Corrino moved 73 rank places while adding 164 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
@@ -461,8 +589,8 @@
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
       "commanders": [
         {
           "name": "Princess Irulan Corrino",
@@ -486,20 +614,20 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 1393,
-        "deckCount": 1524,
-        "asOf": "2026-12-04"
+        "edhrecRank": 1320,
+        "deckCount": 1688,
+        "asOf": "2026-12-05"
       },
       "movement": {
         "7d": 100,
         "30d": 0,
         "90d": 0
       },
-      "fingerprint": "1686c5dff3ea06636a3af037d7c5e4eca8b8d748c9415e5d08228ed0a6616efe",
+      "fingerprint": "867c78ca37c3f26d89e1be7959720a428c55b6ea000b67b832e40af3f45d0c65",
       "score": {
-        "total": 40,
+        "total": 39.8,
         "components": {
-          "obscurity": 67.2,
+          "obscurity": 66.5,
           "community": 39.3,
           "expert": 10,
           "mechanical": 0,
@@ -514,134 +642,7 @@
       }
     },
     {
-      "id": "muaddib-prophet-foretold-edhrec-momentum-2026-12-04",
-      "findingType": "discovery_signal",
-      "title": "Muad'Dib, Prophet Foretold is moving above its recent baseline",
-      "summary": "Muad'Dib, Prophet Foretold moved 129 rank places while adding 332 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
-      "source": {
-        "name": "EDHREC commander index",
-        "type": "other",
-        "url": "https://edhrec.com/commanders/muaddib-prophet-foretold",
-        "creator": "EDHREC",
-        "resourceDepth": "mention"
-      },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
-      "commanders": [
-        {
-          "name": "Muad'Dib, Prophet Foretold",
-          "slug": "muaddib-prophet-foretold",
-          "scryfallId": "3259dcf4-ed05-4d7e-93ed-d9b17f8e2a8a"
-        }
-      ],
-      "cards": [],
-      "evidence": {
-        "strength": 0.65,
-        "independentSourceCount": 1,
-        "conversationDepth": "mention",
-        "communityReasoned": false,
-        "tested": false,
-        "notes": [
-          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
-        ]
-      },
-      "tags": [
-        "momentum",
-        "needs-research"
-      ],
-      "popularity": {
-        "edhrecRank": 1189,
-        "deckCount": 2016,
-        "asOf": "2026-12-04"
-      },
-      "movement": {
-        "7d": 100,
-        "30d": 0,
-        "90d": 0
-      },
-      "fingerprint": "ea6602efd309bb90e07328df2918fc6d20173e832d5d946dd3a6f1dab72ce89d",
-      "score": {
-        "total": 39.4,
-        "components": {
-          "obscurity": 65,
-          "community": 39.3,
-          "expert": 10,
-          "mechanical": 0,
-          "momentum": 100,
-          "validation": 0
-        },
-        "reasons": [
-          "Low current popularity leaves room for genuine discovery.",
-          "Recent movement suggests the idea is gaining attention."
-        ],
-        "modelVersion": "diamond-v1"
-      }
-    },
-    {
-      "id": "the-noble-serpent-edhrec-momentum-2026-12-04",
-      "findingType": "discovery_signal",
-      "title": "The Noble Serpent is moving above its recent baseline",
-      "summary": "The Noble Serpent moved 79 rank places while adding 17 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
-      "source": {
-        "name": "EDHREC commander index",
-        "type": "other",
-        "url": "https://edhrec.com/commanders/the-noble-serpent",
-        "creator": "EDHREC",
-        "resourceDepth": "mention"
-      },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
-      "commanders": [
-        {
-          "name": "The Noble Serpent",
-          "slug": "the-noble-serpent",
-          "scryfallId": "a1510c0a-30d8-48b3-857f-6214f5e0efaf"
-        }
-      ],
-      "cards": [],
-      "evidence": {
-        "strength": 0.65,
-        "independentSourceCount": 1,
-        "conversationDepth": "mention",
-        "communityReasoned": false,
-        "tested": false,
-        "notes": [
-          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
-        ]
-      },
-      "tags": [
-        "momentum",
-        "needs-research"
-      ],
-      "popularity": {
-        "edhrecRank": 3121,
-        "deckCount": 159,
-        "asOf": "2026-12-04"
-      },
-      "movement": {
-        "7d": 0,
-        "30d": 0,
-        "90d": 0
-      },
-      "fingerprint": "8777dde088ade6728c04a5f8a5ffaf480ec37deeb867a6b2bbf37c84cc60e2a5",
-      "score": {
-        "total": 33.9,
-        "components": {
-          "obscurity": 80.2,
-          "community": 39.3,
-          "expert": 10,
-          "mechanical": 0,
-          "momentum": 0,
-          "validation": 0
-        },
-        "reasons": [
-          "Low current popularity leaves room for genuine discovery."
-        ],
-        "modelVersion": "diamond-v1"
-      }
-    },
-    {
-      "id": "tyvar-the-pummeler-discussion-momentum-2026-12-04",
+      "id": "tyvar-the-pummeler-discussion-momentum-2026-12-05",
       "findingType": "discovery_signal",
       "title": "Tyvar, the Pummeler is being discussed faster than it is being built",
       "summary": "Tyvar, the Pummeler was named by 3 independent sources across 2 days in the last 30, against 3 coverage records in the 30 before, while its indexed deck count moved -1.0%. Interest running ahead of adoption is an early signal for investigation, not proof of a community consensus or a competitive result.",
@@ -652,8 +653,8 @@
         "creator": "MTG Edge Lord",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
       "commanders": [
         {
           "name": "Tyvar, the Pummeler",
@@ -669,7 +670,7 @@
         "communityReasoned": false,
         "tested": false,
         "notes": [
-          "Derived from 6 coverage records across 3 independent sources in the 30 days to 2026-12-04. Each source is linked from its own finding; this one aggregates dates and attribution only."
+          "Derived from 6 coverage records across 3 independent sources in the 30 days to 2026-12-05. Each source is linked from its own finding; this one aggregates dates and attribution only."
         ]
       },
       "tags": [
@@ -678,16 +679,16 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 1847,
-        "deckCount": 859,
-        "asOf": "2026-12-04"
+        "edhrecRank": 1851,
+        "deckCount": 858,
+        "asOf": "2026-12-05"
       },
       "movement": {
         "7d": 0,
         "30d": 0,
         "90d": 0
       },
-      "fingerprint": "d5316ba0bc94a425075c8576e634568100e9173edc8dbeb882ab0a1ea0853c7d",
+      "fingerprint": "b1c2cc5207adb2eccfc2f69514044ba1525a31d12a25b4a504a1b794d859202f",
       "score": {
         "total": 31.1,
         "components": {
@@ -706,10 +707,10 @@
       }
     },
     {
-      "id": "toshiro-umezawa-discussion-momentum-2026-12-04",
+      "id": "toshiro-umezawa-discussion-momentum-2026-12-05",
       "findingType": "discovery_signal",
       "title": "Toshiro Umezawa is being discussed faster than it is being built",
-      "summary": "Toshiro Umezawa was named by 2 independent sources across 2 days in the last 30, against 1 coverage record in the 30 before, while its indexed deck count moved 0.8%. Interest running ahead of adoption is an early signal for investigation, not proof of a community consensus or a competitive result.",
+      "summary": "Toshiro Umezawa was named by 2 independent sources across 2 days in the last 30, against 1 coverage record in the 30 before, while its indexed deck count moved 0.7%. Interest running ahead of adoption is an early signal for investigation, not proof of a community consensus or a competitive result.",
       "source": {
         "name": "Community coverage trend",
         "type": "other",
@@ -717,8 +718,8 @@
         "creator": "MTG Edge Lord",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
       "commanders": [
         {
           "name": "Toshiro Umezawa",
@@ -734,7 +735,7 @@
         "communityReasoned": false,
         "tested": false,
         "notes": [
-          "Derived from 4 coverage records across 2 independent sources in the 30 days to 2026-12-04. Each source is linked from its own finding; this one aggregates dates and attribution only."
+          "Derived from 4 coverage records across 2 independent sources in the 30 days to 2026-12-05. Each source is linked from its own finding; this one aggregates dates and attribution only."
         ]
       },
       "tags": [
@@ -743,16 +744,16 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 1134,
-        "deckCount": 2197,
-        "asOf": "2026-12-04"
+        "edhrecRank": 1136,
+        "deckCount": 2196,
+        "asOf": "2026-12-05"
       },
       "movement": {
         "7d": 0,
         "30d": 0,
         "90d": 0
       },
-      "fingerprint": "38319a05a50dc3f3ac9dab5bd95947ff21790128b467b2b479041fb22c1adb71",
+      "fingerprint": "080aa24447295dcd1e9c8395f7cbe613fc757622349ff413ae57730351a0f334",
       "score": {
         "total": 27.6,
         "components": {
@@ -771,35 +772,35 @@
       }
     },
     {
-      "id": "sephara-skys-blade-discussion-momentum-2026-12-04",
+      "id": "ruxa-patient-professor-discussion-momentum-2026-12-05",
       "findingType": "discovery_signal",
-      "title": "Sephara, Sky's Blade is being discussed faster than it is being built",
-      "summary": "Sephara, Sky's Blade was named by 2 independent sources across 3 days in the last 30, against 1 coverage record in the 30 before, while its indexed deck count moved 0.9%. Interest running ahead of adoption is an early signal for investigation, not proof of a community consensus or a competitive result.",
+      "title": "Ruxa, Patient Professor is being discussed faster than it is being built",
+      "summary": "Ruxa, Patient Professor was named by 2 independent sources across 2 days in the last 30, against 1 coverage record in the 30 before, while its indexed deck count moved 0.3%. Interest running ahead of adoption is an early signal for investigation, not proof of a community consensus or a competitive result.",
       "source": {
         "name": "Community coverage trend",
         "type": "other",
-        "url": "https://edhrec.com/commanders/sephara-skys-blade",
+        "url": "https://edhrec.com/commanders/ruxa-patient-professor",
         "creator": "MTG Edge Lord",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
       "commanders": [
         {
-          "name": "Sephara, Sky's Blade",
-          "slug": "sephara-skys-blade",
-          "scryfallId": "729ee848-6c27-4202-b2bc-605f45209468"
+          "name": "Ruxa, Patient Professor",
+          "slug": "ruxa-patient-professor",
+          "scryfallId": "e07b8142-6a49-46e7-b862-41f89a59b894"
         }
       ],
       "cards": [],
       "evidence": {
-        "strength": 0.33,
+        "strength": 0.30000000000000004,
         "independentSourceCount": 2,
         "conversationDepth": "mention",
         "communityReasoned": false,
         "tested": false,
         "notes": [
-          "Derived from 5 coverage records across 2 independent sources in the 30 days to 2026-12-04. Each source is linked from its own finding; this one aggregates dates and attribution only."
+          "Derived from 3 coverage records across 2 independent sources in the 30 days to 2026-12-05. Each source is linked from its own finding; this one aggregates dates and attribution only."
         ]
       },
       "tags": [
@@ -808,24 +809,24 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 1061,
-        "deckCount": 2395,
-        "asOf": "2026-12-04"
+        "edhrecRank": 831,
+        "deckCount": 3362,
+        "asOf": "2026-12-05"
       },
       "movement": {
-        "7d": 0,
+        "7d": 1.3,
         "30d": 0,
         "90d": 0
       },
-      "fingerprint": "473bb3450009dca4601851f0449dddcb698bd7cf9a14d03cca6d772d1305ced4",
+      "fingerprint": "089653707398054ce0322fb18b673c5afa215047ac757d201239a11d7b05948f",
       "score": {
-        "total": 27.5,
+        "total": 26.4,
         "components": {
-          "obscurity": 63.6,
-          "community": 31.9,
+          "obscurity": 60.5,
+          "community": 30.5,
           "expert": 10,
           "mechanical": 0,
-          "momentum": 0,
+          "momentum": 1.3,
           "validation": 0
         },
         "reasons": [
@@ -836,7 +837,7 @@
       }
     },
     {
-      "id": "gornog-the-red-reaper-discussion-momentum-2026-12-04",
+      "id": "gornog-the-red-reaper-discussion-momentum-2026-12-05",
       "findingType": "discovery_signal",
       "title": "Gornog, the Red Reaper is being discussed faster than it is being built",
       "summary": "Gornog, the Red Reaper was named by 2 independent sources across 2 days in the last 30, against 0 coverage records in the 30 before, while its indexed deck count moved -2.8%. Interest running ahead of adoption is an early signal for investigation, not proof of a community consensus or a competitive result.",
@@ -847,8 +848,8 @@
         "creator": "MTG Edge Lord",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
       "commanders": [
         {
           "name": "Gornog, the Red Reaper",
@@ -864,7 +865,7 @@
         "communityReasoned": false,
         "tested": false,
         "notes": [
-          "Derived from 4 coverage records across 2 independent sources in the 30 days to 2026-12-04. Each source is linked from its own finding; this one aggregates dates and attribution only."
+          "Derived from 4 coverage records across 2 independent sources in the 30 days to 2026-12-05. Each source is linked from its own finding; this one aggregates dates and attribution only."
         ]
       },
       "tags": [
@@ -874,15 +875,15 @@
       ],
       "popularity": {
         "edhrecRank": 661,
-        "deckCount": 4682,
-        "asOf": "2026-12-04"
+        "deckCount": 4679,
+        "asOf": "2026-12-05"
       },
       "movement": {
-        "7d": 0.4,
+        "7d": 0,
         "30d": 0,
         "90d": 0
       },
-      "fingerprint": "a6b42de6526e951f697b991ab89489988972a0e59dd58faef7fb182ef1e2df4c",
+      "fingerprint": "b9198d94b30c8edbd16f63836aee795011390e92020d214ba637db3360b9fd34",
       "score": {
         "total": 26.2,
         "components": {
@@ -890,7 +891,7 @@
           "community": 34.6,
           "expert": 10,
           "mechanical": 0,
-          "momentum": 0.4,
+          "momentum": 0,
           "validation": 0
         },
         "reasons": [
@@ -900,10 +901,10 @@
       }
     },
     {
-      "id": "rakdos-the-muscle-discussion-momentum-2026-12-04",
+      "id": "rakdos-the-muscle-discussion-momentum-2026-12-05",
       "findingType": "discovery_signal",
       "title": "Rakdos, the Muscle is being discussed faster than it is being built",
-      "summary": "Rakdos, the Muscle was named by 2 independent sources across 2 days in the last 30, against 0 coverage records in the 30 before, while its indexed deck count moved -1.2%. Interest running ahead of adoption is an early signal for investigation, not proof of a community consensus or a competitive result.",
+      "summary": "Rakdos, the Muscle was named by 2 independent sources across 2 days in the last 30, against 0 coverage records in the 30 before, while its indexed deck count moved -1.3%. Interest running ahead of adoption is an early signal for investigation, not proof of a community consensus or a competitive result.",
       "source": {
         "name": "Community coverage trend",
         "type": "other",
@@ -911,8 +912,8 @@
         "creator": "MTG Edge Lord",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
       "commanders": [
         {
           "name": "Rakdos, the Muscle",
@@ -928,7 +929,7 @@
         "communityReasoned": false,
         "tested": false,
         "notes": [
-          "Derived from 4 coverage records across 2 independent sources in the 30 days to 2026-12-04. Each source is linked from its own finding; this one aggregates dates and attribution only."
+          "Derived from 4 coverage records across 2 independent sources in the 30 days to 2026-12-05. Each source is linked from its own finding; this one aggregates dates and attribution only."
         ]
       },
       "tags": [
@@ -937,16 +938,16 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 608,
-        "deckCount": 5202,
-        "asOf": "2026-12-04"
+        "edhrecRank": 609,
+        "deckCount": 5196,
+        "asOf": "2026-12-05"
       },
       "movement": {
         "7d": 0,
         "30d": 0,
         "90d": 0
       },
-      "fingerprint": "9488c10d6de20de3243e85d499d13d1df90e1bc521708d11a9298e15478e09fc",
+      "fingerprint": "2565cf2be26d3da20d7a37383d8b442019d4f543f6a56aff61faf2ee28730dbc",
       "score": {
         "total": 25.9,
         "components": {
@@ -964,10 +965,10 @@
       }
     },
     {
-      "id": "zurgo-helmsmasher-discussion-momentum-2026-12-04",
+      "id": "zurgo-helmsmasher-discussion-momentum-2026-12-05",
       "findingType": "discovery_signal",
       "title": "Zurgo Helmsmasher is being discussed faster than it is being built",
-      "summary": "Zurgo Helmsmasher was named by 2 independent sources across 2 days in the last 30, against 0 coverage records in the 30 before, while its indexed deck count moved 0.1%. Interest running ahead of adoption is an early signal for investigation, not proof of a community consensus or a competitive result.",
+      "summary": "Zurgo Helmsmasher was named by 2 independent sources across 2 days in the last 30, against 0 coverage records in the 30 before, while its indexed deck count moved 0.2%. Interest running ahead of adoption is an early signal for investigation, not proof of a community consensus or a competitive result.",
       "source": {
         "name": "Community coverage trend",
         "type": "other",
@@ -975,8 +976,8 @@
         "creator": "MTG Edge Lord",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-04",
-      "observedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-12-05",
+      "observedAt": "2026-12-05T00:00:00.000Z",
       "commanders": [
         {
           "name": "Zurgo Helmsmasher",
@@ -992,7 +993,7 @@
         "communityReasoned": false,
         "tested": false,
         "notes": [
-          "Derived from 4 coverage records across 2 independent sources in the 30 days to 2026-12-04. Each source is linked from its own finding; this one aggregates dates and attribution only."
+          "Derived from 4 coverage records across 2 independent sources in the 30 days to 2026-12-05. Each source is linked from its own finding; this one aggregates dates and attribution only."
         ]
       },
       "tags": [
@@ -1002,15 +1003,15 @@
       ],
       "popularity": {
         "edhrecRank": 539,
-        "deckCount": 5837,
-        "asOf": "2026-12-04"
+        "deckCount": 5841,
+        "asOf": "2026-12-05"
       },
       "movement": {
         "7d": 0,
         "30d": 0,
         "90d": 0
       },
-      "fingerprint": "3d9e35c344a3080bdb30845d36bdd31eff12e53f65146418eab708f43b3726a8",
+      "fingerprint": "388c0f9682da021dd3c5431608b1edc2b32bbed584a589539c193e7fe8ab05fc",
       "score": {
         "total": 25.5,
         "components": {
