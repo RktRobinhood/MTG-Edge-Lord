@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "cd5dcac3840a62c6",
-  "generatedAt": "2026-12-06T18:42:53.141Z",
+  "dataVersion": "62d25b4d62225423",
+  "generatedAt": "2026-12-07T23:48:03.651Z",
   "files": {
     "findings.json": {
-      "sha256": "2d6d10e3ba1f0074318c273148554c9c48c402d7e4a1290d9f2f4c6c98862221",
-      "bytes": 123362
+      "sha256": "b349f74f1e13dfd8ab2a2f0d061d3c21171993e2774ef9dacdaa2144fe5c991f",
+      "bytes": 123201
     },
     "commanders.json": {
-      "sha256": "ee82e916183727ac5231cb80abc20b5fc080477d1d86e04ae3aaae5df575c81b",
-      "bytes": 1538902
+      "sha256": "f91b5da944fe4cb073bfe139d4f2c3e8c222273cbfb1b46fdcc88076cb022c9e",
+      "bytes": 1537029
     },
     "commander-detail.json": {
-      "sha256": "b29ffd72f58b04255a72a8d3e6e919c5f6a8b9cd2d59416613479df0e737bca2",
+      "sha256": "3a4c2f7e3d2087ff23ae46486a51694391150b7adfeca3eb8ea30f64b6aae753",
       "bytes": 1270145
     },
     "hidden-cards.json": {
@@ -28,8 +28,8 @@
       "bytes": 82530
     },
     "archive.json": {
-      "sha256": "173b03fa055e0ad5761de96617043b1b92e625a8d04e9d9f46f1c319deb09deb",
-      "bytes": 269974
+      "sha256": "6acb091c20053278dc09cb4c45c8b2d3732c5a1250dfc5a73a5f1a2339ff9cbc",
+      "bytes": 274830
     }
   }
 }
