@@ -112,6 +112,66 @@
       "publishedAt": "2026-10-13"
     },
     {
+      "findingId": "six-retrace-bauble-engine-2026-12-16",
+      "title": "Six turns spare lands into repeat Baubles, and three builders point that engine at three different finishes",
+      "summary": "Six gives nonland permanents in your graveyard retrace on your own turn, so every extra land becomes another cast of something already used. This primer starts with free Baubles: replay one several times, draw a fresh hand next upkeep, and fill the graveyard with lands for Lumra or Aftermath Analyst to return all at once. From there it can go wide, loop lands or make infinite mana. An EDHREC artifact build reached the same Bauble engine separately but ends on big recurring threats, while another EDHREC build uses Six to rebuy Basking Broodscale combo pieces after removal. Graveyard exile is the shared weakness.",
+      "name": "six baubles mono green storm v11 (Archidekt primer)",
+      "type": "primer",
+      "url": "https://archidekt.com/decks/9209989",
+      "creator": "jnamtg",
+      "resourceDepth": "primer",
+      "commanders": [
+        {
+          "name": "Six",
+          "slug": "six",
+          "scryfallId": "f9246b68-580f-4f53-883d-7900880e4b0d"
+        }
+      ],
+      "cards": [
+        {
+          "name": "Aftermath Analyst",
+          "slug": "aftermath-analyst",
+          "scryfallId": "66f135b4-8cb3-4a4e-86ae-81a3cf4b7259"
+        },
+        {
+          "name": "Basking Broodscale",
+          "slug": "basking-broodscale",
+          "scryfallId": "5feba5d6-99a6-4e9b-8a7d-90d955868fc3"
+        },
+        {
+          "name": "Groundskeeper",
+          "slug": "groundskeeper",
+          "scryfallId": "30444f88-5a7e-46bc-ab0c-17e62fae2457"
+        },
+        {
+          "name": "Lion's Eye Diamond",
+          "slug": "lions-eye-diamond",
+          "scryfallId": "758f95f8-bcb0-43ae-b474-56ebd855951e"
+        },
+        {
+          "name": "Lumra, Bellow of the Woods",
+          "slug": "lumra-bellow-of-the-woods",
+          "scryfallId": "ae4f3aaf-3960-48cd-b34b-32e4ae5ae088"
+        },
+        {
+          "name": "Mishra's Bauble",
+          "slug": "mishras-bauble",
+          "scryfallId": "45bbbf9b-8fee-4c32-a513-02dac6ac8a39"
+        },
+        {
+          "name": "Sarinth Steelseeker",
+          "slug": "sarinth-steelseeker",
+          "scryfallId": "d96761b2-eb9c-4963-a496-ba53a01f4b17"
+        },
+        {
+          "name": "Urza's Bauble",
+          "slug": "urzas-bauble",
+          "scryfallId": "29175e6b-a2ab-4373-8093-cb372aa8c7d0"
+        }
+      ],
+      "publishedAt": "2026-09-27"
+    },
+    {
       "findingId": "oswald-fiddlebender-secret-commander-2026-09-30",
       "title": "Oswald Fiddlebender is a tutor chassis, and three builders aim it at three different artifacts",
       "summary": "Oswald sacrifices an artifact to put one costing exactly one more onto the battlefield, so a mono-white deck gets to pick its real win condition from the library each game. One primer climbs from two-drops to Monument to Endurance, then copies it, because each copy can make every opponent lose 3 life once a turn off a discard. An unrelated build climbs one step further to Giggling Skitterspike and grows it with Modular counters. The cEDH Decklist Database's Brewer's Corner lists a third, competitive route that chains into Marvin, Murderous Mimic and Pili-Pala for combo turns 3-4. Same commander, three payloads that share little beyond the chain.",

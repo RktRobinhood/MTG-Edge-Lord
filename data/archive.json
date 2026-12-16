@@ -102,6 +102,31 @@
       }
     },
     {
+      "slug": "sam-kirk-xenoanthropologist",
+      "name": "Sam Kirk, Xenoanthropologist",
+      "firstSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-16",
+      "findingIds": [
+        "sam-kirk-xenoanthropologist-edhrec-momentum-2026-12-16"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/sam-kirk-xenoanthropologist",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5161,
+        "deckCount": 16,
+        "asOf": "2026-12-16"
+      }
+    },
+    {
       "slug": "sengir-the-dark-baron-vial-smasher-the-fierce",
       "name": "Sengir, the Dark Baron // Vial Smasher the Fierce",
       "firstSurfacedAt": "2026-12-16",
@@ -123,6 +148,31 @@
       "popularityAtFirstSurface": {
         "edhrecRank": 4837,
         "deckCount": 21,
+        "asOf": "2026-12-16"
+      }
+    },
+    {
+      "slug": "six",
+      "name": "Six",
+      "firstSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-16",
+      "findingIds": [
+        "six-retrace-bauble-engine-2026-12-16"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "deep_dive_resource"
+      ],
+      "sources": [
+        {
+          "name": "six baubles mono green storm v11 (Archidekt primer)",
+          "url": "https://archidekt.com/decks/9209989",
+          "creator": "jnamtg"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 815,
+        "deckCount": 3506,
         "asOf": "2026-12-16"
       }
     },
@@ -173,6 +223,31 @@
       "popularityAtFirstSurface": {
         "edhrecRank": 5738,
         "deckCount": 8,
+        "asOf": "2026-12-16"
+      }
+    },
+    {
+      "slug": "xeketh-revenist-faithful",
+      "name": "Xeketh, Revenist Faithful",
+      "firstSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-16",
+      "findingIds": [
+        "xeketh-revenist-faithful-edhrec-momentum-2026-12-16"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/xeketh-revenist-faithful",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 2952,
+        "deckCount": 202,
         "asOf": "2026-12-16"
       }
     },
@@ -1465,11 +1540,12 @@
       "slug": "ambassador-kehleyr",
       "name": "Ambassador K'Ehleyr",
       "firstSurfacedAt": "2026-11-28",
-      "lastSurfacedAt": "2026-11-28",
+      "lastSurfacedAt": "2026-12-16",
       "findingIds": [
-        "ambassador-kehleyr-edhrec-momentum-2026-11-28"
+        "ambassador-kehleyr-edhrec-momentum-2026-11-28",
+        "ambassador-kehleyr-edhrec-momentum-2026-12-16"
       ],
-      "timesSurfaced": 1,
+      "timesSurfaced": 2,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -1718,7 +1794,7 @@
       "slug": "paul-atreides-ducal-heir",
       "name": "Paul Atreides, Ducal Heir",
       "firstSurfacedAt": "2026-11-27",
-      "lastSurfacedAt": "2026-12-14",
+      "lastSurfacedAt": "2026-12-16",
       "findingIds": [
         "paul-atreides-ducal-heir-edhrec-momentum-2026-11-27",
         "paul-atreides-ducal-heir-edhrec-momentum-2026-11-29",
@@ -1726,9 +1802,10 @@
         "paul-atreides-ducal-heir-edhrec-momentum-2026-12-03",
         "paul-atreides-ducal-heir-edhrec-momentum-2026-12-05",
         "paul-atreides-ducal-heir-edhrec-momentum-2026-12-11",
-        "paul-atreides-ducal-heir-edhrec-momentum-2026-12-14"
+        "paul-atreides-ducal-heir-edhrec-momentum-2026-12-14",
+        "paul-atreides-ducal-heir-edhrec-momentum-2026-12-16"
       ],
-      "timesSurfaced": 7,
+      "timesSurfaced": 8,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -2511,7 +2588,7 @@
       "slug": "princess-irulan-corrino",
       "name": "Princess Irulan Corrino",
       "firstSurfacedAt": "2026-11-20",
-      "lastSurfacedAt": "2026-12-14",
+      "lastSurfacedAt": "2026-12-16",
       "findingIds": [
         "princess-irulan-corrino-edhrec-momentum-2026-11-20",
         "princess-irulan-corrino-edhrec-momentum-2026-11-21",
@@ -2527,9 +2604,10 @@
         "princess-irulan-corrino-edhrec-momentum-2026-12-04",
         "princess-irulan-corrino-edhrec-momentum-2026-12-05",
         "princess-irulan-corrino-edhrec-momentum-2026-12-11",
-        "princess-irulan-corrino-edhrec-momentum-2026-12-14"
+        "princess-irulan-corrino-edhrec-momentum-2026-12-14",
+        "princess-irulan-corrino-edhrec-momentum-2026-12-16"
       ],
-      "timesSurfaced": 15,
+      "timesSurfaced": 16,
       "findingTypes": [
         "discovery_signal"
       ],

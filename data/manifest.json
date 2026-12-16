@@ -1,35 +1,35 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "afdc53d181554de7",
-  "generatedAt": "2026-12-16T04:44:10.782Z",
+  "dataVersion": "dd076b6575e9b8c9",
+  "generatedAt": "2026-12-16T19:55:02.497Z",
   "files": {
     "findings.json": {
-      "sha256": "b4597b04b6e846c67da137c544ffa1739bc7f4892e946021b2998749724a9478",
-      "bytes": 110026
+      "sha256": "dba781244438121872857b7c2f3cec75eb0a6946bc1f45f441371fba0e3a2138",
+      "bytes": 115512
     },
     "commanders.json": {
-      "sha256": "a4737a2f1df72fd17ee0c0fb97c925effc2eb1a4612bc11d6cd54aa3c6e574e6",
-      "bytes": 1658530
+      "sha256": "1d27baabc9a46da91816158a09cfb9dda2cbae4884aaff36a6f3a5b9525deb39",
+      "bytes": 1660340
     },
     "commander-detail.json": {
-      "sha256": "3d6c0a7f893b4d79b63249ad5414c050a05b6393cdf8665f09f5b25fc159e054",
+      "sha256": "d905e897d58e7e650d23f851c69edd227e7e68a7ebd50e9f1a9551c7a3e7057f",
       "bytes": 1273684
     },
     "hidden-cards.json": {
-      "sha256": "fb7a409c57bbe303631868b813ef95342bb558f5df9ecfde5b3e8118d6c91c4d",
-      "bytes": 67427
+      "sha256": "9a8fcd7efe9b6b1e52622f27dbaba0e1a655da7e4175c649427a5cdae627cd8d",
+      "bytes": 71877
     },
     "community-resources.json": {
-      "sha256": "f0edeb9763f9da60ee4a1febf05ff7a4b6616e4c3d065fc9083168f631247553",
-      "bytes": 38655
+      "sha256": "f47a3a0a063447f4cec1d1f78b1447bec0e115dfc4889458c71e222aa61b52e9",
+      "bytes": 41218
     },
     "relationships/card-commander.json": {
-      "sha256": "318eef3365bf476a46ff9bd146bfb59602a5ca158b8a489580dacb574fd9e36e",
-      "bytes": 82530
+      "sha256": "3e37dbdcefa2861a454e3957b5650c9cb3b28609e6e2c818554885506ccdd6c2",
+      "bytes": 88923
     },
     "archive.json": {
-      "sha256": "19ffb8954156dad8c3832a4b4d3c0bbe3296a39eb87feabc8ad41975abd5ab6f",
-      "bytes": 296720
+      "sha256": "8cffae28221ed023e619b293dc3cc3bcc1d7a4b2f375cbb44f07763eccd4840c",
+      "bytes": 298901
     }
   }
 }

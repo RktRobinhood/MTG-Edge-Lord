@@ -1427,6 +1427,174 @@
       ]
     },
     {
+      "name": "Aftermath Analyst",
+      "slug": "aftermath-analyst",
+      "scryfallId": "66f135b4-8cb3-4a4e-86ae-81a3cf4b7259",
+      "findingIds": [
+        "six-retrace-bauble-engine-2026-12-16"
+      ],
+      "diamondScore": 57,
+      "momentum": 0,
+      "commanders": [
+        {
+          "name": "Six",
+          "slug": "six",
+          "scryfallId": "f9246b68-580f-4f53-883d-7900880e4b0d",
+          "relationshipScore": 17,
+          "findingIds": [
+            "six-retrace-bauble-engine-2026-12-16"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Basking Broodscale",
+      "slug": "basking-broodscale",
+      "scryfallId": "5feba5d6-99a6-4e9b-8a7d-90d955868fc3",
+      "findingIds": [
+        "six-retrace-bauble-engine-2026-12-16"
+      ],
+      "diamondScore": 57,
+      "momentum": 0,
+      "commanders": [
+        {
+          "name": "Six",
+          "slug": "six",
+          "scryfallId": "f9246b68-580f-4f53-883d-7900880e4b0d",
+          "relationshipScore": 17,
+          "findingIds": [
+            "six-retrace-bauble-engine-2026-12-16"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Groundskeeper",
+      "slug": "groundskeeper",
+      "scryfallId": "30444f88-5a7e-46bc-ab0c-17e62fae2457",
+      "findingIds": [
+        "six-retrace-bauble-engine-2026-12-16"
+      ],
+      "diamondScore": 57,
+      "momentum": 0,
+      "commanders": [
+        {
+          "name": "Six",
+          "slug": "six",
+          "scryfallId": "f9246b68-580f-4f53-883d-7900880e4b0d",
+          "relationshipScore": 17,
+          "findingIds": [
+            "six-retrace-bauble-engine-2026-12-16"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lion's Eye Diamond",
+      "slug": "lions-eye-diamond",
+      "scryfallId": "758f95f8-bcb0-43ae-b474-56ebd855951e",
+      "findingIds": [
+        "six-retrace-bauble-engine-2026-12-16"
+      ],
+      "diamondScore": 57,
+      "momentum": 0,
+      "commanders": [
+        {
+          "name": "Six",
+          "slug": "six",
+          "scryfallId": "f9246b68-580f-4f53-883d-7900880e4b0d",
+          "relationshipScore": 17,
+          "findingIds": [
+            "six-retrace-bauble-engine-2026-12-16"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lumra, Bellow of the Woods",
+      "slug": "lumra-bellow-of-the-woods",
+      "scryfallId": "ae4f3aaf-3960-48cd-b34b-32e4ae5ae088",
+      "findingIds": [
+        "six-retrace-bauble-engine-2026-12-16"
+      ],
+      "diamondScore": 57,
+      "momentum": 0,
+      "commanders": [
+        {
+          "name": "Six",
+          "slug": "six",
+          "scryfallId": "f9246b68-580f-4f53-883d-7900880e4b0d",
+          "relationshipScore": 17,
+          "findingIds": [
+            "six-retrace-bauble-engine-2026-12-16"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mishra's Bauble",
+      "slug": "mishras-bauble",
+      "scryfallId": "45bbbf9b-8fee-4c32-a513-02dac6ac8a39",
+      "findingIds": [
+        "six-retrace-bauble-engine-2026-12-16"
+      ],
+      "diamondScore": 57,
+      "momentum": 0,
+      "commanders": [
+        {
+          "name": "Six",
+          "slug": "six",
+          "scryfallId": "f9246b68-580f-4f53-883d-7900880e4b0d",
+          "relationshipScore": 17,
+          "findingIds": [
+            "six-retrace-bauble-engine-2026-12-16"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sarinth Steelseeker",
+      "slug": "sarinth-steelseeker",
+      "scryfallId": "d96761b2-eb9c-4963-a496-ba53a01f4b17",
+      "findingIds": [
+        "six-retrace-bauble-engine-2026-12-16"
+      ],
+      "diamondScore": 57,
+      "momentum": 0,
+      "commanders": [
+        {
+          "name": "Six",
+          "slug": "six",
+          "scryfallId": "f9246b68-580f-4f53-883d-7900880e4b0d",
+          "relationshipScore": 17,
+          "findingIds": [
+            "six-retrace-bauble-engine-2026-12-16"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Urza's Bauble",
+      "slug": "urzas-bauble",
+      "scryfallId": "29175e6b-a2ab-4373-8093-cb372aa8c7d0",
+      "findingIds": [
+        "six-retrace-bauble-engine-2026-12-16"
+      ],
+      "diamondScore": 57,
+      "momentum": 0,
+      "commanders": [
+        {
+          "name": "Six",
+          "slug": "six",
+          "scryfallId": "f9246b68-580f-4f53-883d-7900880e4b0d",
+          "relationshipScore": 17,
+          "findingIds": [
+            "six-retrace-bauble-engine-2026-12-16"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Axis of Mortality",
       "slug": "axis-of-mortality",
       "scryfallId": "3b9d72a8-8acf-42c6-8adf-cbaecb4a985a",
