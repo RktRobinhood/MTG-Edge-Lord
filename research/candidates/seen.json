@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-28T08:46:28.054Z",
+  "updatedAt": "2026-12-16T08:50:20.815Z",
   "commanders": [
     {
       "slug": "massimo-the-magician",
@@ -1094,6 +1094,110 @@
       "firstSeenAt": "2026-10-28",
       "lastSeenAt": "2026-10-28",
       "reason": "rank 3,868, past the surfacing limit; EDHREC preview deck tech"
+    },
+    {
+      "slug": "six",
+      "name": "Six",
+      "status": "filed",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "promoted to research/inbox/ on 2026-12-16; retrace on free Baubles is a draw and land-loop engine, reached by two builders independently, with a third aiming the same text at Broodscale combo"
+    },
+    {
+      "slug": "the-master-gallifreys-end",
+      "name": "The Master, Gallifrey's End",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "in band at 2,829 with a clever control-not-own loophole (steal, make it an artifact, sacrifice it), but the plan needs three narrow pieces and the builder caps it at Bracket 2; re-look if a stronger build appears"
+    },
+    {
+      "slug": "jirina-dauntless-general",
+      "name": "Jirina, Dauntless General",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "rank 3,156, past the surfacing limit; the Gift of Immortality engine is well explained, so re-check if her rank climbs into band"
+    },
+    {
+      "slug": "oriss-samite-guardian",
+      "name": "Oriss, Samite Guardian",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "rank 3,787, past the surfacing limit; grandeur-lock contest finalist"
+    },
+    {
+      "slug": "blor-the-impervious",
+      "name": "Blor the Impervious",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "in band at 910, but the EDHREC deck tech is the expected Voltron build of Auras, Equipment and counters"
+    },
+    {
+      "slug": "valentin-dean-of-the-vein",
+      "name": "Valentin, Dean of the Vein",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "in band at 2,066, but the EDHREC mono-black Aura build is a constraint exercise with one plan, pumping the commander"
+    },
+    {
+      "slug": "mmmenon-uthros-exile",
+      "name": "Mm'menon, Uthros Exile",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "in band at 1,361; the Panzer MTG write-up describes the listed artifact-token and counter themes and names no specific interaction, the detail being in the video"
+    },
+    {
+      "slug": "felix-five-boots",
+      "name": "Felix Five-Boots",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "rank 513 with edge 1.4; evasive saboteurs plus theft is a listed theme and the build is framed by budget"
+    },
+    {
+      "slug": "istvan-butcher-of-eln",
+      "name": "Istvan, Butcher of Eln",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "in band at 2,126; the primer is mostly horror theming around giving the commander away, with little on how it wins"
+    },
+    {
+      "slug": "sachi-daughter-of-seshiro",
+      "name": "Sachi, Daughter of Seshiro",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "in band at 2,348; the only primer is a few lines of work-in-progress notes on flash Shamans"
+    },
+    {
+      "slug": "magus-lucea-kane",
+      "name": "Magus Lucea Kane",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "rank 132, meta baseline; Panzer MTG video guide on Archidekt"
+    },
+    {
+      "slug": "hazezon-shaper-of-sand",
+      "name": "Hazezon, Shaper of Sand",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "rank 285, meta baseline; Panzer MTG video guide on Archidekt"
+    },
+    {
+      "slug": "terra-herald-of-hope",
+      "name": "Terra, Herald of Hope",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "rank 59, meta baseline; Panzer MTG video guide on Archidekt"
     }
   ],
   "sources": [
@@ -2121,6 +2225,153 @@
       "firstSeenAt": "2026-10-28",
       "lastSeenAt": "2026-10-28",
       "reason": "video post with decklists (Traxos and others), no written reasoning"
+    },
+    {
+      "name": "https://archidekt.com/decks/9209989",
+      "status": "filed",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "Six bauble-storm primer, canonical source of the 2026-12-16 record"
+    },
+    {
+      "name": "https://edhrec.com/articles/building-six-an-inside-out-mono-green-artifacts-deck",
+      "status": "filed",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "corroborates the Six record"
+    },
+    {
+      "name": "https://edhrec.com/articles/building-modern-broodscale-combo-in-commander/",
+      "status": "filed",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "corroborates the Six record"
+    },
+    {
+      "name": "https://edhrec.com/articles/novembers-deckbuilding-contest-finalists-voting-is-live/",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "read for its three finalists; two are past rank 3,000 and The Master build is Bracket 2"
+    },
+    {
+      "name": "https://archidekt.com/decks/28103310/edge_of_tomorrow",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "Jirina primer; commander past the surfacing limit"
+    },
+    {
+      "name": "https://archidekt.com/decks/28256713/202611_deckbuilding_contest_the_master_plays_with_your_toys_now",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "The Master theft build, capped at Bracket 2 by its builder"
+    },
+    {
+      "name": "https://edhrec.com/articles/commander-deck-tech-blor-the-impervious/",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "on-theme Voltron build"
+    },
+    {
+      "name": "https://edhrec.com/articles/valentin-wears-black-auras-inside-out/",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "mono-black Aura constraint build"
+    },
+    {
+      "name": "https://edhrec.com/articles/top-10-cedh-commanders-for-secret-dack/",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "ranks established cEDH shells for a Dack package; the commanders are cEDH meta"
+    },
+    {
+      "name": "https://edhrec.com/articles/building-oops-all-spells-in-cedh/",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "Rograkh and Reyhan Oops, a known cEDH shell already rejected"
+    },
+    {
+      "name": "https://edhrec.com/articles/five-ways-to-use-heartless-summoning/",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "card column touching several commanders; no single build"
+    },
+    {
+      "name": "https://edhrec.com/articles/five-ways-to-use-borg-cube/",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "card column touching several commanders; no single build"
+    },
+    {
+      "name": "https://edhrec.com/articles/oops-almost-all-lands-with-q-stacking-the-deck/",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "real build idea, but Q was already archived by the feed on 2026-10-22"
+    },
+    {
+      "name": "https://edhrec.com/articles/stax-ing-the-deck-with-star-treks-q-stacking-the-deck/",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "real build idea, but Q was already archived by the feed on 2026-10-22"
+    },
+    {
+      "name": "https://archidekt.com/decks/28771411",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "Panzer MTG Mm'menon video guide; see the commander entry"
+    },
+    {
+      "name": "https://archidekt.com/decks/28362440",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "Panzer MTG Felix video guide; see the commander entry"
+    },
+    {
+      "name": "https://archidekt.com/decks/28155351",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "Panzer MTG Terra video guide; see the commander entry"
+    },
+    {
+      "name": "https://archidekt.com/decks/27989587",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "Panzer MTG Lucea Kane video guide; see the commander entry"
+    },
+    {
+      "name": "https://archidekt.com/decks/27989483",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "Panzer MTG Hazezon video guide; see the commander entry"
+    },
+    {
+      "name": "https://archidekt.com/decks/27324059",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "Istvan primer, mostly theming"
+    },
+    {
+      "name": "https://archidekt.com/decks/21782811",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16",
+      "reason": "Sachi work-in-progress notes"
     }
   ]
 }

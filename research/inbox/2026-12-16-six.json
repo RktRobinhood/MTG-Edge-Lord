@@ -1,0 +1,107 @@
+{
+  "id": "six-retrace-bauble-engine-2026-12-16",
+  "findingType": "deep_dive_resource",
+  "title": "Six turns spare lands into repeat Baubles, and three builders point that engine at three different finishes",
+  "summary": "Six gives nonland permanents in your graveyard retrace on your own turn, so every extra land becomes another cast of something already used. This primer starts with free Baubles: replay one several times, draw a fresh hand next upkeep, and fill the graveyard with lands for Lumra or Aftermath Analyst to return all at once. From there it can go wide, loop lands or make infinite mana. An EDHREC artifact build reached the same Bauble engine separately but ends on big recurring threats, while another EDHREC build uses Six to rebuy Basking Broodscale combo pieces after removal. Graveyard exile is the shared weakness.",
+  "source": {
+    "name": "six baubles mono green storm v11 (Archidekt primer)",
+    "type": "primer",
+    "url": "https://archidekt.com/decks/9209989",
+    "creator": "jnamtg",
+    "resourceDepth": "primer"
+  },
+  "publishedAt": "2026-09-27",
+  "observedAt": "2026-12-16T08:50:20.734Z",
+  "commanders": [
+    {
+      "name": "Six",
+      "slug": "six"
+    }
+  ],
+  "cards": [
+    {
+      "name": "Urza's Bauble",
+      "slug": "urzas-bauble"
+    },
+    {
+      "name": "Mishra's Bauble",
+      "slug": "mishras-bauble"
+    },
+    {
+      "name": "Sarinth Steelseeker",
+      "slug": "sarinth-steelseeker"
+    },
+    {
+      "name": "Lumra, Bellow of the Woods",
+      "slug": "lumra-bellow-of-the-woods"
+    },
+    {
+      "name": "Aftermath Analyst",
+      "slug": "aftermath-analyst"
+    },
+    {
+      "name": "Groundskeeper",
+      "slug": "groundskeeper"
+    },
+    {
+      "name": "Lion's Eye Diamond",
+      "slug": "lions-eye-diamond"
+    },
+    {
+      "name": "Basking Broodscale",
+      "slug": "basking-broodscale"
+    }
+  ],
+  "evidence": {
+    "strength": 0.68,
+    "independentSourceCount": 3,
+    "conversationDepth": "maintained",
+    "communityReasoned": true,
+    "tested": false,
+    "notes": [
+      "Oracle text checked on Scryfall 2026-12-16: retrace applies only during your own turn. The primer says its loops can run on an opponent's turn with flash support; Six's wording does not allow the retrace part, so that claim is left out.",
+      "The Bauble engine was reached independently: the primer (begun 2024, version 11) and Arnaud Gompertz's mono-green artifacts build for EDHREC (2026-07-08).",
+      "Kara Blinebry's EDHREC build (2026-12-10) targets Bracket 4 and uses the same retrace text as insurance for a permanent-based combo, with tax pieces and large Eldrazi as other angles.",
+      "The infinite-mana line is not the discovery: Commander Spellbook counts Six, Lion's Eye Diamond and Groundskeeper in 312 decks, and the Life from the Loam version in 3,363. The find is the engine and its range.",
+      "No game results are reported. The primer is marked as a paper deck and explains card swaps between versions, which is maintenance rather than proof of wins."
+    ],
+    "corroboratingSources": [
+      {
+        "name": "Building Six: An Inside-Out Mono-Green Artifacts Deck",
+        "url": "https://edhrec.com/articles/building-six-an-inside-out-mono-green-artifacts-deck",
+        "creator": "Arnaud Gompertz"
+      },
+      {
+        "name": "Building Modern Broodscale Combo in Commander",
+        "url": "https://edhrec.com/articles/building-modern-broodscale-combo-in-commander/",
+        "creator": "Kara Blinebry"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Basking Broodscale combo",
+        "status": "supporting",
+        "reason": "Every piece is a nonland permanent, so Six can recast a destroyed one for an extra land. Exile-based removal still breaks it."
+      },
+      {
+        "name": "Artifact value with large finishers",
+        "status": "supporting",
+        "reason": "Uses the same cheap trinkets but spends the returned lands on hard-casting and recasting big threats instead of looping."
+      }
+    ]
+  },
+  "tags": [
+    "ci-g",
+    "arch-combo",
+    "arch-lands-matter",
+    "mech-retrace",
+    "mech-self-mill",
+    "band-500-1000",
+    "recheck-90d"
+  ],
+  "popularity": {
+    "edhrecRank": 815,
+    "deckCount": 3506,
+    "asOf": "2026-12-16"
+  }
+}
