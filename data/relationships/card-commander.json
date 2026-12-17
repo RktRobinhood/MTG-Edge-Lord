@@ -1869,6 +1869,206 @@
       "relationshipScore": 17
     },
     {
+      "id": "arachnoid-adaptation--sauron-dino-devotee",
+      "card": {
+        "name": "Arachnoid Adaptation",
+        "slug": "arachnoid-adaptation",
+        "scryfallId": "8278069a-bd92-40ee-b7d5-e740dddb00fa"
+      },
+      "commander": {
+        "name": "Sauron, Dino Devotee",
+        "slug": "sauron-dino-devotee",
+        "scryfallId": "6f8f9a5d-514b-491d-a802-3a7629340bca"
+      },
+      "findingIds": [
+        "sauron-dino-devotee-green-storm-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://archidekt.com/decks/29118209",
+        "https://archidekt.com/decks/26033254",
+        "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live/"
+      ],
+      "evidenceStrength": 0.66,
+      "independentSourceCount": 2,
+      "metrics": {},
+      "relationshipScore": 16.5
+    },
+    {
+      "id": "carrion-call--sauron-dino-devotee",
+      "card": {
+        "name": "Carrion Call",
+        "slug": "carrion-call",
+        "scryfallId": "bc3c1a8e-3bdb-42cf-9442-5de7e4670d66"
+      },
+      "commander": {
+        "name": "Sauron, Dino Devotee",
+        "slug": "sauron-dino-devotee",
+        "scryfallId": "6f8f9a5d-514b-491d-a802-3a7629340bca"
+      },
+      "findingIds": [
+        "sauron-dino-devotee-green-storm-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://archidekt.com/decks/29118209",
+        "https://archidekt.com/decks/26033254",
+        "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live/"
+      ],
+      "evidenceStrength": 0.66,
+      "independentSourceCount": 2,
+      "metrics": {},
+      "relationshipScore": 16.5
+    },
+    {
+      "id": "malachite-talisman--sauron-dino-devotee",
+      "card": {
+        "name": "Malachite Talisman",
+        "slug": "malachite-talisman",
+        "scryfallId": "63fb8a24-ce53-4a69-be2a-55c6dbba5ee7"
+      },
+      "commander": {
+        "name": "Sauron, Dino Devotee",
+        "slug": "sauron-dino-devotee",
+        "scryfallId": "6f8f9a5d-514b-491d-a802-3a7629340bca"
+      },
+      "findingIds": [
+        "sauron-dino-devotee-green-storm-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://archidekt.com/decks/29118209",
+        "https://archidekt.com/decks/26033254",
+        "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live/"
+      ],
+      "evidenceStrength": 0.66,
+      "independentSourceCount": 2,
+      "metrics": {},
+      "relationshipScore": 16.5
+    },
+    {
+      "id": "rishkars-expertise--sauron-dino-devotee",
+      "card": {
+        "name": "Rishkar's Expertise",
+        "slug": "rishkars-expertise",
+        "scryfallId": "efa9d2dc-b3b8-4475-bbfc-2db457ee4ffd"
+      },
+      "commander": {
+        "name": "Sauron, Dino Devotee",
+        "slug": "sauron-dino-devotee",
+        "scryfallId": "6f8f9a5d-514b-491d-a802-3a7629340bca"
+      },
+      "findingIds": [
+        "sauron-dino-devotee-green-storm-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://archidekt.com/decks/29118209",
+        "https://archidekt.com/decks/26033254",
+        "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live/"
+      ],
+      "evidenceStrength": 0.66,
+      "independentSourceCount": 2,
+      "metrics": {},
+      "relationshipScore": 16.5
+    },
+    {
+      "id": "staff-of-domination--sauron-dino-devotee",
+      "card": {
+        "name": "Staff of Domination",
+        "slug": "staff-of-domination",
+        "scryfallId": "fde838c8-2f32-4e7d-a236-0bc42dd7abd9"
+      },
+      "commander": {
+        "name": "Sauron, Dino Devotee",
+        "slug": "sauron-dino-devotee",
+        "scryfallId": "6f8f9a5d-514b-491d-a802-3a7629340bca"
+      },
+      "findingIds": [
+        "sauron-dino-devotee-green-storm-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://archidekt.com/decks/29118209",
+        "https://archidekt.com/decks/26033254",
+        "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live/"
+      ],
+      "evidenceStrength": 0.66,
+      "independentSourceCount": 2,
+      "metrics": {},
+      "relationshipScore": 16.5
+    },
+    {
+      "id": "sword-of-the-paruns--sauron-dino-devotee",
+      "card": {
+        "name": "Sword of the Paruns",
+        "slug": "sword-of-the-paruns",
+        "scryfallId": "3e0fd1d6-c57e-47c7-a87f-0487cf5b2786"
+      },
+      "commander": {
+        "name": "Sauron, Dino Devotee",
+        "slug": "sauron-dino-devotee",
+        "scryfallId": "6f8f9a5d-514b-491d-a802-3a7629340bca"
+      },
+      "findingIds": [
+        "sauron-dino-devotee-green-storm-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://archidekt.com/decks/29118209",
+        "https://archidekt.com/decks/26033254",
+        "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live/"
+      ],
+      "evidenceStrength": 0.66,
+      "independentSourceCount": 2,
+      "metrics": {},
+      "relationshipScore": 16.5
+    },
+    {
+      "id": "umbral-mantle--sauron-dino-devotee",
+      "card": {
+        "name": "Umbral Mantle",
+        "slug": "umbral-mantle",
+        "scryfallId": "10e35711-aec9-4024-a2a6-9efff8c71df2"
+      },
+      "commander": {
+        "name": "Sauron, Dino Devotee",
+        "slug": "sauron-dino-devotee",
+        "scryfallId": "6f8f9a5d-514b-491d-a802-3a7629340bca"
+      },
+      "findingIds": [
+        "sauron-dino-devotee-green-storm-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://archidekt.com/decks/29118209",
+        "https://archidekt.com/decks/26033254",
+        "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live/"
+      ],
+      "evidenceStrength": 0.66,
+      "independentSourceCount": 2,
+      "metrics": {},
+      "relationshipScore": 16.5
+    },
+    {
+      "id": "viridian-joiner--sauron-dino-devotee",
+      "card": {
+        "name": "Viridian Joiner",
+        "slug": "viridian-joiner",
+        "scryfallId": "b50679df-bf82-4bb2-9fe3-8ebd7a9decde"
+      },
+      "commander": {
+        "name": "Sauron, Dino Devotee",
+        "slug": "sauron-dino-devotee",
+        "scryfallId": "6f8f9a5d-514b-491d-a802-3a7629340bca"
+      },
+      "findingIds": [
+        "sauron-dino-devotee-green-storm-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://archidekt.com/decks/29118209",
+        "https://archidekt.com/decks/26033254",
+        "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live/"
+      ],
+      "evidenceStrength": 0.66,
+      "independentSourceCount": 2,
+      "metrics": {},
+      "relationshipScore": 16.5
+    },
+    {
       "id": "aurora-eidolon--niv-mizzet-supreme",
       "card": {
         "name": "Aurora Eidolon",
@@ -2190,6 +2390,167 @@
       "relationshipScore": 16.5
     },
     {
+      "id": "bloodchief-ascension--the-master-mesmerist",
+      "card": {
+        "name": "Bloodchief Ascension",
+        "slug": "bloodchief-ascension",
+        "scryfallId": "d56d1535-d9de-459f-bc31-0923f621e0e9"
+      },
+      "commander": {
+        "name": "The Master, Mesmerist",
+        "slug": "the-master-mesmerist",
+        "scryfallId": "772306d4-63d1-4d90-8c1b-4e4d6edb9aab"
+      },
+      "findingIds": [
+        "the-master-mesmerist-steers-combat-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/the-master-mesmerist-political-control-deck"
+      ],
+      "evidenceStrength": 0.63,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.8
+    },
+    {
+      "id": "curse-of-verbosity--the-master-mesmerist",
+      "card": {
+        "name": "Curse of Verbosity",
+        "slug": "curse-of-verbosity",
+        "scryfallId": "ff611add-0b1b-4008-a78b-e793ccb38260"
+      },
+      "commander": {
+        "name": "The Master, Mesmerist",
+        "slug": "the-master-mesmerist",
+        "scryfallId": "772306d4-63d1-4d90-8c1b-4e4d6edb9aab"
+      },
+      "findingIds": [
+        "the-master-mesmerist-steers-combat-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/the-master-mesmerist-political-control-deck"
+      ],
+      "evidenceStrength": 0.63,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.8
+    },
+    {
+      "id": "illusionists-bracers--the-master-mesmerist",
+      "card": {
+        "name": "Illusionist's Bracers",
+        "slug": "illusionists-bracers",
+        "scryfallId": "9dd8d940-a973-4469-bf78-90318d98f3ab"
+      },
+      "commander": {
+        "name": "The Master, Mesmerist",
+        "slug": "the-master-mesmerist",
+        "scryfallId": "772306d4-63d1-4d90-8c1b-4e4d6edb9aab"
+      },
+      "findingIds": [
+        "the-master-mesmerist-steers-combat-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/the-master-mesmerist-political-control-deck"
+      ],
+      "evidenceStrength": 0.63,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.8
+    },
+    {
+      "id": "mirror-box--the-master-mesmerist",
+      "card": {
+        "name": "Mirror Box",
+        "slug": "mirror-box",
+        "scryfallId": "d507daa3-3f16-4ab1-81ea-794e5bb488fc"
+      },
+      "commander": {
+        "name": "The Master, Mesmerist",
+        "slug": "the-master-mesmerist",
+        "scryfallId": "772306d4-63d1-4d90-8c1b-4e4d6edb9aab"
+      },
+      "findingIds": [
+        "the-master-mesmerist-steers-combat-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/the-master-mesmerist-political-control-deck"
+      ],
+      "evidenceStrength": 0.63,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.8
+    },
+    {
+      "id": "sirens-call--the-master-mesmerist",
+      "card": {
+        "name": "Siren's Call",
+        "slug": "sirens-call",
+        "scryfallId": "51832cfb-0a2e-4674-bb36-38027a71ac6d"
+      },
+      "commander": {
+        "name": "The Master, Mesmerist",
+        "slug": "the-master-mesmerist",
+        "scryfallId": "772306d4-63d1-4d90-8c1b-4e4d6edb9aab"
+      },
+      "findingIds": [
+        "the-master-mesmerist-steers-combat-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/the-master-mesmerist-political-control-deck"
+      ],
+      "evidenceStrength": 0.63,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.8
+    },
+    {
+      "id": "spark-double--the-master-mesmerist",
+      "card": {
+        "name": "Spark Double",
+        "slug": "spark-double",
+        "scryfallId": "c41b9ba2-0006-4d8e-b600-efe81ff5e0cc"
+      },
+      "commander": {
+        "name": "The Master, Mesmerist",
+        "slug": "the-master-mesmerist",
+        "scryfallId": "772306d4-63d1-4d90-8c1b-4e4d6edb9aab"
+      },
+      "findingIds": [
+        "the-master-mesmerist-steers-combat-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/the-master-mesmerist-political-control-deck"
+      ],
+      "evidenceStrength": 0.63,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.8
+    },
+    {
+      "id": "twiddle--the-master-mesmerist",
+      "card": {
+        "name": "Twiddle",
+        "slug": "twiddle",
+        "scryfallId": "1b25858a-ab2d-441a-a3fe-6d5ecd7f05be"
+      },
+      "commander": {
+        "name": "The Master, Mesmerist",
+        "slug": "the-master-mesmerist",
+        "scryfallId": "772306d4-63d1-4d90-8c1b-4e4d6edb9aab"
+      },
+      "findingIds": [
+        "the-master-mesmerist-steers-combat-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/the-master-mesmerist-political-control-deck"
+      ],
+      "evidenceStrength": 0.63,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.8
+    },
+    {
       "id": "agathas-soul-cauldron--loot-the-anomaly",
       "card": {
         "name": "Agatha's Soul Cauldron",
@@ -2349,6 +2710,167 @@
       "independentSourceCount": 1,
       "metrics": {},
       "relationshipScore": 15.5
+    },
+    {
+      "id": "coercive-impetus--karona-false-god",
+      "card": {
+        "name": "Coercive Impetus",
+        "slug": "coercive-impetus",
+        "scryfallId": "f98ca390-d2ea-41c8-93ed-57fcd22737d8"
+      },
+      "commander": {
+        "name": "Karona, False God",
+        "slug": "karona-false-god",
+        "scryfallId": "de53d083-251e-42a4-9e2e-c2978c80615b"
+      },
+      "findingIds": [
+        "karona-false-god-aura-leash-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/karona-false-god"
+      ],
+      "evidenceStrength": 0.61,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.3
+    },
+    {
+      "id": "jon-irenicus-shattered-one--karona-false-god",
+      "card": {
+        "name": "Jon Irenicus, Shattered One",
+        "slug": "jon-irenicus-shattered-one",
+        "scryfallId": "bfddb61e-986f-4557-819d-d6c0ca85c74a"
+      },
+      "commander": {
+        "name": "Karona, False God",
+        "slug": "karona-false-god",
+        "scryfallId": "de53d083-251e-42a4-9e2e-c2978c80615b"
+      },
+      "findingIds": [
+        "karona-false-god-aura-leash-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/karona-false-god"
+      ],
+      "evidenceStrength": 0.61,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.3
+    },
+    {
+      "id": "killian-decisive-mentor--karona-false-god",
+      "card": {
+        "name": "Killian, Decisive Mentor",
+        "slug": "killian-decisive-mentor",
+        "scryfallId": "76b6c35a-bb92-4ad3-8f85-88b9bafc6266"
+      },
+      "commander": {
+        "name": "Karona, False God",
+        "slug": "karona-false-god",
+        "scryfallId": "de53d083-251e-42a4-9e2e-c2978c80615b"
+      },
+      "findingIds": [
+        "karona-false-god-aura-leash-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/karona-false-god"
+      ],
+      "evidenceStrength": 0.61,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.3
+    },
+    {
+      "id": "parasitic-impetus--karona-false-god",
+      "card": {
+        "name": "Parasitic Impetus",
+        "slug": "parasitic-impetus",
+        "scryfallId": "1d312b2e-c529-42ac-ad9e-73573e5f1c34"
+      },
+      "commander": {
+        "name": "Karona, False God",
+        "slug": "karona-false-god",
+        "scryfallId": "de53d083-251e-42a4-9e2e-c2978c80615b"
+      },
+      "findingIds": [
+        "karona-false-god-aura-leash-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/karona-false-god"
+      ],
+      "evidenceStrength": 0.61,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.3
+    },
+    {
+      "id": "protective-sphere--karona-false-god",
+      "card": {
+        "name": "Protective Sphere",
+        "slug": "protective-sphere",
+        "scryfallId": "ef5ef13e-1cf0-42a9-95d0-30ade254d6a8"
+      },
+      "commander": {
+        "name": "Karona, False God",
+        "slug": "karona-false-god",
+        "scryfallId": "de53d083-251e-42a4-9e2e-c2978c80615b"
+      },
+      "findingIds": [
+        "karona-false-god-aura-leash-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/karona-false-god"
+      ],
+      "evidenceStrength": 0.61,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.3
+    },
+    {
+      "id": "spirit-link--karona-false-god",
+      "card": {
+        "name": "Spirit Link",
+        "slug": "spirit-link",
+        "scryfallId": "fc046a97-4699-438d-8da4-022560a18564"
+      },
+      "commander": {
+        "name": "Karona, False God",
+        "slug": "karona-false-god",
+        "scryfallId": "de53d083-251e-42a4-9e2e-c2978c80615b"
+      },
+      "findingIds": [
+        "karona-false-god-aura-leash-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/karona-false-god"
+      ],
+      "evidenceStrength": 0.61,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.3
+    },
+    {
+      "id": "vow-of-wildness--karona-false-god",
+      "card": {
+        "name": "Vow of Wildness",
+        "slug": "vow-of-wildness",
+        "scryfallId": "764fa7f1-b92b-42cc-983e-e0b5457369a7"
+      },
+      "commander": {
+        "name": "Karona, False God",
+        "slug": "karona-false-god",
+        "scryfallId": "de53d083-251e-42a4-9e2e-c2978c80615b"
+      },
+      "findingIds": [
+        "karona-false-god-aura-leash-2026-12-17"
+      ],
+      "sourceUrls": [
+        "https://www.commanderlabsmtg.com/karona-false-god"
+      ],
+      "evidenceStrength": 0.61,
+      "independentSourceCount": 1,
+      "metrics": {},
+      "relationshipScore": 15.3
     },
     {
       "id": "combat-celebrant--calamity-galloping-inferno",

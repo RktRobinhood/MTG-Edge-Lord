@@ -2,6 +2,331 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "slug": "alena-kessig-trapper-falthis-shadowcat-familiar",
+      "name": "Alena, Kessig Trapper // Falthis, Shadowcat Familiar",
+      "firstSurfacedAt": "2026-12-17",
+      "lastSurfacedAt": "2026-12-17",
+      "findingIds": [
+        "alena-kessig-trapper-falthis-shadowcat-familiar-edhrec-momentum-2026-12-17"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/alena-kessig-trapper-falthis-shadowcat-familiar",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5524,
+        "deckCount": 10,
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "slug": "chancellor-gorkon",
+      "name": "Chancellor Gorkon",
+      "firstSurfacedAt": "2026-12-17",
+      "lastSurfacedAt": "2026-12-17",
+      "findingIds": [
+        "chancellor-gorkon-edhrec-momentum-2026-12-17"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/chancellor-gorkon",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5691,
+        "deckCount": 9,
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "slug": "dargo-the-shipwrecker-esior-wardwing-familiar",
+      "name": "Dargo, the Shipwrecker // Esior, Wardwing Familiar",
+      "firstSurfacedAt": "2026-12-17",
+      "lastSurfacedAt": "2026-12-17",
+      "findingIds": [
+        "dargo-the-shipwrecker-esior-wardwing-familiar-edhrec-momentum-2026-12-17"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/dargo-the-shipwrecker-esior-wardwing-familiar",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5448,
+        "deckCount": 11,
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "slug": "gale-waterdeep-prodigy-flaming-fist",
+      "name": "Gale, Waterdeep Prodigy // Flaming Fist",
+      "firstSurfacedAt": "2026-12-17",
+      "lastSurfacedAt": "2026-12-17",
+      "findingIds": [
+        "gale-waterdeep-prodigy-flaming-fist-edhrec-momentum-2026-12-17"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/gale-waterdeep-prodigy-flaming-fist",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 6173,
+        "deckCount": 5,
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "slug": "griselbrand",
+      "name": "Griselbrand",
+      "firstSurfacedAt": "2026-12-17",
+      "lastSurfacedAt": "2026-12-17",
+      "findingIds": [
+        "griselbrand-edhrec-momentum-2026-12-17"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/griselbrand",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 1964,
+        "deckCount": 753,
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "slug": "imoen-mystic-trickster-feywild-visitor",
+      "name": "Imoen, Mystic Trickster // Feywild Visitor",
+      "firstSurfacedAt": "2026-12-17",
+      "lastSurfacedAt": "2026-12-17",
+      "findingIds": [
+        "imoen-mystic-trickster-feywild-visitor-edhrec-momentum-2026-12-17"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/imoen-mystic-trickster-feywild-visitor",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5740,
+        "deckCount": 8,
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "slug": "kamahl-heart-of-krosa-sidar-kondo-of-jamuraa",
+      "name": "Kamahl, Heart of Krosa // Sidar Kondo of Jamuraa",
+      "firstSurfacedAt": "2026-12-17",
+      "lastSurfacedAt": "2026-12-17",
+      "findingIds": [
+        "kamahl-heart-of-krosa-sidar-kondo-of-jamuraa-edhrec-momentum-2026-12-17"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/kamahl-heart-of-krosa-sidar-kondo-of-jamuraa",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5588,
+        "deckCount": 9,
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "slug": "karona-false-god",
+      "name": "Karona, False God",
+      "firstSurfacedAt": "2026-12-17",
+      "lastSurfacedAt": "2026-12-17",
+      "findingIds": [
+        "karona-false-god-aura-leash-2026-12-17"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "deep_dive_resource"
+      ],
+      "sources": [
+        {
+          "name": "Karona, False God: Who Shall Be Chosen?",
+          "url": "https://www.commanderlabsmtg.com/karona-false-god",
+          "creator": "Pat Rowdy"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 562,
+        "deckCount": 5664,
+        "asOf": "2026-12-16"
+      }
+    },
+    {
+      "slug": "lore-positronic-provocateur",
+      "name": "Lore, Positronic Provocateur",
+      "firstSurfacedAt": "2026-12-17",
+      "lastSurfacedAt": "2026-12-17",
+      "findingIds": [
+        "lore-positronic-provocateur-edhrec-momentum-2026-12-17"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/lore-positronic-provocateur",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5796,
+        "deckCount": 8,
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "slug": "orthion-hero-of-lavabrink",
+      "name": "Orthion, Hero of Lavabrink",
+      "firstSurfacedAt": "2026-12-17",
+      "lastSurfacedAt": "2026-12-17",
+      "findingIds": [
+        "orthion-hero-of-lavabrink-discussion-momentum-2026-12-17"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "Community coverage trend",
+          "url": "https://edhrec.com/commanders/orthion-hero-of-lavabrink",
+          "creator": "MTG Edge Lord"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 1395,
+        "deckCount": 1551,
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "slug": "sauron-dino-devotee",
+      "name": "Sauron, Dino Devotee",
+      "firstSurfacedAt": "2026-12-17",
+      "lastSurfacedAt": "2026-12-17",
+      "findingIds": [
+        "sauron-dino-devotee-green-storm-2026-12-17"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "deep_dive_resource"
+      ],
+      "sources": [
+        {
+          "name": "I Don't Want to Cure Cancer, I Want to Turn People into Combo Machines (Archidekt)",
+          "url": "https://archidekt.com/decks/29118209",
+          "creator": "LynianMTG"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 1778,
+        "deckCount": 956,
+        "asOf": "2026-12-16"
+      }
+    },
+    {
+      "slug": "sengir-the-dark-baron-the-prismatic-piper",
+      "name": "Sengir, the Dark Baron // The Prismatic Piper",
+      "firstSurfacedAt": "2026-12-17",
+      "lastSurfacedAt": "2026-12-17",
+      "findingIds": [
+        "sengir-the-dark-baron-the-prismatic-piper-edhrec-momentum-2026-12-17"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/sengir-the-dark-baron-the-prismatic-piper",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5607,
+        "deckCount": 9,
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "slug": "the-master-mesmerist",
+      "name": "The Master, Mesmerist",
+      "firstSurfacedAt": "2026-12-17",
+      "lastSurfacedAt": "2026-12-17",
+      "findingIds": [
+        "the-master-mesmerist-steers-combat-2026-12-17"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "deep_dive_resource"
+      ],
+      "sources": [
+        {
+          "name": "The Master, Mesmerist: Objects in Mirror are Closer Than They Appear",
+          "url": "https://www.commanderlabsmtg.com/the-master-mesmerist-political-control-deck",
+          "creator": "Commander Labs"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 2331,
+        "deckCount": 471,
+        "asOf": "2026-12-16"
+      }
+    },
+    {
       "slug": "lulu-loyal-hollyphant-dungeon-delver",
       "name": "Lulu, Loyal Hollyphant // Dungeon Delver",
       "firstSurfacedAt": "2026-12-16",
@@ -155,7 +480,7 @@
       "slug": "six",
       "name": "Six",
       "firstSurfacedAt": "2026-12-16",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "six-retrace-bauble-engine-2026-12-16"
       ],
@@ -1291,13 +1616,14 @@
       "slug": "voq-torchbearer",
       "name": "Voq, Torchbearer",
       "firstSurfacedAt": "2026-12-05",
-      "lastSurfacedAt": "2026-12-15",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "voq-torchbearer-edhrec-momentum-2026-12-05",
         "voq-torchbearer-edhrec-momentum-2026-12-07",
-        "voq-torchbearer-edhrec-momentum-2026-12-15"
+        "voq-torchbearer-edhrec-momentum-2026-12-15",
+        "voq-torchbearer-edhrec-momentum-2026-12-17"
       ],
-      "timesSurfaced": 3,
+      "timesSurfaced": 4,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -4991,7 +5317,7 @@
       "slug": "tyvar-the-pummeler",
       "name": "Tyvar, the Pummeler",
       "firstSurfacedAt": "2026-10-26",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "tyvar-the-pummeler-discussion-momentum-2026-10-26",
         "tyvar-the-pummeler-discussion-momentum-2026-10-27",
@@ -5009,9 +5335,10 @@
         "tyvar-the-pummeler-discussion-momentum-2026-12-11",
         "tyvar-the-pummeler-discussion-momentum-2026-12-14",
         "tyvar-the-pummeler-discussion-momentum-2026-12-15",
-        "tyvar-the-pummeler-discussion-momentum-2026-12-16"
+        "tyvar-the-pummeler-discussion-momentum-2026-12-16",
+        "tyvar-the-pummeler-discussion-momentum-2026-12-17"
       ],
-      "timesSurfaced": 17,
+      "timesSurfaced": 18,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -5850,7 +6177,7 @@
       "slug": "grismold-the-dreadsower",
       "name": "Grismold, the Dreadsower",
       "firstSurfacedAt": "2026-10-22",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "grismold-the-dreadsower-lure-deathtouch-2026-10-22"
       ],
@@ -6916,7 +7243,7 @@
       "slug": "loot-the-anomaly",
       "name": "Loot, the Anomaly",
       "firstSurfacedAt": "2026-10-14",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "loot-the-anomaly-inverted-voltron-2026-10-14"
       ],
@@ -8878,7 +9205,7 @@
       "slug": "oswald-fiddlebender",
       "name": "Oswald Fiddlebender",
       "firstSurfacedAt": "2026-09-30",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "oswald-fiddlebender-secret-commander-2026-09-30"
       ],
@@ -9427,7 +9754,7 @@
       "slug": "the-queen-of-dale",
       "name": "The Queen of Dale",
       "firstSurfacedAt": "2026-09-24",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "the-queen-of-dale-soldiers-as-resources-2026-09-24"
       ],
@@ -9480,7 +9807,7 @@
       "slug": "baron-helmut-zemo",
       "name": "Baron Helmut Zemo",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "baron-helmut-zemo-landless-boast-2026-09-23"
       ],
@@ -9505,7 +9832,7 @@
       "slug": "calamity-galloping-inferno",
       "name": "Calamity, Galloping Inferno",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "calamity-galloping-inferno-double-saddle-2026-09-23"
       ],
@@ -9647,7 +9974,7 @@
       "slug": "lagrella-the-magpie",
       "name": "Lagrella, the Magpie",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "lagrella-the-magpie-bounce-not-blink-2026-09-23"
       ],
@@ -9672,7 +9999,7 @@
       "slug": "liliana-the-faultless",
       "name": "Liliana the Faultless",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "liliana-the-faultless-spellshaper-outlet-2026-09-23"
       ],
@@ -9697,7 +10024,7 @@
       "slug": "mairsil-the-pretender",
       "name": "Mairsil, the Pretender",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "mairsil-the-pretender-caged-loyalty-2026-09-23"
       ],
@@ -9749,7 +10076,7 @@
       "slug": "niv-mizzet-ghost-counsel",
       "name": "Niv-Mizzet, Ghost Counsel",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "niv-mizzet-ghost-counsel-edhrec-momentum-2026-09-23",
         "niv-mizzet-ghost-counsel-edhrec-momentum-2026-09-24",
@@ -9782,7 +10109,7 @@
       "slug": "niv-mizzet-supreme",
       "name": "Niv-Mizzet, Supreme",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "niv-mizzet-supreme-eidolon-package-2026-09-23"
       ],
@@ -9832,7 +10159,7 @@
       "slug": "selenia-dark-angel",
       "name": "Selenia, Dark Angel",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "selenia-dark-angel-lifecost-loop-2026-09-23"
       ],
@@ -9887,7 +10214,7 @@
       "slug": "the-muckslinger-gang",
       "name": "The Muckslinger Gang",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "the-muckslinger-gang-noncombat-anthem-2026-09-23"
       ],
@@ -9912,7 +10239,7 @@
       "slug": "the-scarlet-witch",
       "name": "The Scarlet Witch",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "the-scarlet-witch-ritual-threshold-2026-09-23"
       ],
@@ -9963,7 +10290,7 @@
       "slug": "uldaros-theorix",
       "name": "Uldaros Theorix",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "uldaros-theorix-no-ramp-dredge-2026-09-23"
       ],
@@ -9988,7 +10315,7 @@
       "slug": "vraska-soul-of-stone",
       "name": "Vraska, Soul of Stone",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "vraska-soul-of-stone-sculpture-tempo-2026-09-23",
         "vraska-soul-of-stone-edhrec-momentum-2026-09-24",
@@ -10023,7 +10350,7 @@
       "slug": "massimo-the-magician",
       "name": "Massimo, the Magician",
       "firstSurfacedAt": "2026-09-22",
-      "lastSurfacedAt": "2026-12-16",
+      "lastSurfacedAt": "2026-12-17",
       "findingIds": [
         "massimo-vraska-spree-2026-09-20"
       ],

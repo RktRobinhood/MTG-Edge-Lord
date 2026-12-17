@@ -2,6 +2,121 @@
   "schemaVersion": 1,
   "resources": [
     {
+      "findingId": "sauron-dino-devotee-green-storm-2026-12-17",
+      "title": "Sauron, Dino Devotee makes any power-tapping Elf a five-mana engine, so mono-green can play storm",
+      "summary": "Most Sauron decks are Dinosaur typal, but his counter sets another creature's base power to 5 and leaves its abilities alone. Put it on Viridian Joiner and every untap trick becomes a ritual, while draw-equal-to-power spells refill the hand. The turn ends in infinite mana through Sword of the Paruns, Umbral Mantle or Staff of Domination. A separate Insect build aims the same counter elsewhere: two infect tokens become 5/5s, one when Sauron enters and one when he attacks, for a ten-poison swing. The weak spot is search, since mono-green struggles to tutor the artifacts it needs.",
+      "name": "I Don't Want to Cure Cancer, I Want to Turn People into Combo Machines (Archidekt)",
+      "type": "primer",
+      "url": "https://archidekt.com/decks/29118209",
+      "creator": "LynianMTG",
+      "resourceDepth": "primer",
+      "commanders": [
+        {
+          "name": "Sauron, Dino Devotee",
+          "slug": "sauron-dino-devotee",
+          "scryfallId": "6f8f9a5d-514b-491d-a802-3a7629340bca"
+        }
+      ],
+      "cards": [
+        {
+          "name": "Arachnoid Adaptation",
+          "slug": "arachnoid-adaptation",
+          "scryfallId": "8278069a-bd92-40ee-b7d5-e740dddb00fa"
+        },
+        {
+          "name": "Carrion Call",
+          "slug": "carrion-call",
+          "scryfallId": "bc3c1a8e-3bdb-42cf-9442-5de7e4670d66"
+        },
+        {
+          "name": "Malachite Talisman",
+          "slug": "malachite-talisman",
+          "scryfallId": "63fb8a24-ce53-4a69-be2a-55c6dbba5ee7"
+        },
+        {
+          "name": "Rishkar's Expertise",
+          "slug": "rishkars-expertise",
+          "scryfallId": "efa9d2dc-b3b8-4475-bbfc-2db457ee4ffd"
+        },
+        {
+          "name": "Staff of Domination",
+          "slug": "staff-of-domination",
+          "scryfallId": "fde838c8-2f32-4e7d-a236-0bc42dd7abd9"
+        },
+        {
+          "name": "Sword of the Paruns",
+          "slug": "sword-of-the-paruns",
+          "scryfallId": "3e0fd1d6-c57e-47c7-a87f-0487cf5b2786"
+        },
+        {
+          "name": "Umbral Mantle",
+          "slug": "umbral-mantle",
+          "scryfallId": "10e35711-aec9-4024-a2a6-9efff8c71df2"
+        },
+        {
+          "name": "Viridian Joiner",
+          "slug": "viridian-joiner",
+          "scryfallId": "b50679df-bf82-4bb2-9fe3-8ebd7a9decde"
+        }
+      ],
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "findingId": "karona-false-god-aura-leash-2026-12-17",
+      "title": "Karona changes hands every turn but your Auras on her stay yours, so she attacks everyone except you",
+      "summary": "Karona passes to each player in turn, which normally makes her as dangerous to her owner as to anyone. This build uses the rule that an Aura keeps its own controller when the creature wearing it changes sides. A Vow says she cannot attack you whoever holds her, and an Impetus forces her to attack while drawing you cards. Enchantress creatures pay for the setup, and other wandering or goaded creatures keep the plan going if she is removed. Two warnings: Auras that only enchant a creature you control fall off, and a typal opponent gets her pump for free.",
+      "name": "Karona, False God: Who Shall Be Chosen?",
+      "type": "article",
+      "url": "https://www.commanderlabsmtg.com/karona-false-god",
+      "creator": "Pat Rowdy",
+      "resourceDepth": "deep_dive",
+      "commanders": [
+        {
+          "name": "Karona, False God",
+          "slug": "karona-false-god",
+          "scryfallId": "de53d083-251e-42a4-9e2e-c2978c80615b"
+        }
+      ],
+      "cards": [
+        {
+          "name": "Coercive Impetus",
+          "slug": "coercive-impetus",
+          "scryfallId": "f98ca390-d2ea-41c8-93ed-57fcd22737d8"
+        },
+        {
+          "name": "Jon Irenicus, Shattered One",
+          "slug": "jon-irenicus-shattered-one",
+          "scryfallId": "bfddb61e-986f-4557-819d-d6c0ca85c74a"
+        },
+        {
+          "name": "Killian, Decisive Mentor",
+          "slug": "killian-decisive-mentor",
+          "scryfallId": "76b6c35a-bb92-4ad3-8f85-88b9bafc6266"
+        },
+        {
+          "name": "Parasitic Impetus",
+          "slug": "parasitic-impetus",
+          "scryfallId": "1d312b2e-c529-42ac-ad9e-73573e5f1c34"
+        },
+        {
+          "name": "Protective Sphere",
+          "slug": "protective-sphere",
+          "scryfallId": "ef5ef13e-1cf0-42a9-95d0-30ade254d6a8"
+        },
+        {
+          "name": "Spirit Link",
+          "slug": "spirit-link",
+          "scryfallId": "fc046a97-4699-438d-8da4-022560a18564"
+        },
+        {
+          "name": "Vow of Wildness",
+          "slug": "vow-of-wildness",
+          "scryfallId": "764fa7f1-b92b-42cc-983e-e0b5457369a7"
+        }
+      ],
+      "publishedAt": "2026-12-01"
+    },
+    {
       "findingId": "grismold-the-dreadsower-lure-deathtouch-2026-10-22",
       "title": "Grismold hands every player a blocker, so a Lure-plus-deathtouch attack turns those gifts into a one-sided wipe that grows him",
       "summary": "Grismold gives each player a 1/1 Plant at your end step and gets a +1/+1 counter whenever a creature token dies, which normally reads as group hug with a small payoff. This build leans into the gift: Lure effects force every opposing creature to block one attacker, deathtouch means a single point of damage kills each blocker, and Grismold's own trample carries the rest through. Every Plant that dies grows him, and opponents who sacrifice their tokens to dodge it grow him too. Payoffs for mass blocks (card draw, theft, token makers) and Trailblazer's Torch extend the trick past the commander. The Archidekt primer explains each piece; an EDHREC contest put it among October's three finalists.",
@@ -957,6 +1072,61 @@
         }
       ],
       "publishedAt": "2026-05-27"
+    },
+    {
+      "findingId": "the-master-mesmerist-steers-combat-2026-12-17",
+      "title": "The Master, Mesmerist draws when opponents' creatures connect, so copies of him turn the table's combat into cards",
+      "summary": "The Master looks like a commander for small skulk creatures, but his draw trigger counts any creature with skulk, including one he has just goaded on another player's board. Activate him on that player's turn, before combat, because the skulk ends with the turn. Each copy brings its own activation and its own trigger, so Spark Double, Illusionist's Bracers or a simple untap effect multiplies the cards. You pick the attacker but not the defender, so curses and similar rewards do the steering. The build leans on keeping him alive and recovers poorly if he dies.",
+      "name": "The Master, Mesmerist: Objects in Mirror are Closer Than They Appear",
+      "type": "article",
+      "url": "https://www.commanderlabsmtg.com/the-master-mesmerist-political-control-deck",
+      "creator": "Commander Labs",
+      "resourceDepth": "deep_dive",
+      "commanders": [
+        {
+          "name": "The Master, Mesmerist",
+          "slug": "the-master-mesmerist",
+          "scryfallId": "772306d4-63d1-4d90-8c1b-4e4d6edb9aab"
+        }
+      ],
+      "cards": [
+        {
+          "name": "Bloodchief Ascension",
+          "slug": "bloodchief-ascension",
+          "scryfallId": "d56d1535-d9de-459f-bc31-0923f621e0e9"
+        },
+        {
+          "name": "Curse of Verbosity",
+          "slug": "curse-of-verbosity",
+          "scryfallId": "ff611add-0b1b-4008-a78b-e793ccb38260"
+        },
+        {
+          "name": "Illusionist's Bracers",
+          "slug": "illusionists-bracers",
+          "scryfallId": "9dd8d940-a973-4469-bf78-90318d98f3ab"
+        },
+        {
+          "name": "Mirror Box",
+          "slug": "mirror-box",
+          "scryfallId": "d507daa3-3f16-4ab1-81ea-794e5bb488fc"
+        },
+        {
+          "name": "Siren's Call",
+          "slug": "sirens-call",
+          "scryfallId": "51832cfb-0a2e-4674-bb36-38027a71ac6d"
+        },
+        {
+          "name": "Spark Double",
+          "slug": "spark-double",
+          "scryfallId": "c41b9ba2-0006-4d8e-b600-efe81ff5e0cc"
+        },
+        {
+          "name": "Twiddle",
+          "slug": "twiddle",
+          "scryfallId": "1b25858a-ab2d-441a-a3fe-6d5ecd7f05be"
+        }
+      ],
+      "publishedAt": "2026-04-05"
     }
   ]
 }
