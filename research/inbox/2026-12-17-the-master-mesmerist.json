@@ -1,0 +1,86 @@
+{
+  "id": "the-master-mesmerist-steers-combat-2026-12-17",
+  "findingType": "deep_dive_resource",
+  "title": "The Master, Mesmerist draws when opponents' creatures connect, so copies of him turn the table's combat into cards",
+  "summary": "The Master looks like a commander for small skulk creatures, but his draw trigger counts any creature with skulk, including one he has just goaded on another player's board. Activate him on that player's turn, before combat, because the skulk ends with the turn. Each copy brings its own activation and its own trigger, so Spark Double, Illusionist's Bracers or a simple untap effect multiplies the cards. You pick the attacker but not the defender, so curses and similar rewards do the steering. The build leans on keeping him alive and recovers poorly if he dies.",
+  "source": {
+    "name": "The Master, Mesmerist: Objects in Mirror are Closer Than They Appear",
+    "type": "article",
+    "url": "https://www.commanderlabsmtg.com/the-master-mesmerist-political-control-deck",
+    "creator": "Commander Labs",
+    "resourceDepth": "deep_dive"
+  },
+  "publishedAt": "2026-04-05",
+  "observedAt": "2026-12-17T08:52:02.568Z",
+  "commanders": [
+    {
+      "name": "The Master, Mesmerist",
+      "slug": "the-master-mesmerist"
+    }
+  ],
+  "cards": [
+    {
+      "name": "Spark Double",
+      "slug": "spark-double"
+    },
+    {
+      "name": "Illusionist's Bracers",
+      "slug": "illusionists-bracers"
+    },
+    {
+      "name": "Mirror Box",
+      "slug": "mirror-box"
+    },
+    {
+      "name": "Twiddle",
+      "slug": "twiddle"
+    },
+    {
+      "name": "Curse of Verbosity",
+      "slug": "curse-of-verbosity"
+    },
+    {
+      "name": "Bloodchief Ascension",
+      "slug": "bloodchief-ascension"
+    },
+    {
+      "name": "Siren's Call",
+      "slug": "sirens-call"
+    }
+  ],
+  "evidence": {
+    "strength": 0.63,
+    "independentSourceCount": 1,
+    "conversationDepth": "tested",
+    "communityReasoned": true,
+    "tested": true,
+    "notes": [
+      "Oracle text checked on Scryfall 2026-12-17: the trigger reads 'a creature with skulk' dealing combat damage to one of your opponents, with no requirement that you control it.",
+      "The article says playtesting cut most of an earlier pile of four-mana copy spells for cheaper protection. It reports no win rate or game count.",
+      "The target's power cannot exceed The Master's, so early activations only reach small creatures. Each hit adds a counter and widens the choice.",
+      "Range is the case for filing: copy, untap, politics and drain packages all work from the same two lines, and each activation is a choice about whose creature to send."
+    ],
+    "alternatives": [
+      {
+        "name": "Your own skulk creatures",
+        "status": "supporting",
+        "reason": "Cheap skulk creatures trigger him early, before the goad plan is running, but the build treats them as a start and not the engine."
+      }
+    ]
+  },
+  "tags": [
+    "ci-ub",
+    "arch-control",
+    "arch-politics",
+    "mech-goad",
+    "mech-skulk",
+    "mech-clone",
+    "band-2000-3000",
+    "recheck-180d"
+  ],
+  "popularity": {
+    "edhrecRank": 2331,
+    "deckCount": 471,
+    "asOf": "2026-12-16"
+  }
+}

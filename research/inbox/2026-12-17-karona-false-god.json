@@ -1,0 +1,85 @@
+{
+  "id": "karona-false-god-aura-leash-2026-12-17",
+  "findingType": "deep_dive_resource",
+  "title": "Karona changes hands every turn but your Auras on her stay yours, so she attacks everyone except you",
+  "summary": "Karona passes to each player in turn, which normally makes her as dangerous to her owner as to anyone. This build uses the rule that an Aura keeps its own controller when the creature wearing it changes sides. A Vow says she cannot attack you whoever holds her, and an Impetus forces her to attack while drawing you cards. Enchantress creatures pay for the setup, and other wandering or goaded creatures keep the plan going if she is removed. Two warnings: Auras that only enchant a creature you control fall off, and a typal opponent gets her pump for free.",
+  "source": {
+    "name": "Karona, False God: Who Shall Be Chosen?",
+    "type": "article",
+    "url": "https://www.commanderlabsmtg.com/karona-false-god",
+    "creator": "Pat Rowdy",
+    "resourceDepth": "deep_dive"
+  },
+  "publishedAt": "2026-12-01",
+  "observedAt": "2026-12-17T08:52:02.568Z",
+  "commanders": [
+    {
+      "name": "Karona, False God",
+      "slug": "karona-false-god"
+    }
+  ],
+  "cards": [
+    {
+      "name": "Vow of Wildness",
+      "slug": "vow-of-wildness"
+    },
+    {
+      "name": "Coercive Impetus",
+      "slug": "coercive-impetus"
+    },
+    {
+      "name": "Parasitic Impetus",
+      "slug": "parasitic-impetus"
+    },
+    {
+      "name": "Killian, Decisive Mentor",
+      "slug": "killian-decisive-mentor"
+    },
+    {
+      "name": "Jon Irenicus, Shattered One",
+      "slug": "jon-irenicus-shattered-one"
+    },
+    {
+      "name": "Spirit Link",
+      "slug": "spirit-link"
+    },
+    {
+      "name": "Protective Sphere",
+      "slug": "protective-sphere"
+    }
+  ],
+  "evidence": {
+    "strength": 0.61,
+    "independentSourceCount": 1,
+    "conversationDepth": "reasoned",
+    "communityReasoned": true,
+    "tested": false,
+    "notes": [
+      "Oracle text checked on Scryfall 2026-12-17: on the Vow and the Impetus, 'you' is the Aura's controller. Killian draws when any creature enchanted by your Aura attacks, whoever controls it.",
+      "Auras and enchantress are already listed EDHREC themes for Karona. The find is the worked-out leash and its failure cases, not the pairing itself.",
+      "Control effects do not hold her, because her upkeep trigger creates a newer one. The article suggests Homeward Path as a reclaim button, though the list does not run it.",
+      "The article walks through an example turn but reports no games or results."
+    ],
+    "alternatives": [
+      {
+        "name": "C4: Spreading Aides",
+        "status": "rejected",
+        "reason": "A long-maintained Archidekt build also goads and lends threats, but its notes say the deck is not really about Karona, so it does not corroborate the Aura idea."
+      }
+    ]
+  },
+  "tags": [
+    "ci-wubrg",
+    "arch-enchantress",
+    "arch-politics",
+    "mech-aura-control",
+    "mech-goad",
+    "band-500-1000",
+    "recheck-180d"
+  ],
+  "popularity": {
+    "edhrecRank": 562,
+    "deckCount": 5664,
+    "asOf": "2026-12-16"
+  }
+}

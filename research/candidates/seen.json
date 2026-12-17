@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:50:20.815Z",
+  "updatedAt": "2026-12-17T08:52:02.568Z",
   "commanders": [
     {
       "slug": "massimo-the-magician",
@@ -1198,6 +1198,158 @@
       "firstSeenAt": "2026-12-16",
       "lastSeenAt": "2026-12-16",
       "reason": "rank 59, meta baseline; Panzer MTG video guide on Archidekt"
+    },
+    {
+      "slug": "sauron-dino-devotee",
+      "name": "Sauron, Dino Devotee",
+      "status": "filed",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "promoted to research/inbox/ on 2026-12-17; base-5-power counter on power-tapping dorks makes mono-green storm; a second builder uses it on infect Insects"
+    },
+    {
+      "slug": "the-master-mesmerist",
+      "name": "The Master, Mesmerist",
+      "status": "filed",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "promoted to research/inbox/ on 2026-12-17; draw trigger counts opponents' goaded skulk creatures, multiplied by copies and untaps"
+    },
+    {
+      "slug": "karona-false-god",
+      "name": "Karona, False God",
+      "status": "filed",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "promoted to research/inbox/ on 2026-12-17; Auras keep their controller when she changes hands, so Vows and Impetuses leash her"
+    },
+    {
+      "slug": "ultron-artificial-malevolence",
+      "name": "Ultron, Artificial Malevolence",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "rank 503 and edge 0.4, at the edge of the meta; the Vehicles build (copies need no crew) is well explained, but artifact copying is his standard plan"
+    },
+    {
+      "slug": "krav-the-unredeemed-regna-the-redeemer",
+      "name": "Krav, the Unredeemed // Regna, the Redeemer",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "in band at 1,354; the energy package is a small side engine on the usual lifegain-aristocrats shell; re-look if a build commits to it"
+    },
+    {
+      "slug": "kagemaro-first-to-suffer",
+      "name": "Kagemaro, First to Suffer",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "rank 3,013, just past the limit; the tune-X-in-response wipe is an excellent write-up, so re-check if the rank enters the band"
+    },
+    {
+      "slug": "tom-bert-and-william",
+      "name": "Tom, Bert, and William",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "in band at 1,087, but the primer is the expected sacrifice-for-power draw deck at Bracket 2"
+    },
+    {
+      "slug": "invisible-woman",
+      "name": "Invisible Woman",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "in band at 1,515; the Wall Storm list has no write-up, so there is no explained idea to file"
+    },
+    {
+      "slug": "shizuko-caller-of-autumn",
+      "name": "Shizuko, Caller of Autumn",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "in band at 2,597; only a passing mention and a linked list in the EDHREC Blim article"
+    },
+    {
+      "slug": "griselbrand",
+      "name": "Griselbrand",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "unbanned 2026-12-14, so rank 2,118 is an artefact; coverage expects generic mono-black value and combo play"
+    },
+    {
+      "slug": "mohiam-imperial-truthsayer",
+      "name": "Mohiam, Imperial Truthsayer",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "already surfaced by the feed on 2026-11-20; the 2026-12-14 EDHREC tech adds no new engine"
+    },
+    {
+      "slug": "blim-comedic-genius",
+      "name": "Blim, Comedic Genius",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "rank 486, meta baseline; covered by a recent EDHREC or Commander Labs article"
+    },
+    {
+      "slug": "rocco-street-chef",
+      "name": "Rocco, Street Chef",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "rank 156, meta baseline; covered by a recent EDHREC or Commander Labs article"
+    },
+    {
+      "slug": "the-unbeatable-squirrel-girl",
+      "name": "The Unbeatable Squirrel Girl",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "rank 284, meta baseline; covered by a recent EDHREC or Commander Labs article"
+    },
+    {
+      "slug": "wayta-trainer-prodigy",
+      "name": "Wayta, Trainer Prodigy",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "rank 388, meta baseline; covered by a recent EDHREC or Commander Labs article"
+    },
+    {
+      "slug": "azusa-lost-but-seeking",
+      "name": "Azusa, Lost but Seeking",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "rank 389, meta baseline; covered by a recent EDHREC or Commander Labs article"
+    },
+    {
+      "slug": "dina-essence-brewer",
+      "name": "Dina, Essence Brewer",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "rank 177, meta baseline; covered by a recent EDHREC or Commander Labs article"
+    },
+    {
+      "slug": "syr-konrad-the-grim",
+      "name": "Syr Konrad, the Grim",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "rank 477, meta baseline; covered by a recent EDHREC or Commander Labs article"
+    },
+    {
+      "slug": "zedruu-the-greathearted",
+      "name": "Zedruu the Greathearted",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "rank 175, meta baseline; covered by a recent EDHREC or Commander Labs article"
     }
   ],
   "sources": [
@@ -2372,6 +2524,142 @@
       "firstSeenAt": "2026-12-16",
       "lastSeenAt": "2026-12-16",
       "reason": "Sachi work-in-progress notes"
+    },
+    {
+      "url": "https://archidekt.com/decks/29118209",
+      "name": "I Don't Want to Cure Cancer, I Want to Turn People into Combo Machines (Archidekt)",
+      "status": "filed",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "canonical source of sauron-dino-devotee-green-storm-2026-12-17"
+    },
+    {
+      "url": "https://archidekt.com/decks/26033254",
+      "name": "Dino-Sects (Archidekt)",
+      "status": "filed",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "corroborates sauron-dino-devotee-green-storm-2026-12-17"
+    },
+    {
+      "url": "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live/",
+      "name": "December's Deckbuilding Contest Finalists",
+      "status": "filed",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "corroborates sauron-dino-devotee-green-storm-2026-12-17"
+    },
+    {
+      "url": "https://www.commanderlabsmtg.com/the-master-mesmerist-political-control-deck",
+      "name": "The Master, Mesmerist: Objects in Mirror are Closer Than They Appear",
+      "status": "filed",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "canonical source of the-master-mesmerist-steers-combat-2026-12-17"
+    },
+    {
+      "url": "https://www.commanderlabsmtg.com/karona-false-god",
+      "name": "Karona, False God: Who Shall Be Chosen?",
+      "status": "filed",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "canonical source of karona-false-god-aura-leash-2026-12-17"
+    },
+    {
+      "url": "https://archidekt.com/decks/29079562",
+      "name": "Jace Belches the multiverse (Archidekt)",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "contest finalist; its builder calls it pure jank, and Jace was rejected before"
+    },
+    {
+      "url": "https://archidekt.com/decks/29123465",
+      "name": "Help there's a double in my singleton (Archidekt)",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "contest finalist; Codie is already in the archive and the builder rates it Bracket 2"
+    },
+    {
+      "url": "https://archidekt.com/decks/24715996",
+      "name": "Tom, Bert, and William: Angry and Stoned (Archidekt)",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "expected draw-and-fling build"
+    },
+    {
+      "url": "https://archidekt.com/decks/18140596",
+      "name": "Wall Storm (Archidekt)",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "no description or notes"
+    },
+    {
+      "url": "https://archidekt.com/decks/6670291",
+      "name": "C4: Spreading Aides (Archidekt)",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "Karona is not the point of the deck"
+    },
+    {
+      "url": "https://archidekt.com/decks/23511367",
+      "name": "Sauron: Turning Tokens into Dinosaurs (Archidekt)",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "one-paragraph token plan, thinner than the filed Sauron sources"
+    },
+    {
+      "url": "https://www.commanderlabsmtg.com/ultron-artificial-malevolence-crew-this",
+      "name": "Ultron: Crew This! (Commander Labs)",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "see the commander entry"
+    },
+    {
+      "url": "https://www.commanderlabsmtg.com/krav-regna-energetic-love-hidden-energy-engine",
+      "name": "Krav & Regna: An Energetic Love (Commander Labs)",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "see the commander entry"
+    },
+    {
+      "url": "https://www.commanderlabsmtg.com/kagemaro-first-to-suffer-peacemakers-dilemma",
+      "name": "Kagemaro: The Peacemaker's Dilemma (Commander Labs)",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "see the commander entry"
+    },
+    {
+      "url": "https://edhrec.com/articles/mohiam-imperial-truthsayer-dimir-by-way-of-dune-deck-tech/",
+      "name": "Mohiam deck tech (EDHREC)",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "commander already in the archive"
+    },
+    {
+      "url": "https://edhrec.com/articles/griselbrand-unbanned-a-game-changer-for-monoblack-commander/",
+      "name": "Griselbrand Unbanned (EDHREC)",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "format news, not a build"
+    },
+    {
+      "url": "https://edhrec.com/articles/griselbrand-and-sylvan-primordial-return-to-cedh/",
+      "name": "Griselbrand and Sylvan Primordial Return to cEDH (EDHREC)",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "reason": "format news about cEDH staples"
     }
   ]
 }
