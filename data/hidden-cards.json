@@ -1366,7 +1366,7 @@
     {
       "name": "Toxic Deluge",
       "slug": "toxic-deluge",
-      "scryfallId": "1df2c2a6-94a9-4365-9bd5-dd5f2854c562",
+      "scryfallId": "de5afccc-8d42-4bd6-b068-b9ea2361655e",
       "findingIds": [
         "loot-the-anomaly-inverted-voltron-2026-10-14"
       ],
@@ -2498,7 +2498,7 @@
     {
       "name": "Combat Celebrant",
       "slug": "combat-celebrant",
-      "scryfallId": "ee9d77bb-ed05-49d9-8ced-d956101d3c65",
+      "scryfallId": "b943300e-e6af-4e7f-b936-62ef9c314916",
       "findingIds": [
         "calamity-galloping-inferno-double-saddle-2026-09-23"
       ],
