@@ -2,6 +2,156 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "slug": "alharu-solemn-ritualist-yoshimaru-ever-faithful",
+      "name": "Alharu, Solemn Ritualist // Yoshimaru, Ever Faithful",
+      "firstSurfacedAt": "2026-12-25",
+      "lastSurfacedAt": "2026-12-25",
+      "findingIds": [
+        "alharu-solemn-ritualist-yoshimaru-ever-faithful-edhrec-momentum-2026-12-25"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/alharu-solemn-ritualist-yoshimaru-ever-faithful",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5011,
+        "deckCount": 18,
+        "asOf": "2026-12-25"
+      }
+    },
+    {
+      "slug": "christine-chapel-combat-medic",
+      "name": "Christine Chapel, Combat Medic",
+      "firstSurfacedAt": "2026-12-25",
+      "lastSurfacedAt": "2026-12-25",
+      "findingIds": [
+        "christine-chapel-combat-medic-edhrec-momentum-2026-12-25"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/christine-chapel-combat-medic",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 4998,
+        "deckCount": 19,
+        "asOf": "2026-12-25"
+      }
+    },
+    {
+      "slug": "ian-chesterton",
+      "name": "Ian Chesterton",
+      "firstSurfacedAt": "2026-12-25",
+      "lastSurfacedAt": "2026-12-25",
+      "findingIds": [
+        "ian-chesterton-edhrec-momentum-2026-12-25"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/ian-chesterton",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 4128,
+        "deckCount": 47,
+        "asOf": "2026-12-25"
+      }
+    },
+    {
+      "slug": "ikra-shidiqi-the-usurper-siani-eye-of-the-storm",
+      "name": "Ikra Shidiqi, the Usurper // Siani, Eye of the Storm",
+      "firstSurfacedAt": "2026-12-25",
+      "lastSurfacedAt": "2026-12-25",
+      "findingIds": [
+        "ikra-shidiqi-the-usurper-siani-eye-of-the-storm-edhrec-momentum-2026-12-25"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/ikra-shidiqi-the-usurper-siani-eye-of-the-storm",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5111,
+        "deckCount": 16,
+        "asOf": "2026-12-25"
+      }
+    },
+    {
+      "slug": "numa-joraga-chieftain-reyhan-last-of-the-abzan",
+      "name": "Numa, Joraga Chieftain // Reyhan, Last of the Abzan",
+      "firstSurfacedAt": "2026-12-25",
+      "lastSurfacedAt": "2026-12-25",
+      "findingIds": [
+        "numa-joraga-chieftain-reyhan-last-of-the-abzan-edhrec-momentum-2026-12-25"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/numa-joraga-chieftain-reyhan-last-of-the-abzan",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 4849,
+        "deckCount": 21,
+        "asOf": "2026-12-25"
+      }
+    },
+    {
+      "slug": "war-machine-james-rhodes",
+      "name": "War Machine, James Rhodes",
+      "firstSurfacedAt": "2026-12-25",
+      "lastSurfacedAt": "2026-12-25",
+      "findingIds": [
+        "war-machine-james-rhodes-edhrec-momentum-2026-12-25"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/war-machine-james-rhodes",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 4938,
+        "deckCount": 20,
+        "asOf": "2026-12-25"
+      }
+    },
+    {
       "slug": "alharu-solemn-ritualist-livio-oathsworn-sentinel",
       "name": "Alharu, Solemn Ritualist // Livio, Oathsworn Sentinel",
       "firstSurfacedAt": "2026-12-23",
@@ -1105,7 +1255,7 @@
       "slug": "karona-false-god",
       "name": "Karona, False God",
       "firstSurfacedAt": "2026-12-17",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "karona-false-god-aura-leash-2026-12-17"
       ],
@@ -1181,7 +1331,7 @@
       "slug": "sauron-dino-devotee",
       "name": "Sauron, Dino Devotee",
       "firstSurfacedAt": "2026-12-17",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "sauron-dino-devotee-green-storm-2026-12-17"
       ],
@@ -1231,7 +1381,7 @@
       "slug": "the-master-mesmerist",
       "name": "The Master, Mesmerist",
       "firstSurfacedAt": "2026-12-17",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "the-master-mesmerist-steers-combat-2026-12-17"
       ],
@@ -1406,7 +1556,7 @@
       "slug": "six",
       "name": "Six",
       "firstSurfacedAt": "2026-12-16",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "six-retrace-bauble-engine-2026-12-16"
       ],
@@ -2111,12 +2261,13 @@
       "slug": "ss-botany-bay",
       "name": "S.S. Botany Bay",
       "firstSurfacedAt": "2026-12-07",
-      "lastSurfacedAt": "2026-12-08",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "ss-botany-bay-edhrec-momentum-2026-12-07",
-        "ss-botany-bay-edhrec-momentum-2026-12-08"
+        "ss-botany-bay-edhrec-momentum-2026-12-08",
+        "ss-botany-bay-edhrec-momentum-2026-12-25"
       ],
-      "timesSurfaced": 2,
+      "timesSurfaced": 3,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -2264,13 +2415,14 @@
       "slug": "janice-rand-essential-aide",
       "name": "Janice Rand, Essential Aide",
       "firstSurfacedAt": "2026-12-06",
-      "lastSurfacedAt": "2026-12-08",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "janice-rand-essential-aide-edhrec-momentum-2026-12-06",
         "janice-rand-essential-aide-edhrec-momentum-2026-12-07",
-        "janice-rand-essential-aide-edhrec-momentum-2026-12-08"
+        "janice-rand-essential-aide-edhrec-momentum-2026-12-08",
+        "janice-rand-essential-aide-edhrec-momentum-2026-12-25"
       ],
-      "timesSurfaced": 3,
+      "timesSurfaced": 4,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -4460,13 +4612,14 @@
       "slug": "lrell-fierce-visionary",
       "name": "L'Rell, Fierce Visionary",
       "firstSurfacedAt": "2026-11-15",
-      "lastSurfacedAt": "2026-11-29",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "lrell-fierce-visionary-edhrec-momentum-2026-11-15",
         "lrell-fierce-visionary-edhrec-momentum-2026-11-27",
-        "lrell-fierce-visionary-edhrec-momentum-2026-11-29"
+        "lrell-fierce-visionary-edhrec-momentum-2026-11-29",
+        "lrell-fierce-visionary-edhrec-momentum-2026-12-25"
       ],
-      "timesSurfaced": 3,
+      "timesSurfaced": 4,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -4702,14 +4855,15 @@
       "slug": "sulu-heroic-helmsman",
       "name": "Sulu, Heroic Helmsman",
       "firstSurfacedAt": "2026-11-14",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "sulu-heroic-helmsman-edhrec-momentum-2026-11-14",
         "sulu-heroic-helmsman-edhrec-momentum-2026-11-29",
         "sulu-heroic-helmsman-edhrec-momentum-2026-12-22",
-        "sulu-heroic-helmsman-edhrec-momentum-2026-12-23"
+        "sulu-heroic-helmsman-edhrec-momentum-2026-12-23",
+        "sulu-heroic-helmsman-edhrec-momentum-2026-12-25"
       ],
-      "timesSurfaced": 4,
+      "timesSurfaced": 5,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -7115,7 +7269,7 @@
       "slug": "grismold-the-dreadsower",
       "name": "Grismold, the Dreadsower",
       "firstSurfacedAt": "2026-10-22",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "grismold-the-dreadsower-lure-deathtouch-2026-10-22"
       ],
@@ -8181,7 +8335,7 @@
       "slug": "loot-the-anomaly",
       "name": "Loot, the Anomaly",
       "firstSurfacedAt": "2026-10-14",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "loot-the-anomaly-inverted-voltron-2026-10-14"
       ],
@@ -10147,7 +10301,7 @@
       "slug": "oswald-fiddlebender",
       "name": "Oswald Fiddlebender",
       "firstSurfacedAt": "2026-09-30",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "oswald-fiddlebender-secret-commander-2026-09-30"
       ],
@@ -10696,7 +10850,7 @@
       "slug": "the-queen-of-dale",
       "name": "The Queen of Dale",
       "firstSurfacedAt": "2026-09-24",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "the-queen-of-dale-soldiers-as-resources-2026-09-24"
       ],
@@ -10749,7 +10903,7 @@
       "slug": "baron-helmut-zemo",
       "name": "Baron Helmut Zemo",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "baron-helmut-zemo-landless-boast-2026-09-23"
       ],
@@ -10774,7 +10928,7 @@
       "slug": "calamity-galloping-inferno",
       "name": "Calamity, Galloping Inferno",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "calamity-galloping-inferno-double-saddle-2026-09-23"
       ],
@@ -10916,7 +11070,7 @@
       "slug": "lagrella-the-magpie",
       "name": "Lagrella, the Magpie",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "lagrella-the-magpie-bounce-not-blink-2026-09-23"
       ],
@@ -10941,7 +11095,7 @@
       "slug": "liliana-the-faultless",
       "name": "Liliana the Faultless",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "liliana-the-faultless-spellshaper-outlet-2026-09-23"
       ],
@@ -10966,7 +11120,7 @@
       "slug": "mairsil-the-pretender",
       "name": "Mairsil, the Pretender",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "mairsil-the-pretender-caged-loyalty-2026-09-23"
       ],
@@ -11018,7 +11172,7 @@
       "slug": "niv-mizzet-ghost-counsel",
       "name": "Niv-Mizzet, Ghost Counsel",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "niv-mizzet-ghost-counsel-edhrec-momentum-2026-09-23",
         "niv-mizzet-ghost-counsel-edhrec-momentum-2026-09-24",
@@ -11051,7 +11205,7 @@
       "slug": "niv-mizzet-supreme",
       "name": "Niv-Mizzet, Supreme",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "niv-mizzet-supreme-eidolon-package-2026-09-23"
       ],
@@ -11101,7 +11255,7 @@
       "slug": "selenia-dark-angel",
       "name": "Selenia, Dark Angel",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "selenia-dark-angel-lifecost-loop-2026-09-23"
       ],
@@ -11156,7 +11310,7 @@
       "slug": "the-muckslinger-gang",
       "name": "The Muckslinger Gang",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "the-muckslinger-gang-noncombat-anthem-2026-09-23"
       ],
@@ -11181,7 +11335,7 @@
       "slug": "the-scarlet-witch",
       "name": "The Scarlet Witch",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "the-scarlet-witch-ritual-threshold-2026-09-23"
       ],
@@ -11232,7 +11386,7 @@
       "slug": "uldaros-theorix",
       "name": "Uldaros Theorix",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "uldaros-theorix-no-ramp-dredge-2026-09-23"
       ],
@@ -11257,7 +11411,7 @@
       "slug": "vraska-soul-of-stone",
       "name": "Vraska, Soul of Stone",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "vraska-soul-of-stone-sculpture-tempo-2026-09-23",
         "vraska-soul-of-stone-edhrec-momentum-2026-09-24",
@@ -11292,7 +11446,7 @@
       "slug": "massimo-the-magician",
       "name": "Massimo, the Magician",
       "firstSurfacedAt": "2026-09-22",
-      "lastSurfacedAt": "2026-12-23",
+      "lastSurfacedAt": "2026-12-25",
       "findingIds": [
         "massimo-vraska-spree-2026-09-20"
       ],

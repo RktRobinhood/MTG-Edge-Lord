@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "findings": [
     {
-      "id": "zog-triceraton-castaway-edhrec-momentum-2026-12-23",
+      "id": "ss-botany-bay-edhrec-momentum-2026-12-25",
       "findingType": "discovery_signal",
-      "title": "Zog, Triceraton Castaway is moving above its recent baseline",
-      "summary": "Zog, Triceraton Castaway moved 201 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "S.S. Botany Bay is moving above its recent baseline",
+      "summary": "S.S. Botany Bay moved 128 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/zog-triceraton-castaway",
+        "url": "https://edhrec.com/commanders/ss-botany-bay",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-23",
-      "observedAt": "2026-12-23T00:00:00.000Z",
+      "publishedAt": "2026-12-25",
+      "observedAt": "2026-12-25T00:00:00.000Z",
       "commanders": [
         {
-          "name": "Zog, Triceraton Castaway",
-          "slug": "zog-triceraton-castaway",
-          "scryfallId": "a83a70ba-448e-45f3-b23b-6f38af54811f"
+          "name": "S.S. Botany Bay",
+          "slug": "ss-botany-bay",
+          "scryfallId": "67ab2c2a-0bc7-4672-bf50-53c96e126859"
         }
       ],
       "cards": [],
@@ -38,212 +38,20 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 6429,
-        "deckCount": 4,
-        "asOf": "2026-12-23"
-      },
-      "movement": {
-        "7d": 100,
-        "30d": 100,
-        "90d": 100
-      },
-      "fingerprint": "4e5a842293758de8b24e6a1c7544606ddc2bd9e1d8b01e0bc54d616348b675e8",
-      "score": {
-        "total": 48.2,
-        "components": {
-          "obscurity": 94.6,
-          "community": 39.3,
-          "expert": 10,
-          "mechanical": 0,
-          "momentum": 100,
-          "validation": 0
-        },
-        "reasons": [
-          "Low current popularity leaves room for genuine discovery.",
-          "Recent movement suggests the idea is gaining attention."
-        ],
-        "modelVersion": "diamond-v1"
-      }
-    },
-    {
-      "id": "kediss-emberclaw-familiar-the-prismatic-piper-edhrec-momentum-2026-12-23",
-      "findingType": "discovery_signal",
-      "title": "Kediss, Emberclaw Familiar // The Prismatic Piper is moving above its recent baseline",
-      "summary": "Kediss, Emberclaw Familiar // The Prismatic Piper moved 174 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
-      "source": {
-        "name": "EDHREC commander index",
-        "type": "other",
-        "url": "https://edhrec.com/commanders/kediss-emberclaw-familiar-the-prismatic-piper",
-        "creator": "EDHREC",
-        "resourceDepth": "mention"
-      },
-      "publishedAt": "2026-12-23",
-      "observedAt": "2026-12-23T00:00:00.000Z",
-      "commanders": [
-        {
-          "name": "Kediss, Emberclaw Familiar // The Prismatic Piper",
-          "slug": "kediss-emberclaw-familiar-the-prismatic-piper",
-          "scryfallId": "f606ebf1-483d-4331-b16a-9fb6f591a39f"
-        }
-      ],
-      "cards": [],
-      "evidence": {
-        "strength": 0.65,
-        "independentSourceCount": 1,
-        "conversationDepth": "mention",
-        "communityReasoned": false,
-        "tested": false,
-        "notes": [
-          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
-        ]
-      },
-      "tags": [
-        "momentum",
-        "needs-research"
-      ],
-      "popularity": {
-        "edhrecRank": 6097,
-        "deckCount": 5,
-        "asOf": "2026-12-23"
-      },
-      "movement": {
-        "7d": 100,
-        "30d": 100,
-        "90d": 100
-      },
-      "fingerprint": "2afb7ff2a828b3796b08ac0656258ce6fd20fee8c48045b21685e0e85bc83931",
-      "score": {
-        "total": 48,
-        "components": {
-          "obscurity": 93.7,
-          "community": 39.3,
-          "expert": 10,
-          "mechanical": 0,
-          "momentum": 100,
-          "validation": 0
-        },
-        "reasons": [
-          "Low current popularity leaves room for genuine discovery.",
-          "Recent movement suggests the idea is gaining attention."
-        ],
-        "modelVersion": "diamond-v1"
-      }
-    },
-    {
-      "id": "ellyn-harbreeze-busybody-faceless-one-edhrec-momentum-2026-12-23",
-      "findingType": "discovery_signal",
-      "title": "Ellyn Harbreeze, Busybody // Faceless One is moving above its recent baseline",
-      "summary": "Ellyn Harbreeze, Busybody // Faceless One moved 165 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
-      "source": {
-        "name": "EDHREC commander index",
-        "type": "other",
-        "url": "https://edhrec.com/commanders/ellyn-harbreeze-busybody-faceless-one",
-        "creator": "EDHREC",
-        "resourceDepth": "mention"
-      },
-      "publishedAt": "2026-12-23",
-      "observedAt": "2026-12-23T00:00:00.000Z",
-      "commanders": [
-        {
-          "name": "Ellyn Harbreeze, Busybody // Faceless One",
-          "slug": "ellyn-harbreeze-busybody-faceless-one",
-          "scryfallId": "a038dbc9-0da1-4e65-9369-45c614f285f8"
-        }
-      ],
-      "cards": [],
-      "evidence": {
-        "strength": 0.65,
-        "independentSourceCount": 1,
-        "conversationDepth": "mention",
-        "communityReasoned": false,
-        "tested": false,
-        "notes": [
-          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
-        ]
-      },
-      "tags": [
-        "momentum",
-        "needs-research"
-      ],
-      "popularity": {
-        "edhrecRank": 5997,
-        "deckCount": 6,
-        "asOf": "2026-12-23"
-      },
-      "movement": {
-        "7d": 100,
-        "30d": 100,
-        "90d": 100
-      },
-      "fingerprint": "f0b133afd38514d3f457ceea275e402374f838026162cd70343898701a773adf",
-      "score": {
-        "total": 47.8,
-        "components": {
-          "obscurity": 93,
-          "community": 39.3,
-          "expert": 10,
-          "mechanical": 0,
-          "momentum": 100,
-          "validation": 0
-        },
-        "reasons": [
-          "Low current popularity leaves room for genuine discovery.",
-          "Recent movement suggests the idea is gaining attention."
-        ],
-        "modelVersion": "diamond-v1"
-      }
-    },
-    {
-      "id": "queens-diamond-edhrec-momentum-2026-12-23",
-      "findingType": "discovery_signal",
-      "title": "Queen's Diamond is moving above its recent baseline",
-      "summary": "Queen's Diamond moved 130 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
-      "source": {
-        "name": "EDHREC commander index",
-        "type": "other",
-        "url": "https://edhrec.com/commanders/queens-diamond",
-        "creator": "EDHREC",
-        "resourceDepth": "mention"
-      },
-      "publishedAt": "2026-12-23",
-      "observedAt": "2026-12-23T00:00:00.000Z",
-      "commanders": [
-        {
-          "name": "Queen's Diamond",
-          "slug": "queens-diamond",
-          "scryfallId": "5f936935-4f47-4d33-871b-0159cb6fb4da"
-        }
-      ],
-      "cards": [],
-      "evidence": {
-        "strength": 0.65,
-        "independentSourceCount": 1,
-        "conversationDepth": "mention",
-        "communityReasoned": false,
-        "tested": false,
-        "notes": [
-          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
-        ]
-      },
-      "tags": [
-        "momentum",
-        "needs-research"
-      ],
-      "popularity": {
-        "edhrecRank": 5790,
-        "deckCount": 8,
-        "asOf": "2026-12-23"
+        "edhrecRank": 5227,
+        "deckCount": 15,
+        "asOf": "2026-12-25"
       },
       "movement": {
         "7d": 100,
         "30d": 100,
         "90d": 0
       },
-      "fingerprint": "7563e1e558a8cb9091f72338e1c1fd20fa9744b7739555dd874c1808459b70ee",
+      "fingerprint": "f49af32b9fe78d7c4066d3ecbd4d9589653a9dbc59b07bb2e57af4a2377eb884",
       "score": {
-        "total": 47.4,
+        "total": 46.7,
         "components": {
-          "obscurity": 91.9,
+          "obscurity": 89.4,
           "community": 39.3,
           "expert": 10,
           "mechanical": 0,
@@ -258,24 +66,24 @@
       }
     },
     {
-      "id": "mockingbird-bobbi-morse-edhrec-momentum-2026-12-23",
+      "id": "ikra-shidiqi-the-usurper-siani-eye-of-the-storm-edhrec-momentum-2026-12-25",
       "findingType": "discovery_signal",
-      "title": "Mockingbird, Bobbi Morse is moving above its recent baseline",
-      "summary": "Mockingbird, Bobbi Morse moved 101 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "Ikra Shidiqi, the Usurper // Siani, Eye of the Storm is moving above its recent baseline",
+      "summary": "Ikra Shidiqi, the Usurper // Siani, Eye of the Storm moved 113 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/mockingbird-bobbi-morse",
+        "url": "https://edhrec.com/commanders/ikra-shidiqi-the-usurper-siani-eye-of-the-storm",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-23",
-      "observedAt": "2026-12-23T00:00:00.000Z",
+      "publishedAt": "2026-12-25",
+      "observedAt": "2026-12-25T00:00:00.000Z",
       "commanders": [
         {
-          "name": "Mockingbird, Bobbi Morse",
-          "slug": "mockingbird-bobbi-morse",
-          "scryfallId": "895f7959-4780-4215-a3d3-36a038ebb000"
+          "name": "Ikra Shidiqi, the Usurper // Siani, Eye of the Storm",
+          "slug": "ikra-shidiqi-the-usurper-siani-eye-of-the-storm",
+          "scryfallId": "a6fd7a8c-e0cd-4fb5-b492-8f3ef7579682"
         }
       ],
       "cards": [],
@@ -294,84 +102,20 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 5677,
-        "deckCount": 9,
-        "asOf": "2026-12-23"
+        "edhrecRank": 5111,
+        "deckCount": 16,
+        "asOf": "2026-12-25"
       },
       "movement": {
         "7d": 100,
-        "30d": 80.5,
-        "90d": 100
-      },
-      "fingerprint": "dad943a89a8b5512e982f78cb3780ec33f448fcc65b1bc8d621bf683afaf582d",
-      "score": {
-        "total": 47.3,
-        "components": {
-          "obscurity": 91.4,
-          "community": 39.3,
-          "expert": 10,
-          "mechanical": 0,
-          "momentum": 100,
-          "validation": 0
-        },
-        "reasons": [
-          "Low current popularity leaves room for genuine discovery.",
-          "Recent movement suggests the idea is gaining attention."
-        ],
-        "modelVersion": "diamond-v1"
-      }
-    },
-    {
-      "id": "the-ninth-doctor-graham-obrien-edhrec-momentum-2026-12-23",
-      "findingType": "discovery_signal",
-      "title": "The Ninth Doctor // Graham O'Brien is moving above its recent baseline",
-      "summary": "The Ninth Doctor // Graham O'Brien moved 103 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
-      "source": {
-        "name": "EDHREC commander index",
-        "type": "other",
-        "url": "https://edhrec.com/commanders/the-ninth-doctor-graham-obrien",
-        "creator": "EDHREC",
-        "resourceDepth": "mention"
-      },
-      "publishedAt": "2026-12-23",
-      "observedAt": "2026-12-23T00:00:00.000Z",
-      "commanders": [
-        {
-          "name": "The Ninth Doctor // Graham O'Brien",
-          "slug": "the-ninth-doctor-graham-obrien",
-          "scryfallId": "74785b3b-44df-4555-a036-082572b7f4e7"
-        }
-      ],
-      "cards": [],
-      "evidence": {
-        "strength": 0.65,
-        "independentSourceCount": 1,
-        "conversationDepth": "mention",
-        "communityReasoned": false,
-        "tested": false,
-        "notes": [
-          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
-        ]
-      },
-      "tags": [
-        "momentum",
-        "needs-research"
-      ],
-      "popularity": {
-        "edhrecRank": 5560,
-        "deckCount": 10,
-        "asOf": "2026-12-23"
-      },
-      "movement": {
-        "7d": 95.9,
-        "30d": 100,
+        "30d": 93.1,
         "90d": 0
       },
-      "fingerprint": "9ce8c1aab70b6ce2e7bb8661a85a24e6a417263246fdfbe3a309cd9e3a8ecce7",
+      "fingerprint": "de488491814829d345132341878ec2f4bebb1797a1d574a7ea18cbc534740404",
       "score": {
-        "total": 47.2,
+        "total": 46.6,
         "components": {
-          "obscurity": 91,
+          "obscurity": 89.2,
           "community": 39.3,
           "expert": 10,
           "mechanical": 0,
@@ -386,87 +130,23 @@
       }
     },
     {
-      "id": "belanna-torres-scrapper-edhrec-momentum-2026-12-23",
+      "id": "alharu-solemn-ritualist-yoshimaru-ever-faithful-edhrec-momentum-2026-12-25",
       "findingType": "discovery_signal",
-      "title": "B'Elanna Torres, Scrapper is moving above its recent baseline",
-      "summary": "B'Elanna Torres, Scrapper moved 107 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "Alharu, Solemn Ritualist // Yoshimaru, Ever Faithful is moving above its recent baseline",
+      "summary": "Alharu, Solemn Ritualist // Yoshimaru, Ever Faithful moved 106 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/belanna-torres-scrapper",
+        "url": "https://edhrec.com/commanders/alharu-solemn-ritualist-yoshimaru-ever-faithful",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-23",
-      "observedAt": "2026-12-23T00:00:00.000Z",
+      "publishedAt": "2026-12-25",
+      "observedAt": "2026-12-25T00:00:00.000Z",
       "commanders": [
         {
-          "name": "B'Elanna Torres, Scrapper",
-          "slug": "belanna-torres-scrapper",
-          "scryfallId": "cc2287da-495a-4b48-9e4f-43792d3bccbb"
-        }
-      ],
-      "cards": [],
-      "evidence": {
-        "strength": 0.65,
-        "independentSourceCount": 1,
-        "conversationDepth": "mention",
-        "communityReasoned": false,
-        "tested": false,
-        "notes": [
-          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
-        ]
-      },
-      "tags": [
-        "momentum",
-        "needs-research"
-      ],
-      "popularity": {
-        "edhrecRank": 5579,
-        "deckCount": 10,
-        "asOf": "2026-12-23"
-      },
-      "movement": {
-        "7d": 0,
-        "30d": 100,
-        "90d": 0
-      },
-      "fingerprint": "6bbe57256e284805961eb0a9ab550b3ee289ca829797cc842747c30bfdbb4d93",
-      "score": {
-        "total": 47.2,
-        "components": {
-          "obscurity": 91,
-          "community": 39.3,
-          "expert": 10,
-          "mechanical": 0,
-          "momentum": 100,
-          "validation": 0
-        },
-        "reasons": [
-          "Low current popularity leaves room for genuine discovery.",
-          "Recent movement suggests the idea is gaining attention."
-        ],
-        "modelVersion": "diamond-v1"
-      }
-    },
-    {
-      "id": "alharu-solemn-ritualist-livio-oathsworn-sentinel-edhrec-momentum-2026-12-23",
-      "findingType": "discovery_signal",
-      "title": "Alharu, Solemn Ritualist // Livio, Oathsworn Sentinel is moving above its recent baseline",
-      "summary": "Alharu, Solemn Ritualist // Livio, Oathsworn Sentinel moved 79 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
-      "source": {
-        "name": "EDHREC commander index",
-        "type": "other",
-        "url": "https://edhrec.com/commanders/alharu-solemn-ritualist-livio-oathsworn-sentinel",
-        "creator": "EDHREC",
-        "resourceDepth": "mention"
-      },
-      "publishedAt": "2026-12-23",
-      "observedAt": "2026-12-23T00:00:00.000Z",
-      "commanders": [
-        {
-          "name": "Alharu, Solemn Ritualist // Livio, Oathsworn Sentinel",
-          "slug": "alharu-solemn-ritualist-livio-oathsworn-sentinel",
+          "name": "Alharu, Solemn Ritualist // Yoshimaru, Ever Faithful",
+          "slug": "alharu-solemn-ritualist-yoshimaru-ever-faithful",
           "scryfallId": "3fdf5020-ea97-4f95-a096-cb5688dad2e2"
         }
       ],
@@ -486,20 +166,20 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 5364,
-        "deckCount": 12,
-        "asOf": "2026-12-23"
+        "edhrecRank": 5011,
+        "deckCount": 18,
+        "asOf": "2026-12-25"
       },
       "movement": {
-        "7d": 78.4,
-        "30d": 53.9,
-        "90d": 100
+        "7d": 100,
+        "30d": 78.5,
+        "90d": 0
       },
-      "fingerprint": "bfd7f6b7c71ff42f5b14889e89d8db1ce90555c8f37d68ebd141e00453f6a307",
+      "fingerprint": "9c0f0c9804ece6206febe78a13e620f42b77c960adc38a4b9392765344f991ee",
       "score": {
-        "total": 47,
+        "total": 46.5,
         "components": {
-          "obscurity": 90.3,
+          "obscurity": 88.7,
           "community": 39.3,
           "expert": 10,
           "mechanical": 0,
@@ -514,10 +194,394 @@
       }
     },
     {
-      "id": "sulu-heroic-helmsman-edhrec-momentum-2026-12-23",
+      "id": "janice-rand-essential-aide-edhrec-momentum-2026-12-25",
+      "findingType": "discovery_signal",
+      "title": "Janice Rand, Essential Aide is moving above its recent baseline",
+      "summary": "Janice Rand, Essential Aide moved 111 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "source": {
+        "name": "EDHREC commander index",
+        "type": "other",
+        "url": "https://edhrec.com/commanders/janice-rand-essential-aide",
+        "creator": "EDHREC",
+        "resourceDepth": "mention"
+      },
+      "publishedAt": "2026-12-25",
+      "observedAt": "2026-12-25T00:00:00.000Z",
+      "commanders": [
+        {
+          "name": "Janice Rand, Essential Aide",
+          "slug": "janice-rand-essential-aide",
+          "scryfallId": "92925156-ffd3-4f8a-8592-ccbd935ab894"
+        }
+      ],
+      "cards": [],
+      "evidence": {
+        "strength": 0.65,
+        "independentSourceCount": 1,
+        "conversationDepth": "mention",
+        "communityReasoned": false,
+        "tested": false,
+        "notes": [
+          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
+        ]
+      },
+      "tags": [
+        "momentum",
+        "needs-research"
+      ],
+      "popularity": {
+        "edhrecRank": 5109,
+        "deckCount": 17,
+        "asOf": "2026-12-25"
+      },
+      "movement": {
+        "7d": 2.5,
+        "30d": 100,
+        "90d": 0
+      },
+      "fingerprint": "db4c73d1d1962bba12da9171151ba59b230f26d1a72bbc24bc6e49326c6bbc5b",
+      "score": {
+        "total": 46.5,
+        "components": {
+          "obscurity": 88.9,
+          "community": 39.3,
+          "expert": 10,
+          "mechanical": 0,
+          "momentum": 100,
+          "validation": 0
+        },
+        "reasons": [
+          "Low current popularity leaves room for genuine discovery.",
+          "Recent movement suggests the idea is gaining attention."
+        ],
+        "modelVersion": "diamond-v1"
+      }
+    },
+    {
+      "id": "christine-chapel-combat-medic-edhrec-momentum-2026-12-25",
+      "findingType": "discovery_signal",
+      "title": "Christine Chapel, Combat Medic is moving above its recent baseline",
+      "summary": "Christine Chapel, Combat Medic moved 102 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "source": {
+        "name": "EDHREC commander index",
+        "type": "other",
+        "url": "https://edhrec.com/commanders/christine-chapel-combat-medic",
+        "creator": "EDHREC",
+        "resourceDepth": "mention"
+      },
+      "publishedAt": "2026-12-25",
+      "observedAt": "2026-12-25T00:00:00.000Z",
+      "commanders": [
+        {
+          "name": "Christine Chapel, Combat Medic",
+          "slug": "christine-chapel-combat-medic",
+          "scryfallId": "f2efcab5-3aad-4edd-87d1-289978e8855e"
+        }
+      ],
+      "cards": [],
+      "evidence": {
+        "strength": 0.65,
+        "independentSourceCount": 1,
+        "conversationDepth": "mention",
+        "communityReasoned": false,
+        "tested": false,
+        "notes": [
+          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
+        ]
+      },
+      "tags": [
+        "momentum",
+        "needs-research"
+      ],
+      "popularity": {
+        "edhrecRank": 4998,
+        "deckCount": 19,
+        "asOf": "2026-12-25"
+      },
+      "movement": {
+        "7d": 0,
+        "30d": 75.6,
+        "90d": 100
+      },
+      "fingerprint": "7ea6c9d0ca82cc86f8bbce35343ddadf0b5bc5279fd78422edc4a3c0590c6f15",
+      "score": {
+        "total": 46.4,
+        "components": {
+          "obscurity": 88.5,
+          "community": 39.3,
+          "expert": 10,
+          "mechanical": 0,
+          "momentum": 100,
+          "validation": 0
+        },
+        "reasons": [
+          "Low current popularity leaves room for genuine discovery.",
+          "Recent movement suggests the idea is gaining attention."
+        ],
+        "modelVersion": "diamond-v1"
+      }
+    },
+    {
+      "id": "numa-joraga-chieftain-reyhan-last-of-the-abzan-edhrec-momentum-2026-12-25",
+      "findingType": "discovery_signal",
+      "title": "Numa, Joraga Chieftain // Reyhan, Last of the Abzan is moving above its recent baseline",
+      "summary": "Numa, Joraga Chieftain // Reyhan, Last of the Abzan moved 87 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "source": {
+        "name": "EDHREC commander index",
+        "type": "other",
+        "url": "https://edhrec.com/commanders/numa-joraga-chieftain-reyhan-last-of-the-abzan",
+        "creator": "EDHREC",
+        "resourceDepth": "mention"
+      },
+      "publishedAt": "2026-12-25",
+      "observedAt": "2026-12-25T00:00:00.000Z",
+      "commanders": [
+        {
+          "name": "Numa, Joraga Chieftain // Reyhan, Last of the Abzan",
+          "slug": "numa-joraga-chieftain-reyhan-last-of-the-abzan",
+          "scryfallId": "6ac36353-6bf7-46b1-85cb-87d389138d32"
+        }
+      ],
+      "cards": [],
+      "evidence": {
+        "strength": 0.65,
+        "independentSourceCount": 1,
+        "conversationDepth": "mention",
+        "communityReasoned": false,
+        "tested": false,
+        "notes": [
+          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
+        ]
+      },
+      "tags": [
+        "momentum",
+        "needs-research"
+      ],
+      "popularity": {
+        "edhrecRank": 4849,
+        "deckCount": 21,
+        "asOf": "2026-12-25"
+      },
+      "movement": {
+        "7d": 87.6,
+        "30d": 100,
+        "90d": 78.6
+      },
+      "fingerprint": "c260e8f40d5104897b89c924e2429d1aff9da8176bd16b19ca7275676392e97c",
+      "score": {
+        "total": 46.3,
+        "components": {
+          "obscurity": 88.1,
+          "community": 39.3,
+          "expert": 10,
+          "mechanical": 0,
+          "momentum": 100,
+          "validation": 0
+        },
+        "reasons": [
+          "Low current popularity leaves room for genuine discovery.",
+          "Recent movement suggests the idea is gaining attention."
+        ],
+        "modelVersion": "diamond-v1"
+      }
+    },
+    {
+      "id": "war-machine-james-rhodes-edhrec-momentum-2026-12-25",
+      "findingType": "discovery_signal",
+      "title": "War Machine, James Rhodes is moving above its recent baseline",
+      "summary": "War Machine, James Rhodes moved 111 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "source": {
+        "name": "EDHREC commander index",
+        "type": "other",
+        "url": "https://edhrec.com/commanders/war-machine-james-rhodes",
+        "creator": "EDHREC",
+        "resourceDepth": "mention"
+      },
+      "publishedAt": "2026-12-25",
+      "observedAt": "2026-12-25T00:00:00.000Z",
+      "commanders": [
+        {
+          "name": "War Machine, James Rhodes",
+          "slug": "war-machine-james-rhodes",
+          "scryfallId": "78bb5ed6-bb29-49a9-be0d-d9934f00dddd"
+        }
+      ],
+      "cards": [],
+      "evidence": {
+        "strength": 0.65,
+        "independentSourceCount": 1,
+        "conversationDepth": "mention",
+        "communityReasoned": false,
+        "tested": false,
+        "notes": [
+          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
+        ]
+      },
+      "tags": [
+        "momentum",
+        "needs-research"
+      ],
+      "popularity": {
+        "edhrecRank": 4938,
+        "deckCount": 20,
+        "asOf": "2026-12-25"
+      },
+      "movement": {
+        "7d": 98.4,
+        "30d": 74.9,
+        "90d": 100
+      },
+      "fingerprint": "b0b02a50d4806a6fc9dfb7f4b513cd12e0b1f56d4bb397bdc8140fdaf92bb10c",
+      "score": {
+        "total": 46.3,
+        "components": {
+          "obscurity": 88.3,
+          "community": 39.3,
+          "expert": 10,
+          "mechanical": 0,
+          "momentum": 100,
+          "validation": 0
+        },
+        "reasons": [
+          "Low current popularity leaves room for genuine discovery.",
+          "Recent movement suggests the idea is gaining attention."
+        ],
+        "modelVersion": "diamond-v1"
+      }
+    },
+    {
+      "id": "lrell-fierce-visionary-edhrec-momentum-2026-12-25",
+      "findingType": "discovery_signal",
+      "title": "L'Rell, Fierce Visionary is moving above its recent baseline",
+      "summary": "L'Rell, Fierce Visionary moved 84 rank places while adding 4 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "source": {
+        "name": "EDHREC commander index",
+        "type": "other",
+        "url": "https://edhrec.com/commanders/lrell-fierce-visionary",
+        "creator": "EDHREC",
+        "resourceDepth": "mention"
+      },
+      "publishedAt": "2026-12-25",
+      "observedAt": "2026-12-25T00:00:00.000Z",
+      "commanders": [
+        {
+          "name": "L'Rell, Fierce Visionary",
+          "slug": "lrell-fierce-visionary",
+          "scryfallId": "7b06bbb9-7c6d-4889-b55a-1de77c27fd18"
+        }
+      ],
+      "cards": [],
+      "evidence": {
+        "strength": 0.65,
+        "independentSourceCount": 1,
+        "conversationDepth": "mention",
+        "communityReasoned": false,
+        "tested": false,
+        "notes": [
+          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
+        ]
+      },
+      "tags": [
+        "momentum",
+        "needs-research"
+      ],
+      "popularity": {
+        "edhrecRank": 4137,
+        "deckCount": 47,
+        "asOf": "2026-12-25"
+      },
+      "movement": {
+        "7d": 100,
+        "30d": 100,
+        "90d": 0
+      },
+      "fingerprint": "f185eb5ebb5cfe3c102fa03039291d47ab2f943a7d6325adfc903c7a83bdfc43",
+      "score": {
+        "total": 45.4,
+        "components": {
+          "obscurity": 85,
+          "community": 39.3,
+          "expert": 10,
+          "mechanical": 0,
+          "momentum": 100,
+          "validation": 0
+        },
+        "reasons": [
+          "Low current popularity leaves room for genuine discovery.",
+          "Recent movement suggests the idea is gaining attention."
+        ],
+        "modelVersion": "diamond-v1"
+      }
+    },
+    {
+      "id": "ian-chesterton-edhrec-momentum-2026-12-25",
+      "findingType": "discovery_signal",
+      "title": "Ian Chesterton is moving above its recent baseline",
+      "summary": "Ian Chesterton moved 83 rank places while adding 4 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "source": {
+        "name": "EDHREC commander index",
+        "type": "other",
+        "url": "https://edhrec.com/commanders/ian-chesterton",
+        "creator": "EDHREC",
+        "resourceDepth": "mention"
+      },
+      "publishedAt": "2026-12-25",
+      "observedAt": "2026-12-25T00:00:00.000Z",
+      "commanders": [
+        {
+          "name": "Ian Chesterton",
+          "slug": "ian-chesterton",
+          "scryfallId": "8bce4bde-33af-4c91-903f-c46218664353"
+        }
+      ],
+      "cards": [],
+      "evidence": {
+        "strength": 0.65,
+        "independentSourceCount": 1,
+        "conversationDepth": "mention",
+        "communityReasoned": false,
+        "tested": false,
+        "notes": [
+          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
+        ]
+      },
+      "tags": [
+        "momentum",
+        "needs-research"
+      ],
+      "popularity": {
+        "edhrecRank": 4128,
+        "deckCount": 47,
+        "asOf": "2026-12-25"
+      },
+      "movement": {
+        "7d": 97.1,
+        "30d": 97.5,
+        "90d": 75.1
+      },
+      "fingerprint": "634d7bfc89c5229258f8b4c44026fd1047721910a9893727d47028c3cd46916a",
+      "score": {
+        "total": 45.1,
+        "components": {
+          "obscurity": 85,
+          "community": 39.3,
+          "expert": 10,
+          "mechanical": 0,
+          "momentum": 97.5,
+          "validation": 0
+        },
+        "reasons": [
+          "Low current popularity leaves room for genuine discovery.",
+          "Recent movement suggests the idea is gaining attention."
+        ],
+        "modelVersion": "diamond-v1"
+      }
+    },
+    {
+      "id": "sulu-heroic-helmsman-edhrec-momentum-2026-12-25",
       "findingType": "discovery_signal",
       "title": "Sulu, Heroic Helmsman is moving above its recent baseline",
-      "summary": "Sulu, Heroic Helmsman moved 100 rank places while adding 6 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "summary": "Sulu, Heroic Helmsman moved 126 rank places while adding 10 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
@@ -525,8 +589,8 @@
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-23",
-      "observedAt": "2026-12-23T00:00:00.000Z",
+      "publishedAt": "2026-12-25",
+      "observedAt": "2026-12-25T00:00:00.000Z",
       "commanders": [
         {
           "name": "Sulu, Heroic Helmsman",
@@ -550,88 +614,24 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 3960,
-        "deckCount": 57,
-        "asOf": "2026-12-23"
+        "edhrecRank": 3834,
+        "deckCount": 67,
+        "asOf": "2026-12-25"
       },
       "movement": {
         "7d": 100,
         "30d": 100,
         "90d": 0
       },
-      "fingerprint": "ae8c1a47bf8797217abab8455080b8d3c6fab57122314094a03b46cacba6599b",
+      "fingerprint": "7ef12433aa75667edfd26e599d051a52c9f31b6c1a6418218f6a62e87955c946",
       "score": {
-        "total": 45.1,
+        "total": 44.9,
         "components": {
-          "obscurity": 84.2,
+          "obscurity": 83.6,
           "community": 39.3,
           "expert": 10,
           "mechanical": 0,
           "momentum": 100,
-          "validation": 0
-        },
-        "reasons": [
-          "Low current popularity leaves room for genuine discovery.",
-          "Recent movement suggests the idea is gaining attention."
-        ],
-        "modelVersion": "diamond-v1"
-      }
-    },
-    {
-      "id": "leonardo-leader-in-blue-edhrec-momentum-2026-12-23",
-      "findingType": "discovery_signal",
-      "title": "Leonardo, Leader in Blue is moving above its recent baseline",
-      "summary": "Leonardo, Leader in Blue moved 85 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
-      "source": {
-        "name": "EDHREC commander index",
-        "type": "other",
-        "url": "https://edhrec.com/commanders/leonardo-leader-in-blue",
-        "creator": "EDHREC",
-        "resourceDepth": "mention"
-      },
-      "publishedAt": "2026-12-23",
-      "observedAt": "2026-12-23T00:00:00.000Z",
-      "commanders": [
-        {
-          "name": "Leonardo, Leader in Blue",
-          "slug": "leonardo-leader-in-blue",
-          "scryfallId": "d6eaae35-d513-43d8-be2d-b97c15e25937"
-        }
-      ],
-      "cards": [],
-      "evidence": {
-        "strength": 0.65,
-        "independentSourceCount": 1,
-        "conversationDepth": "mention",
-        "communityReasoned": false,
-        "tested": false,
-        "notes": [
-          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
-        ]
-      },
-      "tags": [
-        "momentum",
-        "needs-research"
-      ],
-      "popularity": {
-        "edhrecRank": 5419,
-        "deckCount": 12,
-        "asOf": "2026-12-23"
-      },
-      "movement": {
-        "7d": 76.9,
-        "30d": 56.4,
-        "90d": 45.5
-      },
-      "fingerprint": "cfb8160f6946a6c5140a84b2b68835b5049c84d336fae756cca22f89e20fa85f",
-      "score": {
-        "total": 44.6,
-        "components": {
-          "obscurity": 90.3,
-          "community": 39.3,
-          "expert": 10,
-          "mechanical": 0,
-          "momentum": 76.9,
           "validation": 0
         },
         "reasons": [
