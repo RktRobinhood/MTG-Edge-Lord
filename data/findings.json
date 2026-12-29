@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "findings": [
     {
-      "id": "the-immortal-weapons-edhrec-momentum-2026-12-28",
+      "id": "grilka-widowed-warrior-edhrec-momentum-2026-12-29",
       "findingType": "discovery_signal",
-      "title": "The Immortal Weapons is moving above its recent baseline",
-      "summary": "The Immortal Weapons moved 235 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "Grilka, Widowed Warrior is moving above its recent baseline",
+      "summary": "Grilka, Widowed Warrior moved 102 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/the-immortal-weapons",
+        "url": "https://edhrec.com/commanders/grilka-widowed-warrior",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-28",
-      "observedAt": "2026-12-28T00:00:00.000Z",
+      "publishedAt": "2026-12-29",
+      "observedAt": "2026-12-29T00:00:00.000Z",
       "commanders": [
         {
-          "name": "The Immortal Weapons",
-          "slug": "the-immortal-weapons",
-          "scryfallId": "40295a9b-3a5a-402e-8baf-546cdad223b0"
+          "name": "Grilka, Widowed Warrior",
+          "slug": "grilka-widowed-warrior",
+          "scryfallId": "63d3add3-be3f-4ced-85c5-a7d4891b11f5"
         }
       ],
       "cards": [],
@@ -38,16 +38,16 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 5683,
+        "edhrecRank": 5698,
         "deckCount": 9,
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "movement": {
         "7d": 100,
         "30d": 100,
-        "90d": 100
+        "90d": 0
       },
-      "fingerprint": "b17b11571ecea4e9ce74da57688ed93fef950cd7853ed74893a1a9aaf7785262",
+      "fingerprint": "3bf8a059e69b3bc55fff015e8b01e7ea0eb30618b4b4f602c5f1930ff9e20f66",
       "score": {
         "total": 47.3,
         "components": {
@@ -66,24 +66,24 @@
       }
     },
     {
-      "id": "armix-filigree-thrasher-krark-the-thumbless-edhrec-momentum-2026-12-28",
+      "id": "katerina-of-myras-marvels-siani-eye-of-the-storm-edhrec-momentum-2026-12-29",
       "findingType": "discovery_signal",
-      "title": "Armix, Filigree Thrasher // Krark, the Thumbless is moving above its recent baseline",
-      "summary": "Armix, Filigree Thrasher // Krark, the Thumbless moved 83 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "Katerina of Myra's Marvels // Siani, Eye of the Storm is moving above its recent baseline",
+      "summary": "Katerina of Myra's Marvels // Siani, Eye of the Storm moved 190 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/armix-filigree-thrasher-krark-the-thumbless",
+        "url": "https://edhrec.com/commanders/katerina-of-myras-marvels-siani-eye-of-the-storm",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-28",
-      "observedAt": "2026-12-28T00:00:00.000Z",
+      "publishedAt": "2026-12-29",
+      "observedAt": "2026-12-29T00:00:00.000Z",
       "commanders": [
         {
-          "name": "Armix, Filigree Thrasher // Krark, the Thumbless",
-          "slug": "armix-filigree-thrasher-krark-the-thumbless",
-          "scryfallId": "d5f69e24-6b5c-4a9a-af5b-1ce88efdc0aa"
+          "name": "Katerina of Myra's Marvels // Siani, Eye of the Storm",
+          "slug": "katerina-of-myras-marvels-siani-eye-of-the-storm",
+          "scryfallId": "191da6ec-22a5-4eab-a016-01cd588cce9f"
         }
       ],
       "cards": [],
@@ -102,16 +102,16 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 5525,
+        "edhrecRank": 5527,
         "deckCount": 10,
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "movement": {
         "7d": 100,
         "30d": 100,
-        "90d": 82.5
+        "90d": 0
       },
-      "fingerprint": "04c294012fb4d8cf1170b24b929f93cbabfab49ed2fc5948f6e320757ae93f7e",
+      "fingerprint": "84e67a3a00a0a17f1b03862dc76a55e44d959f5d430b6698b0a7bee324d4ba9a",
       "score": {
         "total": 47.2,
         "components": {
@@ -130,24 +130,24 @@
       }
     },
     {
-      "id": "abomination-world-ravager-edhrec-momentum-2026-12-28",
+      "id": "malcolm-keen-eyed-navigator-siani-eye-of-the-storm-edhrec-momentum-2026-12-29",
       "findingType": "discovery_signal",
-      "title": "Abomination, World Ravager is moving above its recent baseline",
-      "summary": "Abomination, World Ravager moved 96 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "Malcolm, Keen-Eyed Navigator // Siani, Eye of the Storm is moving above its recent baseline",
+      "summary": "Malcolm, Keen-Eyed Navigator // Siani, Eye of the Storm moved 84 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/abomination-world-ravager",
+        "url": "https://edhrec.com/commanders/malcolm-keen-eyed-navigator-siani-eye-of-the-storm",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-28",
-      "observedAt": "2026-12-28T00:00:00.000Z",
+      "publishedAt": "2026-12-29",
+      "observedAt": "2026-12-29T00:00:00.000Z",
       "commanders": [
         {
-          "name": "Abomination, World Ravager",
-          "slug": "abomination-world-ravager",
-          "scryfallId": "fddd2e68-8e1e-4162-a2c7-49da2c86d471"
+          "name": "Malcolm, Keen-Eyed Navigator // Siani, Eye of the Storm",
+          "slug": "malcolm-keen-eyed-navigator-siani-eye-of-the-storm",
+          "scryfallId": "51187cdb-85ee-4f68-9e29-d84d296f0825"
         }
       ],
       "cards": [],
@@ -166,16 +166,16 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 5588,
+        "edhrecRank": 5527,
         "deckCount": 10,
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "movement": {
-        "7d": 86.9,
-        "30d": 0,
+        "7d": 100,
+        "30d": 100,
         "90d": 100
       },
-      "fingerprint": "5c12f205832fdf1aadd866f171ad0b8d726e84103b23dfbd7f0538bf24d4e787",
+      "fingerprint": "1376ca6e58ff0da63c2eba58abf9d799627d7a11bfc6f99636da5a585251ad43",
       "score": {
         "total": 47.2,
         "components": {
@@ -194,24 +194,24 @@
       }
     },
     {
-      "id": "the-squadron-sinister-edhrec-momentum-2026-12-28",
+      "id": "goliath-mass-manipulator-edhrec-momentum-2026-12-29",
       "findingType": "discovery_signal",
-      "title": "The Squadron Sinister is moving above its recent baseline",
-      "summary": "The Squadron Sinister moved 96 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "Goliath, Mass Manipulator is moving above its recent baseline",
+      "summary": "Goliath, Mass Manipulator moved 93 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/the-squadron-sinister",
+        "url": "https://edhrec.com/commanders/goliath-mass-manipulator",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-28",
-      "observedAt": "2026-12-28T00:00:00.000Z",
+      "publishedAt": "2026-12-29",
+      "observedAt": "2026-12-29T00:00:00.000Z",
       "commanders": [
         {
-          "name": "The Squadron Sinister",
-          "slug": "the-squadron-sinister",
-          "scryfallId": "96714d95-baef-45e3-a2b0-00a8bdb3a76d"
+          "name": "Goliath, Mass Manipulator",
+          "slug": "goliath-mass-manipulator",
+          "scryfallId": "78216454-a0d5-4b4d-bd72-b96c742202b4"
         }
       ],
       "cards": [],
@@ -230,16 +230,16 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 5588,
+        "edhrecRank": 5590,
         "deckCount": 10,
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "movement": {
-        "7d": 86.9,
-        "30d": 0,
+        "7d": 100,
+        "30d": 100,
         "90d": 100
       },
-      "fingerprint": "a62c14e9f570d71a4de520e852f8fb39fcedfefba901fbc44cc1c4a20680c783",
+      "fingerprint": "d3ce15d4665f03dda0fd651927c7f65ff243942d804c01cd67f1230c4187e229",
       "score": {
         "total": 47.2,
         "components": {
@@ -258,24 +258,24 @@
       }
     },
     {
-      "id": "safana-calimport-cutthroat-passionate-archaeologist-edhrec-momentum-2026-12-28",
+      "id": "doctor-spectrum-edhrec-momentum-2026-12-29",
       "findingType": "discovery_signal",
-      "title": "Safana, Calimport Cutthroat // Passionate Archaeologist is moving above its recent baseline",
-      "summary": "Safana, Calimport Cutthroat // Passionate Archaeologist moved 88 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "Doctor Spectrum is moving above its recent baseline",
+      "summary": "Doctor Spectrum moved 79 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/safana-calimport-cutthroat-passionate-archaeologist",
+        "url": "https://edhrec.com/commanders/doctor-spectrum",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-28",
-      "observedAt": "2026-12-28T00:00:00.000Z",
+      "publishedAt": "2026-12-29",
+      "observedAt": "2026-12-29T00:00:00.000Z",
       "commanders": [
         {
-          "name": "Safana, Calimport Cutthroat // Passionate Archaeologist",
-          "slug": "safana-calimport-cutthroat-passionate-archaeologist",
-          "scryfallId": "e9367f66-6556-459c-a43d-5ba7a84b568d"
+          "name": "Doctor Spectrum",
+          "slug": "doctor-spectrum",
+          "scryfallId": "7e91d0b2-b67b-473e-b028-0bcf2ca55971"
         }
       ],
       "cards": [],
@@ -294,144 +294,16 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 5379,
-        "deckCount": 12,
-        "asOf": "2026-12-28"
-      },
-      "movement": {
-        "7d": 100,
-        "30d": 100,
-        "90d": 52
-      },
-      "fingerprint": "52d9fa44a6d3b43c29d975c29b939af0b0b6d319a062c8aec6dcc3626a442cf8",
-      "score": {
-        "total": 47,
-        "components": {
-          "obscurity": 90.3,
-          "community": 39.3,
-          "expert": 10,
-          "mechanical": 0,
-          "momentum": 100,
-          "validation": 0
-        },
-        "reasons": [
-          "Low current popularity leaves room for genuine discovery.",
-          "Recent movement suggests the idea is gaining attention."
-        ],
-        "modelVersion": "diamond-v1"
-      }
-    },
-    {
-      "id": "the-first-doctor-bill-potts-edhrec-momentum-2026-12-28",
-      "findingType": "discovery_signal",
-      "title": "The First Doctor // Bill Potts is moving above its recent baseline",
-      "summary": "The First Doctor // Bill Potts moved 83 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
-      "source": {
-        "name": "EDHREC commander index",
-        "type": "other",
-        "url": "https://edhrec.com/commanders/the-first-doctor-bill-potts",
-        "creator": "EDHREC",
-        "resourceDepth": "mention"
-      },
-      "publishedAt": "2026-12-28",
-      "observedAt": "2026-12-28T00:00:00.000Z",
-      "commanders": [
-        {
-          "name": "The First Doctor // Bill Potts",
-          "slug": "the-first-doctor-bill-potts",
-          "scryfallId": "b0b4d7db-56b1-4110-b4e4-11748201caf9"
-        }
-      ],
-      "cards": [],
-      "evidence": {
-        "strength": 0.65,
-        "independentSourceCount": 1,
-        "conversationDepth": "mention",
-        "communityReasoned": false,
-        "tested": false,
-        "notes": [
-          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
-        ]
-      },
-      "tags": [
-        "momentum",
-        "needs-research"
-      ],
-      "popularity": {
-        "edhrecRank": 5409,
-        "deckCount": 12,
-        "asOf": "2026-12-28"
-      },
-      "movement": {
-        "7d": 100,
-        "30d": 100,
-        "90d": 0
-      },
-      "fingerprint": "bcf7b6bfad823ad27527880157d40146091b87e483069c15878e301cebb0ee72",
-      "score": {
-        "total": 47,
-        "components": {
-          "obscurity": 90.3,
-          "community": 39.3,
-          "expert": 10,
-          "mechanical": 0,
-          "momentum": 100,
-          "validation": 0
-        },
-        "reasons": [
-          "Low current popularity leaves room for genuine discovery.",
-          "Recent movement suggests the idea is gaining attention."
-        ],
-        "modelVersion": "diamond-v1"
-      }
-    },
-    {
-      "id": "faceless-one-acolyte-of-bahamut-edhrec-momentum-2026-12-28",
-      "findingType": "discovery_signal",
-      "title": "Faceless One // Acolyte of Bahamut is moving above its recent baseline",
-      "summary": "Faceless One // Acolyte of Bahamut moved 73 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
-      "source": {
-        "name": "EDHREC commander index",
-        "type": "other",
-        "url": "https://edhrec.com/commanders/faceless-one-acolyte-of-bahamut",
-        "creator": "EDHREC",
-        "resourceDepth": "mention"
-      },
-      "publishedAt": "2026-12-28",
-      "observedAt": "2026-12-28T00:00:00.000Z",
-      "commanders": [
-        {
-          "name": "Faceless One // Acolyte of Bahamut",
-          "slug": "faceless-one-acolyte-of-bahamut",
-          "scryfallId": "25564fba-5765-457b-8dd3-f26b877221b8"
-        }
-      ],
-      "cards": [],
-      "evidence": {
-        "strength": 0.65,
-        "independentSourceCount": 1,
-        "conversationDepth": "mention",
-        "communityReasoned": false,
-        "tested": false,
-        "notes": [
-          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
-        ]
-      },
-      "tags": [
-        "momentum",
-        "needs-research"
-      ],
-      "popularity": {
-        "edhrecRank": 5468,
+        "edhrecRank": 5506,
         "deckCount": 11,
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "movement": {
         "7d": 100,
         "30d": 100,
         "90d": 100
       },
-      "fingerprint": "55ccca95309fb6989d185ec29bb24b378cc846da204dcaaae6a95a7ce70039d7",
+      "fingerprint": "7819b56fa63de80cfa52bc405cf532a57def6aa30cf0921cc84af80285de8163",
       "score": {
         "total": 47,
         "components": {
@@ -450,24 +322,24 @@
       }
     },
     {
-      "id": "data-professor-of-humanities-edhrec-momentum-2026-12-28",
+      "id": "uss-enterprise-a-free-spirit-edhrec-momentum-2026-12-29",
       "findingType": "discovery_signal",
-      "title": "Data, Professor of Humanities is moving above its recent baseline",
-      "summary": "Data, Professor of Humanities moved 116 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "U.S.S. Enterprise-A, Free Spirit is moving above its recent baseline",
+      "summary": "U.S.S. Enterprise-A, Free Spirit moved 176 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/data-professor-of-humanities",
+        "url": "https://edhrec.com/commanders/uss-enterprise-a-free-spirit",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-28",
-      "observedAt": "2026-12-28T00:00:00.000Z",
+      "publishedAt": "2026-12-29",
+      "observedAt": "2026-12-29T00:00:00.000Z",
       "commanders": [
         {
-          "name": "Data, Professor of Humanities",
-          "slug": "data-professor-of-humanities",
-          "scryfallId": "59eedf7b-0738-4a42-88d0-4ba7c7b73480"
+          "name": "U.S.S. Enterprise-A, Free Spirit",
+          "slug": "uss-enterprise-a-free-spirit",
+          "scryfallId": "99429015-6e5d-4ecf-aaf7-eba181bcffc7"
         }
       ],
       "cards": [],
@@ -486,20 +358,20 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 4942,
-        "deckCount": 20,
-        "asOf": "2026-12-28"
+        "edhrecRank": 5514,
+        "deckCount": 11,
+        "asOf": "2026-12-29"
       },
       "movement": {
         "7d": 100,
         "30d": 100,
         "90d": 0
       },
-      "fingerprint": "f48531eaf1e3334ca266e3759d02f2db403433491abc12b8402cc5f0f49457ea",
+      "fingerprint": "acbf3d13d4c78fd54d769d8483eed6386d58421311b63d88e4b473307ae9e54f",
       "score": {
-        "total": 46.3,
+        "total": 47,
         "components": {
-          "obscurity": 88.3,
+          "obscurity": 90.6,
           "community": 39.3,
           "expert": 10,
           "mechanical": 0,
@@ -514,24 +386,24 @@
       }
     },
     {
-      "id": "ghost-of-ramirez-depietro-keleth-sunmane-familiar-edhrec-momentum-2026-12-28",
+      "id": "queen-mother-ramonda-edhrec-momentum-2026-12-29",
       "findingType": "discovery_signal",
-      "title": "Ghost of Ramirez DePietro // Keleth, Sunmane Familiar is moving above its recent baseline",
-      "summary": "Ghost of Ramirez DePietro // Keleth, Sunmane Familiar moved 75 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "Queen Mother Ramonda is moving above its recent baseline",
+      "summary": "Queen Mother Ramonda moved 120 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/ghost-of-ramirez-depietro-keleth-sunmane-familiar",
+        "url": "https://edhrec.com/commanders/queen-mother-ramonda",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-28",
-      "observedAt": "2026-12-28T00:00:00.000Z",
+      "publishedAt": "2026-12-29",
+      "observedAt": "2026-12-29T00:00:00.000Z",
       "commanders": [
         {
-          "name": "Ghost of Ramirez DePietro // Keleth, Sunmane Familiar",
-          "slug": "ghost-of-ramirez-depietro-keleth-sunmane-familiar",
-          "scryfallId": "15e649e1-dcb3-41d9-8055-cf3c98e25b1e"
+          "name": "Queen Mother Ramonda",
+          "slug": "queen-mother-ramonda",
+          "scryfallId": "6b971f0b-42de-46bc-8e26-51eb5be447ec"
         }
       ],
       "cards": [],
@@ -550,24 +422,24 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 5448,
-        "deckCount": 11,
-        "asOf": "2026-12-28"
+        "edhrecRank": 5109,
+        "deckCount": 17,
+        "asOf": "2026-12-29"
       },
       "movement": {
-        "7d": 74.5,
+        "7d": 100,
         "30d": 0,
-        "90d": 0
+        "90d": 100
       },
-      "fingerprint": "a5831f3110ee5539e87472441658db03258616692f7525578407d1a4cb7e5e87",
+      "fingerprint": "3e419d77a3cbcc92eade7e97adc0e8aef7e5f4a34d2bb0eda0a3f866fd253c7c",
       "score": {
-        "total": 44.5,
+        "total": 46.5,
         "components": {
-          "obscurity": 90.6,
+          "obscurity": 88.9,
           "community": 39.3,
           "expert": 10,
           "mechanical": 0,
-          "momentum": 74.5,
+          "momentum": 100,
           "validation": 0
         },
         "reasons": [
@@ -578,24 +450,24 @@
       }
     },
     {
-      "id": "jake-sisko-war-correspondent-edhrec-momentum-2026-12-28",
+      "id": "wesley-crusher-starfleet-cadet-edhrec-momentum-2026-12-29",
       "findingType": "discovery_signal",
-      "title": "Jake Sisko, War Correspondent is moving above its recent baseline",
-      "summary": "Jake Sisko, War Correspondent moved 73 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "title": "Wesley Crusher, Starfleet Cadet is moving above its recent baseline",
+      "summary": "Wesley Crusher, Starfleet Cadet moved 124 rank places while adding 2 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
       "source": {
         "name": "EDHREC commander index",
         "type": "other",
-        "url": "https://edhrec.com/commanders/jake-sisko-war-correspondent",
+        "url": "https://edhrec.com/commanders/wesley-crusher-starfleet-cadet",
         "creator": "EDHREC",
         "resourceDepth": "mention"
       },
-      "publishedAt": "2026-12-28",
-      "observedAt": "2026-12-28T00:00:00.000Z",
+      "publishedAt": "2026-12-29",
+      "observedAt": "2026-12-29T00:00:00.000Z",
       "commanders": [
         {
-          "name": "Jake Sisko, War Correspondent",
-          "slug": "jake-sisko-war-correspondent",
-          "scryfallId": "9e47c6b6-f99b-46be-98a1-92c98416aefe"
+          "name": "Wesley Crusher, Starfleet Cadet",
+          "slug": "wesley-crusher-starfleet-cadet",
+          "scryfallId": "956eeb71-fd5f-4a26-aff6-77127c0ad4e7"
         }
       ],
       "cards": [],
@@ -614,24 +486,152 @@
         "needs-research"
       ],
       "popularity": {
-        "edhrecRank": 5513,
-        "deckCount": 11,
-        "asOf": "2026-12-28"
+        "edhrecRank": 5112,
+        "deckCount": 17,
+        "asOf": "2026-12-29"
       },
       "movement": {
-        "7d": 70,
-        "30d": 60,
+        "7d": 100,
+        "30d": 100,
         "90d": 0
       },
-      "fingerprint": "9dcf83a1115830b20831355a3cb4aa48d99cdb8481163c558b0749113f7c6179",
+      "fingerprint": "43034dd34895500f5a79d6cdc49c8c4f813f242d21bfa4bd80a9ade5a2f7e5eb",
       "score": {
-        "total": 44,
+        "total": 46.5,
         "components": {
-          "obscurity": 90.6,
+          "obscurity": 88.9,
           "community": 39.3,
           "expert": 10,
           "mechanical": 0,
-          "momentum": 70,
+          "momentum": 100,
+          "validation": 0
+        },
+        "reasons": [
+          "Low current popularity leaves room for genuine discovery.",
+          "Recent movement suggests the idea is gaining attention."
+        ],
+        "modelVersion": "diamond-v1"
+      }
+    },
+    {
+      "id": "nyssa-of-traken-edhrec-momentum-2026-12-29",
+      "findingType": "discovery_signal",
+      "title": "Nyssa of Traken is moving above its recent baseline",
+      "summary": "Nyssa of Traken moved 97 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "source": {
+        "name": "EDHREC commander index",
+        "type": "other",
+        "url": "https://edhrec.com/commanders/nyssa-of-traken",
+        "creator": "EDHREC",
+        "resourceDepth": "mention"
+      },
+      "publishedAt": "2026-12-29",
+      "observedAt": "2026-12-29T00:00:00.000Z",
+      "commanders": [
+        {
+          "name": "Nyssa of Traken",
+          "slug": "nyssa-of-traken",
+          "scryfallId": "bed41499-759d-4a3b-aabb-c462d5831956"
+        }
+      ],
+      "cards": [],
+      "evidence": {
+        "strength": 0.65,
+        "independentSourceCount": 1,
+        "conversationDepth": "mention",
+        "communityReasoned": false,
+        "tested": false,
+        "notes": [
+          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
+        ]
+      },
+      "tags": [
+        "momentum",
+        "needs-research"
+      ],
+      "popularity": {
+        "edhrecRank": 5572,
+        "deckCount": 10,
+        "asOf": "2026-12-29"
+      },
+      "movement": {
+        "7d": 89.9,
+        "30d": 74.9,
+        "90d": 0
+      },
+      "fingerprint": "93930345db1ea846f5714ec6b884b5a56633380bbe0a23cbd5e9abecc27b4b33",
+      "score": {
+        "total": 46.2,
+        "components": {
+          "obscurity": 91,
+          "community": 39.3,
+          "expert": 10,
+          "mechanical": 0,
+          "momentum": 89.9,
+          "validation": 0
+        },
+        "reasons": [
+          "Low current popularity leaves room for genuine discovery.",
+          "Recent movement suggests the idea is gaining attention."
+        ],
+        "modelVersion": "diamond-v1"
+      }
+    },
+    {
+      "id": "zhao-the-seething-flame-edhrec-momentum-2026-12-29",
+      "findingType": "discovery_signal",
+      "title": "Zhao, the Seething Flame is moving above its recent baseline",
+      "summary": "Zhao, the Seething Flame moved 96 rank places while adding 1 indexed decks since the previous snapshot. This is an aggregate momentum signal for investigation, not proof of a community consensus or competitive result.",
+      "source": {
+        "name": "EDHREC commander index",
+        "type": "other",
+        "url": "https://edhrec.com/commanders/zhao-the-seething-flame",
+        "creator": "EDHREC",
+        "resourceDepth": "mention"
+      },
+      "publishedAt": "2026-12-29",
+      "observedAt": "2026-12-29T00:00:00.000Z",
+      "commanders": [
+        {
+          "name": "Zhao, the Seething Flame",
+          "slug": "zhao-the-seething-flame",
+          "scryfallId": "f3fa493e-b58a-4b77-88e8-b8890eefb2b7"
+        }
+      ],
+      "cards": [],
+      "evidence": {
+        "strength": 0.65,
+        "independentSourceCount": 1,
+        "conversationDepth": "mention",
+        "communityReasoned": false,
+        "tested": false,
+        "notes": [
+          "Automatically derived from consecutive EDHREC commander index snapshots; editorial follow-up is still needed."
+        ]
+      },
+      "tags": [
+        "momentum",
+        "needs-research"
+      ],
+      "popularity": {
+        "edhrecRank": 5586,
+        "deckCount": 10,
+        "asOf": "2026-12-29"
+      },
+      "movement": {
+        "7d": 89.9,
+        "30d": 76.4,
+        "90d": 0
+      },
+      "fingerprint": "4d4f7b94a9cf153c1cacbf30129cca326674d3f19f2187e3ccd20c2c9edbed9c",
+      "score": {
+        "total": 46.2,
+        "components": {
+          "obscurity": 91,
+          "community": 39.3,
+          "expert": 10,
+          "mechanical": 0,
+          "momentum": 89.9,
           "validation": 0
         },
         "reasons": [
