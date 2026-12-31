@@ -2,6 +2,181 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "slug": "dargo-the-shipwrecker-krark-the-thumbless",
+      "name": "Dargo, the Shipwrecker // Krark, the Thumbless",
+      "firstSurfacedAt": "2026-12-31",
+      "lastSurfacedAt": "2026-12-31",
+      "findingIds": [
+        "dargo-the-shipwrecker-krark-the-thumbless-edhrec-momentum-2026-12-31"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/dargo-the-shipwrecker-krark-the-thumbless",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5372,
+        "deckCount": 12,
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "slug": "durnan-of-the-yawning-portal-raised-by-giants",
+      "name": "Durnan of the Yawning Portal // Raised by Giants",
+      "firstSurfacedAt": "2026-12-31",
+      "lastSurfacedAt": "2026-12-31",
+      "findingIds": [
+        "durnan-of-the-yawning-portal-raised-by-giants-edhrec-momentum-2026-12-31"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/durnan-of-the-yawning-portal-raised-by-giants",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5547,
+        "deckCount": 10,
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "slug": "ellyn-harbreeze-busybody-veteran-soldier",
+      "name": "Ellyn Harbreeze, Busybody // Veteran Soldier",
+      "firstSurfacedAt": "2026-12-31",
+      "lastSurfacedAt": "2026-12-31",
+      "findingIds": [
+        "ellyn-harbreeze-busybody-veteran-soldier-edhrec-momentum-2026-12-31"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/ellyn-harbreeze-busybody-veteran-soldier",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5641,
+        "deckCount": 9,
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "slug": "malcolm-keen-eyed-navigator-yoshimaru-ever-faithful",
+      "name": "Malcolm, Keen-Eyed Navigator // Yoshimaru, Ever Faithful",
+      "firstSurfacedAt": "2026-12-31",
+      "lastSurfacedAt": "2026-12-31",
+      "findingIds": [
+        "malcolm-keen-eyed-navigator-yoshimaru-ever-faithful-edhrec-momentum-2026-12-31"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/malcolm-keen-eyed-navigator-yoshimaru-ever-faithful",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5316,
+        "deckCount": 13,
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "slug": "teyo-diamondblade-mage",
+      "name": "Teyo, Diamondblade Mage",
+      "firstSurfacedAt": "2026-12-31",
+      "lastSurfacedAt": "2026-12-31",
+      "findingIds": [
+        "teyo-diamondblade-mage-edhrec-momentum-2026-12-31"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/teyo-diamondblade-mage",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5699,
+        "deckCount": 9,
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "slug": "the-first-doctor-jamie-mccrimmon",
+      "name": "The First Doctor // Jamie McCrimmon",
+      "firstSurfacedAt": "2026-12-31",
+      "lastSurfacedAt": "2026-12-31",
+      "findingIds": [
+        "the-first-doctor-jamie-mccrimmon-edhrec-momentum-2026-12-31"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/the-first-doctor-jamie-mccrimmon",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5498,
+        "deckCount": 11,
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "slug": "tri-sentinel-act-of-vengeance",
+      "name": "Tri-Sentinel, Act of Vengeance",
+      "firstSurfacedAt": "2026-12-31",
+      "lastSurfacedAt": "2026-12-31",
+      "findingIds": [
+        "tri-sentinel-act-of-vengeance-edhrec-momentum-2026-12-31"
+      ],
+      "timesSurfaced": 1,
+      "findingTypes": [
+        "discovery_signal"
+      ],
+      "sources": [
+        {
+          "name": "EDHREC commander index",
+          "url": "https://edhrec.com/commanders/tri-sentinel-act-of-vengeance",
+          "creator": "EDHREC"
+        }
+      ],
+      "popularityAtFirstSurface": {
+        "edhrecRank": 5695,
+        "deckCount": 9,
+        "asOf": "2026-12-31"
+      }
+    },
+    {
       "slug": "bofur-reliable-guardian",
       "name": "Bofur, Reliable Guardian",
       "firstSurfacedAt": "2026-12-30",
@@ -205,11 +380,12 @@
       "slug": "uss-enterprise-a-free-spirit",
       "name": "U.S.S. Enterprise-A, Free Spirit",
       "firstSurfacedAt": "2026-12-29",
-      "lastSurfacedAt": "2026-12-29",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
-        "uss-enterprise-a-free-spirit-edhrec-momentum-2026-12-29"
+        "uss-enterprise-a-free-spirit-edhrec-momentum-2026-12-29",
+        "uss-enterprise-a-free-spirit-edhrec-momentum-2026-12-31"
       ],
-      "timesSurfaced": 1,
+      "timesSurfaced": 2,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -2085,7 +2261,7 @@
       "slug": "karona-false-god",
       "name": "Karona, False God",
       "firstSurfacedAt": "2026-12-17",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "karona-false-god-aura-leash-2026-12-17"
       ],
@@ -2161,7 +2337,7 @@
       "slug": "sauron-dino-devotee",
       "name": "Sauron, Dino Devotee",
       "firstSurfacedAt": "2026-12-17",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "sauron-dino-devotee-green-storm-2026-12-17"
       ],
@@ -2211,7 +2387,7 @@
       "slug": "the-master-mesmerist",
       "name": "The Master, Mesmerist",
       "firstSurfacedAt": "2026-12-17",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "the-master-mesmerist-steers-combat-2026-12-17"
       ],
@@ -2386,7 +2562,7 @@
       "slug": "six",
       "name": "Six",
       "firstSurfacedAt": "2026-12-16",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "six-retrace-bauble-engine-2026-12-16"
       ],
@@ -3410,11 +3586,12 @@
       "slug": "fleet-captain-christopher-pike",
       "name": "Fleet Captain Christopher Pike",
       "firstSurfacedAt": "2026-12-05",
-      "lastSurfacedAt": "2026-12-05",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
-        "fleet-captain-christopher-pike-edhrec-momentum-2026-12-05"
+        "fleet-captain-christopher-pike-edhrec-momentum-2026-12-05",
+        "fleet-captain-christopher-pike-edhrec-momentum-2026-12-31"
       ],
-      "timesSurfaced": 1,
+      "timesSurfaced": 2,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -8110,7 +8287,7 @@
       "slug": "grismold-the-dreadsower",
       "name": "Grismold, the Dreadsower",
       "firstSurfacedAt": "2026-10-22",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "grismold-the-dreadsower-lure-deathtouch-2026-10-22"
       ],
@@ -9177,7 +9354,7 @@
       "slug": "loot-the-anomaly",
       "name": "Loot, the Anomaly",
       "firstSurfacedAt": "2026-10-14",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "loot-the-anomaly-inverted-voltron-2026-10-14"
       ],
@@ -9789,11 +9966,12 @@
       "slug": "tormod-the-desecrator-yoshimaru-ever-faithful",
       "name": "Tormod, the Desecrator // Yoshimaru, Ever Faithful",
       "firstSurfacedAt": "2026-10-09",
-      "lastSurfacedAt": "2026-10-09",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
-        "tormod-the-desecrator-yoshimaru-ever-faithful-edhrec-momentum-2026-10-09"
+        "tormod-the-desecrator-yoshimaru-ever-faithful-edhrec-momentum-2026-10-09",
+        "tormod-the-desecrator-yoshimaru-ever-faithful-edhrec-momentum-2026-12-31"
       ],
-      "timesSurfaced": 1,
+      "timesSurfaced": 2,
       "findingTypes": [
         "discovery_signal"
       ],
@@ -11143,7 +11321,7 @@
       "slug": "oswald-fiddlebender",
       "name": "Oswald Fiddlebender",
       "firstSurfacedAt": "2026-09-30",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "oswald-fiddlebender-secret-commander-2026-09-30"
       ],
@@ -11692,7 +11870,7 @@
       "slug": "the-queen-of-dale",
       "name": "The Queen of Dale",
       "firstSurfacedAt": "2026-09-24",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "the-queen-of-dale-soldiers-as-resources-2026-09-24"
       ],
@@ -11745,7 +11923,7 @@
       "slug": "baron-helmut-zemo",
       "name": "Baron Helmut Zemo",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "baron-helmut-zemo-landless-boast-2026-09-23"
       ],
@@ -11770,7 +11948,7 @@
       "slug": "calamity-galloping-inferno",
       "name": "Calamity, Galloping Inferno",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "calamity-galloping-inferno-double-saddle-2026-09-23"
       ],
@@ -11912,7 +12090,7 @@
       "slug": "lagrella-the-magpie",
       "name": "Lagrella, the Magpie",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "lagrella-the-magpie-bounce-not-blink-2026-09-23"
       ],
@@ -11937,7 +12115,7 @@
       "slug": "liliana-the-faultless",
       "name": "Liliana the Faultless",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "liliana-the-faultless-spellshaper-outlet-2026-09-23"
       ],
@@ -11962,7 +12140,7 @@
       "slug": "mairsil-the-pretender",
       "name": "Mairsil, the Pretender",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "mairsil-the-pretender-caged-loyalty-2026-09-23"
       ],
@@ -12014,7 +12192,7 @@
       "slug": "niv-mizzet-ghost-counsel",
       "name": "Niv-Mizzet, Ghost Counsel",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "niv-mizzet-ghost-counsel-edhrec-momentum-2026-09-23",
         "niv-mizzet-ghost-counsel-edhrec-momentum-2026-09-24",
@@ -12047,7 +12225,7 @@
       "slug": "niv-mizzet-supreme",
       "name": "Niv-Mizzet, Supreme",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "niv-mizzet-supreme-eidolon-package-2026-09-23"
       ],
@@ -12097,7 +12275,7 @@
       "slug": "selenia-dark-angel",
       "name": "Selenia, Dark Angel",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "selenia-dark-angel-lifecost-loop-2026-09-23"
       ],
@@ -12152,7 +12330,7 @@
       "slug": "the-muckslinger-gang",
       "name": "The Muckslinger Gang",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "the-muckslinger-gang-noncombat-anthem-2026-09-23"
       ],
@@ -12177,7 +12355,7 @@
       "slug": "the-scarlet-witch",
       "name": "The Scarlet Witch",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "the-scarlet-witch-ritual-threshold-2026-09-23"
       ],
@@ -12228,7 +12406,7 @@
       "slug": "uldaros-theorix",
       "name": "Uldaros Theorix",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "uldaros-theorix-no-ramp-dredge-2026-09-23"
       ],
@@ -12253,7 +12431,7 @@
       "slug": "vraska-soul-of-stone",
       "name": "Vraska, Soul of Stone",
       "firstSurfacedAt": "2026-09-23",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "vraska-soul-of-stone-sculpture-tempo-2026-09-23",
         "vraska-soul-of-stone-edhrec-momentum-2026-09-24",
@@ -12288,7 +12466,7 @@
       "slug": "massimo-the-magician",
       "name": "Massimo, the Magician",
       "firstSurfacedAt": "2026-09-22",
-      "lastSurfacedAt": "2026-12-30",
+      "lastSurfacedAt": "2026-12-31",
       "findingIds": [
         "massimo-vraska-spree-2026-09-20"
       ],
